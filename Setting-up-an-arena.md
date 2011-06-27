@@ -1,8 +1,16 @@
+### Table of Contents ###
+* [[MobArena Wiki]]
+* [[Setting up the config-file]]
+* [[Setting up the announcements-file]]
+* **Setting up an arena**
+
+***
+
 _Note: This guide will not teach you how to build an arena block by block. I assume that you have an arena already built and ready to be set up._
 
-## Make a lobby ##
-
 For MobArena to work, you need not only the arena itself, but also a **lobby**. The lobby serves as the place where your players pick their arena class before the arena actually starts.
+
+## Make a lobby ##
 
 A well-formed lobby has an **iron block**, which the players will punch when they are ready, and a **sign for every class** in the config-file (by default: Knight, Archer, Tank, Chef, Oddjob). The class names must be written on the first line of the signs (caps-sensitive), and it cannot have any colors or other effects associated with it.
 
