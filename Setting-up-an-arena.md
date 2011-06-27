@@ -3,7 +3,7 @@
 * [[Setting up the config-file]]
 * [[Setting up the announcements-file]]
 * **Setting up an arena**
-* [[MobArena Commands]]
+* [[MobArena commands]]
 
 ***
 
