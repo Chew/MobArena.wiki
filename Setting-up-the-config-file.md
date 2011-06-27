@@ -1,3 +1,11 @@
+### Table of Contents ###
+* [[MobArena Wiki]]
+* [[Setting up the config-file]]
+* [[Setting up the announcements-file]]
+* **Setting up an arena**
+
+***
+
 The config-file consists of 3 sections: **global-settings**, **classes**, and **arenas**. The default config-file that is generated when MobArena is first loaded looks something like this:
 
     [...]
