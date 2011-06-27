@@ -1,8 +1,8 @@
 ### Table of Contents ###
 * [[MobArena Wiki]]
-* [[Setting up the config-file]]
+* **Setting up the config-file**
 * [[Setting up the announcements-file]]
-* **Setting up an arena**
+* [[Setting up an arena]]
 
 ***
 
