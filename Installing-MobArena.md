@@ -3,7 +3,15 @@
 * [[Setting up the config-file]]
 * [[Setting up the announcements-file]]
 * [[Setting up an arena]]
+* [[MobArena Commands]]
 
 ***
 
-To install MobArena, first _stop_ your server. Then download the jar-file from the forum thread, place it in your server's _plugins_-folder, and _start_ the server again. This process will generate a config-file and an announcements-file.
+Installing MobArena is as easy as these four steps:
+
+* _Stop_ your server.
+* Download the jar-file from the forum thread.
+* Place the jar-file in your server's _plugins_-folder.
+* _Start_ the server again. This process will generate a config-file and an announcements-file.
+
+At this point in time, you'll probably want to skip to [[Setting up an arena]], but make sure to have a look at [[Setting up the config-file]] to your liking. 
