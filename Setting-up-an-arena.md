@@ -1,0 +1,37 @@
+_Note: This guide will not teach you how to build an arena block by block. I assume that you have an arena already built and ready to be set up._
+
+## Make a lobby ##
+
+For MobArena to work, you need not only the arena itself, but also a **lobby**. The lobby serves as the place where your players pick their arena class before the arena actually starts.
+
+A well-formed lobby has an **iron block**, which the players will punch when they are ready, and a **sign for every class** in the config-file (by default: Knight, Archer, Tank, Chef, Oddjob). The class names must be written on the first line of the signs (caps-sensitive), and it cannot have any colors or other effects associated with it.
+
+## Setting up the arena ##
+
+With an arena and an associated lobby built and ready, we can now set the whole thing up.
+
+### Arena region ###
+
+Firstly, let's set up the **arena region**: `p1` and `p2`. These two points should span the entire arena region, lobby and spectator area. The reason for this is that all protection, cleanup and announcements work inside of this region. To set the region, use the command `/ma setregion [p1|p2]`.
+
+* Go to the first corner of the region and type `/ma setregion p1`.
+* Go to the other corner of the region and type `/ma setregion p2`.
+* If the region is not entirely covered, you can use `/ma expandregion <amount> [up|down|out]` to expand the region an amount of blocks, either up, down or out (North, South, East and West, but not up and down).
+
+### Warp points ###
+
+The **warp points** are the points to which the players will teleport on certain events. To set these warp points, use the command `/ma setwarp [arena|lobby|spectator]`.
+
+* Go to the arena floor, where you want your players to be warped upon arena start, and type `/ma setwarp arena`.
+* Go to the lobby, where your iron block and signs are, and type `/ma setwarp lobby`
+* Go to the spectator area, where you want your players to be warped upon death/spectating, and type `/ma setwarp spectator`.
+
+### Spawnpoints ###
+
+Lastly, we need the spawnpoints for the monsters. There can be 1 or more spawnpoints (no upper bound). It is recommended to have a spawnpoint for every 16x16 square, such that the monsters will always be able to aggro the players. To add a spawnpoint, use the command `/ma addspawn <name>`.
+
+* Go to the arena floor, where you want your first spawnpoint to be, and type `/ma addspawn s1`, for example. The name can be anything, as long as it starts with a letter.
+* Repeat the first step with different names until you have all the spawnpoints you want.
+* If you want to remove a spawnpoint, type `/ma delspawn <name>`.
+
+Congratulations! You have now set up an arena! Type /ma join to test it out.
