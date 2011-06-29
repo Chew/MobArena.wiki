@@ -3,7 +3,9 @@
 * **Setting up the config-file**
 * [[Setting up the announcements-file]]
 * [[Setting up an arena]]
+* [[Setting up additional arenas]]
 * [[MobArena commands]]
+* [[FAQ]]
 
 ## The config-file ##
 
