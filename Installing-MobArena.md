@@ -16,9 +16,9 @@ Installing MobArena is as easy as these four steps:
 
 The folder structure is thus:
 
-    /plugins
+    plugins/
         MobArena.jar
-        /MobArena
+        MobArena/
             config.yml
             announcements.properties
 
