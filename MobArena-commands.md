@@ -3,9 +3,11 @@
 * [[Setting up the config-file]]
 * [[Setting up the announcements-file]]
 * [[Setting up an arena]]
-* **MobArena Commands**
+* [[Setting up additional arenas]]
+* **MobArena commands**
+* [[FAQ]]
 
-***
+## Commands ##
 
 Note: All MobArena commands start with `/ma`
 
