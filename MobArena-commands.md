@@ -49,6 +49,7 @@ Only admins (and the console, if it makes sense) can issue these commands. They 
 * `/ma arena` - Find out which arena is currently selected, and which arenas are available.
 * `/ma setarena <arena>` - Set the current arena to the arena with the given name.
 * `/ma addarena <arena>` - Create a new arena-node and set the current arena to it.
+* `/ma delarena <arena>` - Delete the arena with the given name.
 * `/ma setregion [p1|p2]` - Set the given region point.
 * `/ma setwarp [arena|lobby|spectator]` - Set the given warp point.
 * `/ma addspawn <spawn>` - Add a spawnpoint with the given name.
