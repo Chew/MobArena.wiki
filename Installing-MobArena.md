@@ -5,8 +5,6 @@
 * [[Setting up an arena]]
 * [[MobArena commands]]
 
-***
-
 ## Installing MobArena ##
 
 Installing MobArena is as easy as these four steps:
