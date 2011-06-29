@@ -39,7 +39,7 @@ Note about notation: `[true|false]` means the setting can take the values "true 
 
 ## global-settings ##
 
-The global settings are few, but important. Note that if `enabled: false`, no arenas can be joined, no matter what their individual `enabled` status is.
+The global settings are few, but important. Note that if `enabled: false`, no arenas can be joined, regardless of their individual `enabled` status.
 
 * `enabled: [true|false]` - This determines if MobArena is enabled or not. If set to `false`, players will not be able to join any arenas at all, regardless of what the arenas' individual statuses are.
 * `update-notification: [true|false]` - If true, MobArena will send a message to ops when they log on if a new version of MobArena is available.
@@ -48,6 +48,7 @@ The global settings are few, but important. Note that if `enabled: false`, no ar
 I recommend keeping `update-notification: true` and `repair-delay: 5` for normal users.
 
 ## classes ##
+
 The classes section is slightly more complicated. It is divided into _class-branches_, where each branch denotes the _name of the class_, and each branch has an `items`-node and an `armor`-node. These nodes specify which items and armor pieces each class has, respectively.
 
 The items can be written as either their [data value/type id](http://www.minecraftdatavalues.com/js.php), or as their [Material name/type](http://jd.bukkit.org/apidocs/org/bukkit/Material.html). The items are written in the notation `<item>:<amount>`. If the colon and amount are left out, the amount will default to 1. In this example, the **Archer** gets a wooden sword, a bow, 128 arrows and a grilled porkchop from his `items`-node (in Material names), and leather armor from his `armor`-node (in data values). Conversely, the **Knight** gets a diamond sword and 2 roasted porkchops, written in data values, as well as iron armor, written in Material names.
