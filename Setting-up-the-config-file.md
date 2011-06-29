@@ -9,7 +9,7 @@
 
 ## The config-file ##
 
-**Note: When editing the config-file, you MUST use spaces for indentation! Using tabs instead of spaces will give you errors!**
+_Note: When editing the config-file, you **MUST use spaces for indentation**! Using tabs instead of spaces will give you errors!_
 
 The config-file consists of 3 sections: `global-settings`, `classes`, and `arenas`. The default config-file that is generated when MobArena is first loaded looks something like this:
 
