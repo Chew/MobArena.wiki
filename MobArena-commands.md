@@ -52,6 +52,7 @@ Only admins (and the console, if it makes sense) can issue these commands. They 
 * `/ma delarena <arena>` - Delete the arena with the given name.
 * `/ma setregion [p1|p2]` - Set the given region point.
 * `/ma setwarp [arena|lobby|spectator]` - Set the given warp point.
+* `/ma spawnpoints` - Get a list of spawnpoints for the currently selected arena.
 * `/ma addspawn <spawn>` - Add a spawnpoint with the given name.
 * `/ma delspawn <spawn>` - Delete the spawnpoint with the given name.
 * `/ma auto-generate <arena>` - Auto-generate a new arena with the given name. The arena will be generated just below the player in the world they are standing in.
