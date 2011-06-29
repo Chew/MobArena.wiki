@@ -11,11 +11,11 @@
 
 Have a bug report or a suggestions? Why not look in the FAQ first, and see if it has an answer for you?
 
-**Q: How do I edit the config-file?**
-A: Just read the instructions, watch the video, and make sure you understand how the indention works; you CANNOT use tabs in YML-files, as this will make the YML parser throw an exception (see next question). Most of the YML-related exceptions are caused by people not understanding that tabs are not valid YML. Use Notepad++ or some other proper editor to edit the config-file, and use  [this YML-parser](http://yaml-online-parser.appspot.com/) to check that your file is well-formed. If you don't see any errors in the field on the right, your YML is probably good to go.
+* **Q: How do I edit the config-file?**
+* A: Just read the instructions, watch the video, and make sure you understand how the indention works; you CANNOT use tabs in YML-files, as this will make the YML parser throw an exception (see next question). Most of the YML-related exceptions are caused by people not understanding that tabs are not valid YML. Use Notepad++ or some other proper editor to edit the config-file, and use  [this YML-parser](http://yaml-online-parser.appspot.com/) to check that your file is well-formed. If you don't see any errors in the field on the right, your YML is probably good to go.
 
-**Q: Why am I getting an error about "snakeyaml"!**
-A: The snakeyaml exception happens because you tried to load MobArena with an ill-formed config-file. Correct your mistakes (i.e. don't use tabs instead of spaces), check with the [online YML-parser](http://yaml-online-parser.appspot.com/) and try again, perhaps this time with a _proper_ text-editor (see previous question).
+* **Q: Why am I getting an error about "snakeyaml"!**
+* A: The snakeyaml exception happens because you tried to load MobArena with an ill-formed config-file. Correct your mistakes (i.e. don't use tabs instead of spaces), check with the [online YML-parser](http://yaml-online-parser.appspot.com/) and try again, perhaps this time with a _proper_ text-editor (see previous question).
 
 **Q: Is MobArena multi-world compatible?**
 A: MobArena is fully multiworld compatible. Make sure that the `world`-node (of the arena in the config-file, see [[setting up the config-file]] for more details) correctly shows the name of the world you are using. If you are using a special multiworld plugin, let me know so I can add it as a soft dependency to MobArena.
