@@ -7,6 +7,8 @@
 
 ***
 
+## Installing MobArena ##
+
 Installing MobArena is as easy as these four steps:
 
 * _Stop_ your server.
