@@ -32,7 +32,7 @@ A: Everyone can use MobArena. You have a conflicting plugin.
 **Q: It says I must be an op to use that command, but I am admin!**
 A: Yes, you're an "admin" (probably through some sort of Permissions-like plugin), not an op. Ops are specified in the `ops.txt` file in the server folder. Add your name in that file and you're good to go.
 
-**Q: I set everything up and joined the arena, but no mobs are spawning!**
+**Q: I set everything up and joined the arena, but no monsters are spawning!**
 A: You have a conflicting plugin. Try disabling all other plugins first. MultiVerse is known to conflict with MobArena. A user has reported that [setting MultiVerse's `[mobs: false]` solves this conflict](http://forums.bukkit.org/threads/fun-mobarena-v0-91-1-become-a-mob-fighting-gladiator-860.19144/page-32#post-388628).
 
 **Q: There is a problem with animals not spawning when I use MobArena!**
@@ -43,6 +43,9 @@ A: This is what's meant to happen. MobArena isn't meant to be a tedious, boring,
 
 **Q: I set up an arena, but now I can't edit it!**
 A: You can. There is a command that turns off block protection for editing purposes. See [[MobArena commands]] for more details.
+
+**Q: What are the extra folders for? Some of them seem to be empty.**
+A: MobArena creates 3 folders within its own folder: `inventories`, `regions`, `agbackup`. The first folder holds temporary files for player inventories. If no arenas are running, this folder should be empty. If some files remain after a server crash, it means some players haven't had their inventories recovered. This can be resolved by typing `/ma restore`. The second folder holds temporary files for arena regions. These are used to rebuild the arena regions at arena end. The last folder holds regions for the patches that auto-generated arenas overwrite.
 
 **Q: OMG, people can cheat if they put their class items in chests!**
 A: Yes, and they can also burn to death or drown if you put lava or water in the lobby. Also, if you make it so people can leave the lobby, they can just join, pick a class and never leave. I'm sorry to say this, but I am never going to write a single line of code that fixes any of these "problems", when the most obvious solutions are to 1) not place any chests in the lobby (why the heck would you do that anyway?), and 2) make the lobby so you can't just walk out of it.
