@@ -14,4 +14,4 @@ Installing MobArena is as easy as these four steps:
 * Place the jar-file in your server's _plugins_-folder.
 * _Start_ the server again. This process will generate a config-file and an announcements-file.
 
-At this point in time, you'll probably want to skip to [[setting up an arena]], but make sure to have a look at [[setting up the config-file]] to your liking. 
+At this point in time, you're probably eager to skip ahead to [[setting up an arena]], but make sure to have a look at [[setting up the config-file]] to your liking. The config-file is where you customize the MobArena settings, classes, waves, and rewards.
