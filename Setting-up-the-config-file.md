@@ -74,10 +74,10 @@ For every bone (Material name: `bone`, data value: `352`) in a class' items-list
 This section is by far the largest, and it is divided into several smaller branches. In the above example, `default` denotes the _name_ of the default arena. This name can be altered, but it must contain no spaces (use underscores instead). The arena name is significant when a server has multiple arenas and no Master Lobby (will be featured later). Let's go over the different branches:
 
 ### settings ###
-The settings-branch is quite extensive, and it is basically just a bunch of toggles (on/off, true/false) with a few number-based settings.
+The settings-branch is quite extensive, and besides the `world`-node, it is basically just a bunch of toggles (on/off, true/false), though a few are number-based.
 
-* `world: <name>` - The name of the world the arena resides in.
 * `enabled: [true|false]` - If false, players cannot join the arena.
+* `world: <name>` - The name of the world the arena resides in.
 * `protect: [true|false]` - If false, the arena will not be protected from explosions and players breaking the blocks.
 * `wave-clear: [true|false]` - If true, no monsters will spawn before all monsters of the previous wave have been slain.
 * `detonate-creepers: [true|false]` - If true, all Creepers in the arena will be detonated right before the next wave spawns. Does not work with wave-clear: true!
