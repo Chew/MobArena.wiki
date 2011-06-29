@@ -12,6 +12,7 @@
 Have a bug report or a suggestions? Why not look in the FAQ first, and see if it has an answer for you?
 
 **Q: How do I edit the config-file?**
+
 A: Just read the instructions, watch the video, and make sure you understand how the indention works; you CANNOT use tabs in YML-files, as this will make the YML parser throw an exception (see next question). Most of the YML-related exceptions are caused by people not understanding that tabs are not valid YML. Use Notepad++ or some other proper editor to edit the config-file, and use  [this YML-parser](http://yaml-online-parser.appspot.com/) to check that your file is well-formed. If you don't see any errors in the field on the right, your YML is probably good to go.
 
 **Q: Why am I getting an error about "snakeyaml"!**
