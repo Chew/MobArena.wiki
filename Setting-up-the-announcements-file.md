@@ -11,7 +11,7 @@
 
 _Note: You cannot add or remove announcements. If MobArena detects invalid announcement-keys, it will throw an error in the console. If a key is deleted, it will be recreated with a default value upon reload._
 
-The announcements-file, `plugins/MobArena/announcements.properties`, is a collection of **keys** and **values** in the format `key=value`. The keys denote what type of context the values will be printed in. For instance, the default value for the key `ARENA_START` is `Let the slaughter begin!`. This means that when an arena starts, it will print "Let the slaughter begin!" to all players in and around the arena.
+The announcements-file, `plugins/MobArena/announcements.properties`, is a collection of **keys** and **values** in the format `key=value`. The keys denote in what type of context the values will be printed. For instance, the default value for the key `ARENA_START` is `Let the slaughter begin!`. This means that when an arena starts, it will print "Let the slaughter begin!" to all players in and around the arena.
 
 ### Variables ###
 
@@ -67,4 +67,4 @@ Here's a list of all the keys and a short description of when their values are p
     MISC_LIST_PLAYERS      - List of live players [P]
     MISC_NONE              - None/empty tag
 
-Customize these however you want! If you want to translate to a language you are fluent in, feel free to do so, and send me your announcements-file.
+Customize these however you want! If you want to translate to a language you are fluent in, feel free to do so, and send me your announcements-file for others to use.
