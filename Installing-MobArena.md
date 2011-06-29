@@ -9,10 +9,10 @@
 
 Installing MobArena is as easy as these four steps:
 
-* _Stop_ your server.
+* **Stop** your server.
 * Download the jar-file from the forum thread.
-* Place the jar-file in your server's _plugins_-folder.
-* _Start_ the server again. This process will generate a config-file (config.yml) and an announcements-file (announcements.properties) in the plugins/MobArena-folder.
+* Place the jar-file in your server's **plugins**-folder.
+* **Start** the server again. This process will generate a **config**-file (config.yml) and an **announcements**-file (announcements.properties) in the plugins/MobArena-folder.
 
 The folder structure is thus:
 
