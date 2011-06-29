@@ -5,7 +5,7 @@
 * [[Setting up an arena]]
 * [[MobArena commands]]
 
-***
+## The config-file ##
 
 The config-file consists of 3 sections: **global-settings**, **classes**, and **arenas**. The default config-file that is generated when MobArena is first loaded looks something like this:
 
