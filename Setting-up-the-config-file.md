@@ -99,13 +99,15 @@ I recommend the default settings, but most of them can be changed without proble
 
 The waves-branch denotes the **distribution/probability** of monsters spawning. Note that this is **not** amounts/counts. With a value of 0, that monster will never spawn. With a value greater than 0, the monster will spawn depending on the values of all the other monsters. In the following example, every wave should (statistically, on average) spawn twice as many zombies as skeletons, and five times as many skeletons as creepers (spiders and wolves will not spawn) on the default waves:
 
-    waves:
+    arenas:
         default:
-            zombies: 10
-            skeletons: 5
-            creepers: 1
-            spiders: 0
-            wolves: 0
+            waves:
+                default:
+                    zombies: 10
+                    skeletons: 5
+                    creepers: 1
+                    spiders: 0
+                    wolves: 0
 
 Note that Ghasts and Giants are a bit wonky. Ghasts' fireballs are known to break arena walls, and Giants require at least 14 blocks of "air" between the floor and a possible ceiling.
 
@@ -115,14 +117,16 @@ The rewards-section denotes which rewards the arena players can win in the arena
 
 In the following example, players will receive either four arrows or a gold bar every 3 waves (3, 6, 9, 12, etc.), and a diamond every 10 waves (10, 20, 30, etc.), as well as an iron tool on wave 7 (only on wave 7), and a diamond sword on wave 19 (only on wave 19):
 
-    rewards:
-        waves:
-            every:
-                '3': arrow:4, gold_ingot
-                '10': diamond
-            after:
-                '7': iron_spade, iron_hoe, iron_axe, iron_pickaxe
-                '19': diamond_sword
+    arenas:
+        default:
+            rewards:
+                waves:
+                    every:
+                        '3': arrow:4, gold_ingot
+                        '10': diamond
+                    after:
+                        '7': iron_spade, iron_hoe, iron_axe, iron_pickaxe
+                        '19': diamond_sword
 
 Note that the wave numbers **must be enclosed by apostrophes (')**, or MobArena will throw YAML-errors.
 
