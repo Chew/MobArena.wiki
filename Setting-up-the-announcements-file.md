@@ -1,4 +1,3 @@
-
 ### Table of Contents ###
 * [[Installing MobArena]]
 * [[Setting up the config-file]]
@@ -67,3 +66,5 @@ Here's a list of all the keys and a short description of when their values are p
     MISC_LIST_ARENAS       - List of arenas [P]
     MISC_LIST_PLAYERS      - List of live players [P]
     MISC_NONE              - None/empty tag
+
+Customize these however you want! If you want to translate to a language you are fluent in, feel free to do so, and send me your announcements-file.
