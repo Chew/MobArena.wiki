@@ -3,9 +3,11 @@
 * [[Setting up the config-file]]
 * [[Setting up the announcements-file]]
 * **Setting up an arena**
+* [[Setting up additional arenas]]
 * [[MobArena commands]]
+* [[FAQ]]
 
-***
+## Arena Setup ##
 
 _Note: This guide will not teach you how to build an arena block by block. I assume that you have an arena already built and ready to be set up._
 
