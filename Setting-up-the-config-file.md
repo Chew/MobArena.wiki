@@ -17,8 +17,8 @@ The config-file, `plugins/MobArena/config.yml`, consists of 3 sections: `global-
     global-settings:
         update-notification: true
         enabled: true
-        commands-allowed: /list
         repair-delay: 5
+        commands-allowed: /list
     classes:
         Knight:
             items: diamond_sword, grilled_pork:2
@@ -49,6 +49,7 @@ The `global-settings` are few, but important. Note that if `enabled: false`, no 
 * `enabled: [true|false]` - This determines if MobArena is enabled or not. If set to `false`, players will not be able to join any arenas at all, regardless of what the arenas' individual statuses are.
 * `update-notification: [true|false]` - If true, MobArena will send a message to ops when they log on if a new version of MobArena is available.
 * `repair-delay: <time>` - The time in _server ticks_ (20 ticks = 1 second) between explosions and block reparation. If set to `0`, explosions are completely cancelled out (meaning there will be no explosion animation, and no blocks will get destroyed at all), which also means player-placed blocks will not be blown up.
+* `allowed-commands: <com1>, <com2>, ...` - A comma-separated list of the commands that players are allowed to use while in the lobby and/or arena. This is useful if you don't want players to use teleport-commands, flying carpets, kill commands, etc. If you write the command WITH its forward-slash, the entire command and all "sub-commands" will be allowed. For instance, writing `/kill` will allow both `/kill`, `/kill Sausageman22` and `/kill Notch`. Writing the command WITHOUT its forward-slash will allow only that specific command or "sub-command". Writing `kill` will thus ONLY allow `/kill`, but not `/kill Sausageman22`.
 
 I recommend keeping `update-notification: true` and `repair-delay: 5` for typical use.
 
