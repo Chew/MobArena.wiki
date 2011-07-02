@@ -2,49 +2,59 @@
 * [[Installing MobArena]]
 * [[Setting up the config-file]]
 * [[Setting up the announcements-file]]
-* **Setting up an arena**
+* [[Setting up an arena]]
 * [[Setting up additional arenas]]
-* [[MobArena commands]]
+* **MobArena commands**
 * [[FAQ]]
 
-## Arena Setup ##
+## Commands ##
 
-_Note: This guide will not teach you how to build an arena block by block. I assume that you have an arena already built and ready to be set up._
+Note: All MobArena commands start with `/ma`
 
-For MobArena to work, you need not only the arena itself, but also a **lobby**. The lobby serves as the place where your players pick their arena class before the arena actually starts.
+### Player commands ###
 
-## Make a lobby ##
+These commands can be issued by all players. They include joining, leaving, spectating and listing arenas as well as listing players.
 
-A well-formed lobby has an **iron block**, which the players will punch when they are ready, and a **sign for every class** in the config-file (by default: Knight, Archer, Tank, Chef, Oddjob). The class names must be written on the first line of the signs (caps-sensitive), and it cannot have any colors or other effects associated with it.
+* `/ma join` or `/ma j` - Join the arena if only one exists. Otherwise, join the Master Lobby (will be featured later).
+* `/ma join <arena>` or `/ma j <arena>` - Join the arena with the specified name.
+* `/ma leave` or `/ma l` - Leave the current arena, or the spectator area.
+* `/ma notready` - Get a list of all players who aren't ready.
+* `/ma spectate` or `/ma spec` - Spectate the arena if only one exists.
+* `/ma spectate <arena>` or `/ma spec <arena>` - Spectate the arena with the specified name.
+* `/ma arenas` - Get a list of all arenas. Green names are enabled, gray names are disabled.
+* `/ma players` - Get a list of all arena players.
+* `/ma players <arena>` - Get a list of arena players in the specified arena.
+* `/ma restore` - Restore inventory if possible. This can be used if a player loses their inventory due to a server crash, and will only work if the inventory backup file is intact.
 
-## Setting up the arena ##
+### Admin commands ###
 
-With an arena and an associated lobby built and ready, we can now set the whole thing up.
+Only admins and the console can issue these commands. They include forcefully starting or ending arenas, enabling/disabling individual arenas or MobArena entirely.
 
-### Arena region ###
+* `/ma enable` - Enable MobArena.
+* `/ma disable` - Disable MobArena.
+* `/ma enable <arena>` - Enable the arena with the specified name.
+* `/ma disable <arena>` - Disable the arena with the specified name.
+* `/ma protect <arena> [true|false]` - If false, the specified arena will not be protected against destruction.
+* `/ma force end` - Forcefully end all arenas.
+* `/ma force end <arena>` - Forcefully end the arena with the specified name; forces all players to leave.
+* `/ma force start <arena>` - Forcefully start the arena with the specified name; forces all players who aren't ready to leave.
+* `/ma notready <arena>` - Get a list of all players in the given arena who aren't ready.
+* `/ma restore <player>` - Restore the inventory of the player with the given name, if possible.
+* `/ma config reload` - Reload the config-file into memory. This is useful if changes are made in the config-file while the server is running.
 
-Firstly, let's set up the **arena region**: `p1` and `p2`. These two points should span the entire arena region, lobby and spectator area. The reason for this is that all protection, cleanup and announcements work inside of this region. To set the region, use the command `/ma setregion [p1|p2]`.
+### Setup commands ###
 
-* Go to the first corner of the region and type `/ma setregion p1`.
-* Go to the other corner of the region and type `/ma setregion p2`.
-* If the region is not entirely covered, you can use `/ma expandregion <amount> [up|down|out]` to expand the region an amount of blocks, either up, down or out (North, South, East and West, but not up and down).
+Only admins (and the console, if it makes sense) can issue these commands. They include setting warp points, spawnpoints and region points.
 
-**Note:** Once the arena region is defined, the region will be protected against block breaking and block placing. To edit the arena blocks, you must type `/ma editarena <arena> [true|false]` to turn edit mode on/off.
-
-### Warp points ###
-
-The **warp points** are the points to which the players will teleport on certain events. To set these warp points, use the command `/ma setwarp [arena|lobby|spectator]`.
-
-* Go to the arena floor, where you want your players to be warped upon arena start, and type `/ma setwarp arena`.
-* Go to the lobby, where your iron block and signs are, and type `/ma setwarp lobby`
-* Go to the spectator area, where you want your players to be warped upon death/spectating, and type `/ma setwarp spectator`.
-
-### Spawnpoints ###
-
-Lastly, we need the spawnpoints for the monsters. There can be 1 or more spawnpoints (no upper bound). It is recommended to have a spawnpoint for every 16x16 square, such that the monsters will always be able to aggro the players. To add a spawnpoint, use the command `/ma addspawn <name>`. Note that the spawn algorithm will only spawn monsters on spawnpoints with players in a 16-block radius.
-
-* Go to the arena floor, where you want your first spawnpoint to be, and type `/ma addspawn s1`, for example. The name can be anything, as long as it starts with a letter.
-* Repeat the first step with different names until you have all the spawnpoints you want.
-* If you want to remove a spawnpoint, type `/ma delspawn <name>`.
-
-Congratulations! You have now set up an arena! Type /ma join to test it out.
+* `/ma arena` - Find out which arena is currently selected, and which arenas are available.
+* `/ma setarena <arena>` - Set the current arena to the arena with the given name.
+* `/ma addarena <arena>` - Create a new arena-node and set the current arena to it.
+* `/ma delarena <arena>` - Delete the arena with the given name.
+* `/ma editarena <arena> [true|false]` - Turn arena editing on/off.
+* `/ma setregion [p1|p2]` - Set the given region point.
+* `/ma setwarp [arena|lobby|spectator]` - Set the given warp point.
+* `/ma spawnpoints` - Get a list of spawnpoints for the currently selected arena.
+* `/ma addspawn <spawn>` - Add a spawnpoint with the given name.
+* `/ma delspawn <spawn>` - Delete the spawnpoint with the given name.
+* `/ma auto-generate <arena>` - Auto-generate a new arena with the given name. The arena will be generated just below the player in the world they are standing in.
+* `/ma auto-degenerate <arena>` - Degenerate the arena with the given name, effectively restoring the patch that was "bulldozed" with the auto-generator.
