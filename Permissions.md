@@ -54,7 +54,7 @@ Here's a list of all the keys and a short description of when their values are p
     FORCE_END_IDLE           - Arena ends due to max idle time exceeding [P]
     REWARDS_GIVE             - Player receives rewards after arena end [P]
     LOBBY_CLASS_PICKED       - Player punches a class sign [P]
-    LOBBY_CLASS_PERMISSION   - , but does not have permission [P]
+    LOBBY_CLASS_PERMISSION   - ..., but does not have permission [P]
     LOBBY_PLAYER_READY       - Player punches the iron block [P]
     LOBBY_DROP_ITEM          - Player tries to drop an item in the lobby [P]
     LOBBY_PICK_CLASS         - Player punches the iron block, but hasn't picked a class yet [P]
