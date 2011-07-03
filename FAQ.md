@@ -5,6 +5,7 @@
 * [[Setting up an arena]]
 * [[Setting up additional arenas]]
 * [[MobArena commands]]
+* [[Permissions]]
 * **FAQ**
 
 ## Frequently Asked Questions ##
@@ -35,8 +36,8 @@ A: Yes, you're an "admin" (probably through some sort of Permissions-like plugin
 **Q: I set everything up and joined the arena, but no monsters are spawning!**
 A: You have a conflicting plugin. Try disabling all other plugins first. MultiVerse is known to conflict with MobArena. A user has reported that [setting MultiVerse's `[mobs: false]` solves this conflict](http://forums.bukkit.org/threads/fun-mobarena-v0-91-1-become-a-mob-fighting-gladiator-860.19144/page-32#post-388628).
 
-**Q: There is a problem with animals not spawning when I use MobArena!**
-A: There are some issues with the spawn overriding. Set spawn-monsters=true in your world, and you'll be good to go? Don't want to enable monsters? Sissy.
+**Q: Why can't I eat cookies, or use other items that give me half a heart of health, in the arena?**
+A: Short answer: Because all health gains with half a heart get cancelled as a workaround for the spawn overriding. Long answer: With spawn-monsters=false, players regain health over time. To make MobArena still spawn monsters, I am required to either set spawn-monsters=true, and cancel all spawn events outside of the arena. Spawn events are spammed every tick if a certain amount of monsters don't exist in the world, so this creates massive lag. Instead, I cancel the health regain events if they have a value of half a heart, which unfortunately also means cookies are cancelled. I may make a workaround for the workaround to allow cookies at some point.
 
 **Q: Why do the waves continue to spawn before I am finished with the previous ones?**
 A: This is what's meant to happen. MobArena isn't meant to be a tedious, boring, drawn-out kite-fest. If you insist on the "clearance" type of playing, set `wave-clear: true` for your arena in the config-file.
