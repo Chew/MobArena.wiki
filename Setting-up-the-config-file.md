@@ -5,6 +5,7 @@
 * [[Setting up an arena]]
 * [[Setting up additional arenas]]
 * [[MobArena commands]]
+* [[Permissions]]
 * [[FAQ]]
 
 ## The config-file ##
