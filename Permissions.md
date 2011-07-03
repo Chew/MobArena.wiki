@@ -1,73 +1,54 @@
 ### Table of Contents ###
 * [[Installing MobArena]]
 * [[Setting up the config-file]]
-* **Setting up the announcements-file**
+* [[Setting up the announcements-file]]
 * [[Setting up an arena]]
 * [[Setting up additional arenas]]
 * [[MobArena commands]]
-* [[Permissions]]
+* **Permissions**
 * [[FAQ]]
 
-## The announcements-file ##
+## Permissions ##
 
-_Note: You cannot add or remove announcements. If MobArena detects invalid announcement-keys, it will throw an error in the console. If a key is deleted, it will be recreated with a default value upon reload._
+Permissions **is NOT required** for MobArena to work, but if you want that extra bit of control, here's a rundown of the different types of permissions nodes you can use with MobArena.
 
-The announcements-file, `plugins/MobArena/announcements.properties`, is a collection of **keys** and **values** in the format `key=value`. The keys denote in what type of context the values will be printed. For instance, the default value for the key `ARENA_START` is `Let the slaughter begin!`. This means that when an arena starts, it will print "Let the slaughter begin!" to all players in and around the arena.
+### Commands ###
 
-### Variables ###
+The the following permissions nodes relate solely to MobArena commands. The nodes should be self-explanatory, but do note that the first four nodes each cover two commands. Most notably `mobarena.admin.enable`, which covers both enabling and disabling arenas and MobArena in its entirety.
 
-Some of the keys have values with a percentage character `%`. This character is a _variable_, which will be replaced by a player name, wave number, list of players/arenas, class name, etc, when printed. It is not possible to add variables to announcements that don't have variables by default.
+    mobarena.use.join                   /ma join, /ma j
+    mobarena.use.leave                  /ma leave, /ma l
+    mobarena.use.spectate               /ma spectate, /ma spec
+    
+    mobarena.admin.enable               /ma enable, /ma disable
+    mobarena.admin.protect
+    mobarena.admin.force.end
+    mobarena.admin.force.start
+    mobarena.admin.config.reload
+    
+    mobarena.setup.arena
+    mobarena.setup.setarena
+    mobarena.setup.addarena
+    mobarena.setup.delarena
+    mobarena.setup.editarena
+    mobarena.setup.setregion
+    mobarena.setup.expandregion
+    mobarena.setup.setwarp
+    mobarena.setup.spawnpoints
+    mobarena.setup.addspawn
+    mobarena.setup.delspawn
+    mobarena.setup.autogenerate
+    mobarena.setup.autodegenerate
 
-### What the keys mean ###
+I recommend simply giving `mobarena.use.*` to all users, `mobarena.admin.*` to anyone you trust to enable and disable arenas if anything goes wrong; these commands can't break the arenas, so they're "safe" to give to a couple of people. Keep `mobarena.setup.*` to yourself (as the server host), however, and maybe a few other people you really trust with these commands.
 
-Here's a list of all the keys and a short description of when their values are printed. The letters in the brackets denote A for "all", meaning all players within the arena region (including spectators), and P for "player", meaning just one player.
+Note that _all ops_ (in ops.txt) can use the `mobarena.admin` and `mobarena.setup` commands, regardless of their permissions.
 
-    Key                        Event
-    -----------------------------------------------------------------------------------------------
-    ARENA_START              - Arena is started [A]
-    ARENA_END                - Arena ends [A]
-    ARENA_DOES_NOT_EXIST     - Joining/spectating/deleting an arena that doesn't exist
-    JOIN_PLAYER_JOINED       - Player successfully joins an arena [P]
-    JOIN_NOT_ENABLED         - Player tries to join, but MobArena is disabled [P]
-    JOIN_IN_OTHER_ARENA      - ..., but they are already in an arena [P]
-    JOIN_ARENA_NOT_ENABLED   - ..., but this arena is disabled [P]
-    JOIN_ARENA_NOT_SETUP     - ..., but this arena has not been set up [P]
-    JOIN_ARENA_IS_RUNNING    - ..., but this arena has already started [P]
-    JOIN_ALREADY_PLAYING     - ..., but they are already in this arena [P]
-    JOIN_ARG_NEEDED          - ..., but multiple arenas exist, and no name was provided [P]
-    JOIN_EMPTY_INV           - ..., but their inventory isn't empty [P]
-    JOIN_STORE_INV_FAIL      - ..., but their inventory couldn't be saved to file [P]
-    LEAVE_PLAYER_LEFT        - Player successfully leaves an arena [P]
-    LEAVE_NOT_PLAYING        - Player tries to leave, but they are not in an arena [P]
-    PLAYER_DIED              - Player dies [P]
-    SPEC_PLAYER_SPECTATE     - Player joins the spectator arena [P]
-    SPEC_NOT_RUNNING         - Player tries to spectate, but the arena hasn't started [P]
-    SPEC_ARG_NEEDED          - ..., but multiple arenas exist, and no name was provided [P]
-    SPEC_EMPTY_INV           - ..., but their inventory isn't empty [P]
-    SPEC_ALREADY_PLAYING     - ..., but they are already in an arena [P]
-    NOT_READY_PLAYERS        - List of players who aren't ready [P]
-    FORCE_START_STARTED      - Op/console force starts arena [P]
-    FORCE_START_RUNNING      - Op/console tries to force start, but arena has already started. [P]
-    FORCE_START_NOT_READY    - ..., but no players are ready [P]
-    FORCE_END_ENDED          - Op/console force ends arena [P]
-    FORCE_END_EMPTY          - Op/console tries to force end, but the arena is empty [P]
-    FORCE_END_IDLE           - Arena ends due to max idle time exceeding [P]
-    REWARDS_GIVE             - Player receives rewards after arena end [P]
-    LOBBY_CLASS_PICKED       - Player punches a class sign [P]
-    LOBBY_CLASS_PERMISSION   - ..., but does not have permission [P]
-    LOBBY_PLAYER_READY       - Player punches the iron block [P]
-    LOBBY_DROP_ITEM          - Player tries to drop an item in the lobby [P]
-    LOBBY_PICK_CLASS         - Player punches the iron block, but hasn't picked a class yet [P]
-    LOBBY_RIGHT_CLICK        - Player tries to right-click in the lobby [P]
-    WARP_TO_ARENA            - Player from outside tries to warp into an arena [P]
-    WARP_FROM_ARENA          - Player in arena tries to warp out [P]
-    WAVE_DEFAULT             - Default wave spawns [A]
-    WAVE_SPECIAL             - Special wave spawns [A]
-    WAVE_REWARD              - Player earns a reward during arena play [P]
-    MISC_LIST_ARENAS         - List of arenas [P]
-    MISC_LIST_PLAYERS        - List of live players [P]
-    MISC_COMMAND_NOT_ALLOWED - Player tries to use a command that isn't allowed [P]
-    MISC_NO_ACCESS           - Player doesn't have access to command [P]
-    MISC_NONE                - None/empty tag
+### Classes ###
 
-Customize these however you want! If you want to translate to a language you are fluent in, feel free to do so, and send me your announcements-file for others to use.
+With the `mobarena.classes.<class>` nodes you can keep certain classes for certain users. Simply insert the class name and you're good to go. Here's an example of nodes that allow the user/group to use the Archer and Oddjob classes.
+
+    mobarena.classes.Archer
+    mobarena.classes.Oddjob
+
+I recommend letting everyone enjoy all the classes, but this could be used in combination with "leveling" plugins to allow players to use "better" classes at higher levels.
