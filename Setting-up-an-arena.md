@@ -5,6 +5,7 @@
 * **Setting up an arena**
 * [[Setting up additional arenas]]
 * [[MobArena commands]]
+* [[Permissions]]
 * [[FAQ]]
 
 ## Arena Setup ##
@@ -29,6 +30,8 @@ Firstly, let's set up the **arena region**: `p1` and `p2`. These two points shou
 * Go to the other corner of the region and type `/ma setregion p2`.
 * If the region is not entirely covered, you can use `/ma expandregion <amount> [up|down|out]` to expand the region an amount of blocks, either up, down or out (North, South, East and West, but not up and down).
 
+**Note:** Once the arena region is defined, the region will be protected against block breaking and block placing. To edit the arena blocks, you must type `/ma editarena <arena> [true|false]` to turn edit mode on/off.
+
 ### Warp points ###
 
 The **warp points** are the points to which the players will teleport on certain events. To set these warp points, use the command `/ma setwarp [arena|lobby|spectator]`.
@@ -39,7 +42,7 @@ The **warp points** are the points to which the players will teleport on certain
 
 ### Spawnpoints ###
 
-Lastly, we need the spawnpoints for the monsters. There can be 1 or more spawnpoints (no upper bound). It is recommended to have a spawnpoint for every 16x16 square, such that the monsters will always be able to aggro the players. To add a spawnpoint, use the command `/ma addspawn <name>`.
+Lastly, we need the spawnpoints for the monsters. There can be 1 or more spawnpoints (no upper bound). It is recommended to have a spawnpoint for every 16x16 square, such that the monsters will always be able to aggro the players. To add a spawnpoint, use the command `/ma addspawn <name>`. Note that the spawn algorithm will only spawn monsters on spawnpoints with players in a 16-block radius.
 
 * Go to the arena floor, where you want your first spawnpoint to be, and type `/ma addspawn s1`, for example. The name can be anything, as long as it starts with a letter.
 * Repeat the first step with different names until you have all the spawnpoints you want.
