@@ -43,7 +43,7 @@ A: Short answer: Because all health gains with half a heart get cancelled as a w
 A: This is what's meant to happen. MobArena isn't meant to be a tedious, boring, drawn-out kite-fest. If you insist on the "clearance" type of playing, set `wave-clear: true` for your arena in the config-file.
 
 **Q: I set up an arena, but now I can't edit it!**
-A: You can. There is a command that turns off block protection for editing purposes. See [[MobArena commands]] for more details.
+A: You can. There is a command that turns off block protection for editing purposes, such that breaking and placing blocks is possible (`/ma editarena <arena name>`). See [[MobArena commands]] for more details.
 
 **Q: What are the extra folders for? Some of them seem to be empty.**
 A: MobArena creates 3 folders within its own folder: `inventories`, `regions`, `agbackup`. The first folder holds temporary files for player inventories. If no arenas are running, this folder should be empty. If some files remain after a server crash, it means some players haven't had their inventories recovered. This can be resolved by typing `/ma restore`. The second folder holds temporary files for arena regions. These are used to rebuild the arena regions at arena end. The last folder holds regions for the patches that auto-generated arenas overwrite.
