@@ -22,6 +22,7 @@ The the following permissions nodes relate solely to MobArena commands. The node
     
     mobarena.admin.enable               /ma enable, /ma disable
     mobarena.admin.protect
+    mobarena.admin.restore
     mobarena.admin.force.end
     mobarena.admin.force.start
     mobarena.admin.config.reload
