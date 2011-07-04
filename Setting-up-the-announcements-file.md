@@ -10,7 +10,7 @@
 
 ## The announcements-file ##
 
-**Language files:** [French (thanks adreide)](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_fr.properties) [Danish](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_da.properties) [Pirate](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_pirate.properties)
+**Language files:** [French](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_fr.properties) (thanks adreide) |  [Danish](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_da.properties) |  [Pirate](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_pirate.properties)
 
 _Note: You cannot add or remove announcements. If MobArena detects invalid announcement-keys, it will throw an error in the console. If a key is deleted, it will be recreated with a default value upon reload._
 
