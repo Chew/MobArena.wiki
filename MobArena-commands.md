@@ -25,7 +25,6 @@ These commands can be issued by all players. They include joining, leaving, spec
 * `/ma arenas` - Get a list of all arenas. Green names are enabled, gray names are disabled.
 * `/ma players` - Get a list of all arena players.
 * `/ma players <arena>` - Get a list of arena players in the specified arena.
-* `/ma restore` - Restore inventory if possible. This can be used if a player loses their inventory due to a server crash, and will only work if the inventory backup file is intact.
 
 ### Admin commands ###
 
