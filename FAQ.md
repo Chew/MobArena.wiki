@@ -33,6 +33,9 @@ A: Everyone can use MobArena. You have a conflicting plugin.
 **Q: It says I must be an op to use that command, but I am admin!**
 A: Yes, you're an "admin" (probably through some sort of Permissions-like plugin), not an op. Ops are specified in the `ops.txt` file in the server folder. Add your name in that file and you're good to go.
 
+**Q: I get a "Failed to store inventory" error and can't join!**
+A: You messed something up. As an admin, use the restore command to restore the player's inventory, or delete the inventory-file for the player in the `/plugins/MobArena/inventories` folder.
+
 **Q: I set everything up and joined the arena, but no monsters are spawning!**
 A: You have a conflicting plugin. Try disabling all other plugins first. MultiVerse is known to conflict with MobArena. A user has reported that [setting MultiVerse's `[mobs: false]` solves this conflict](http://forums.bukkit.org/threads/fun-mobarena-v0-91-1-become-a-mob-fighting-gladiator-860.19144/page-32#post-388628).
 
