@@ -10,7 +10,7 @@
 
 ## The announcements-file ##
 
-**Language files:** [French](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_fr.properties) (thanks adreide) |  [Danish](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_da.properties) |  [Pirate](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_pirate.properties)
+**Language packs:** [French](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_fr.properties) |  [Danish](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_da.properties) |  [Pirate](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_pirate.properties)
 
 _Note: You cannot add or remove announcements. If MobArena detects invalid announcement-keys, it will throw an error in the console. If a key is deleted, it will be recreated with a default value upon reload._
 
@@ -73,3 +73,5 @@ Here's a list of all the keys and a short description of when their values are p
     MISC_NONE                - None/empty tag
 
 Customize these however you want! If you want to translate to a language you are fluent in, feel free to do so, and send me your announcements-file for others to use.
+
+Thanks to adreide for the French language pack.
