@@ -10,6 +10,8 @@
 
 ## The announcements-file ##
 
+**Language files:** [French (thanks adreide)](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_fr.properties) [Danish](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_da.properties) [Pirate](https://github.com/garbagemule/MobArena/blob/master/language%20files/announcements_pirate.properties)
+
 _Note: You cannot add or remove announcements. If MobArena detects invalid announcement-keys, it will throw an error in the console. If a key is deleted, it will be recreated with a default value upon reload._
 
 The announcements-file, `plugins/MobArena/announcements.properties`, is a collection of **keys** and **values** in the format `key=value`. The keys denote in what type of context the values will be printed. For instance, the default value for the key `ARENA_START` is `Let the slaughter begin!`. This means that when an arena starts, it will print "Let the slaughter begin!" to all players in and around the arena.
