@@ -27,10 +27,19 @@ With an arena and an associated lobby built and ready, we can now set the whole 
 Firstly, let's set up the **arena region**: `p1` and `p2`. These two points should span the entire arena region, lobby and spectator area. The reason for this is that all protection, cleanup and announcements work inside of this region. To set the region, use the command `/ma setregion [p1|p2]`.
 
 * Go to the first corner of the region and type `/ma setregion p1`.
-* Go to the other corner of the region and type `/ma setregion p2`.
-* If the region is not entirely covered, you can use `/ma expandregion <amount> [up|down|out]` to expand the region an amount of blocks, either up, down or out (North, South, East and West, but not up and down).
+* Go to the diagonally opposite corner of the region and type `/ma setregion p2`.
+* The 3-dimensional box or "cuboid" that these two points now span is the arena region.
+* If the arena is not entirely covered, you can use `/ma expandregion <amount> [up|down|out]` to expand the region an amount of blocks, either up, down or out (North, South, East and West, but not up and down).
 
 **Note:** Once the arena region is defined, the region will be protected against block breaking and block placing. To edit the arena blocks, you must type `/ma editarena <arena> [true|false]` to turn edit mode on/off.
+
+### Lobby region (optional) ###
+
+If (for some reason) it isn't plausible to make the arena region cover the lobby, it is possible to define a _lobby region_ for the arena. This is done in the same way as with the arena region, however the commands are now `/ma setlobbyregion [l1|l2]` (note the lower case L instead of p), and `/ma expandlobbyregion <amount> [up|down|out]`.
+
+The lobby region is then treated as if it was part of the arena region for all events.
+
+Note: If you wish to get rid of a lobby region, simply delete the two coordinates `l1` and `l2` for the arena in the config-file and type `/ma config reload`.
 
 ### Warp points ###
 
