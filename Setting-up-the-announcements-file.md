@@ -74,4 +74,4 @@ Here's a list of all the keys and a short description of when their values are p
 
 Customize these however you want! If you want to translate to a language you are fluent in, feel free to do so, and send me your announcements-file for others to use.
 
-Thanks to adreide for the French language pack.
+Thanks to adreide and Nicogeta for the French language pack :)
