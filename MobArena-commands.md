@@ -52,8 +52,11 @@ Only admins (and the console, if it makes sense) can issue these commands. They 
 * `/ma setarena <arena>` - Set the current arena to the arena with the given name.
 * `/ma addarena <arena>` - Create a new arena-node and set the current arena to it.
 * `/ma delarena <arena>` - Delete the arena with the given name.
-* `/ma editarena <arena> [true|false]` - Turn arena editing on/off.
-* `/ma setregion [p1|p2]` - Set the given region point.
+* `/ma editarena <arena> [true|false]` - Turn arena editing on/off for the current arena.
+* `/ma setregion [p1|p2]` - Set the given region point of the current arena.
+* `/ma expandregion <amount> [up|down|out]` - Expand the current arena's region by <amount> blocks either up, down or in all other directions (north, south, east, west).
+* `/ma setlobbyregion [l1|l2]` - Set the given lobby region point of the current arena.
+* `/ma expandlobbyregion <amount> [up|down|out]` - Expand the current arena's lobby region.
 * `/ma setwarp [arena|lobby|spectator]` - Set the given warp point.
 * `/ma spawnpoints` - Get a list of spawnpoints for the currently selected arena.
 * `/ma addspawn <spawn>` - Add a spawnpoint with the given name.
