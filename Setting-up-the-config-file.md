@@ -141,7 +141,8 @@ Note that the wave numbers **must be enclosed by apostrophes** (e.g. `'7': ...`)
 
 The coords-section does not exist when MobArena first generates the config-file. This is because the coordinates need to be set by the user _in-game_. See the in-game section for more details on how to set everything up. The coords-section consists of five key points, and an arbitrary amount of spawnpoints:
 
-* `p1` and `p2` - These two points should span the entire arena region (including spectator areas and the lobby associated with the arena).
+* `p1` and `p2` - These two points should span the entire arena region (including spectator areas and the lobby associated with the arena, if possible).
+* `l1` and `l2` - [OPTIONAL] If the lobby can't properly reside within the arena region for some reason, these two points should span the lobby region.
 * `arena` - This warp is where the players will be teleported upon arena start.
 * `lobby` - Where the players will be teleported upon joining the arena.
 * `spectator` - Where the players will be teleported upon death or spectating.
