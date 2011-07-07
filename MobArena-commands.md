@@ -36,7 +36,6 @@ Only admins and the console can issue these commands. They include forcefully st
 * `/ma disable` - Disable MobArena.
 * `/ma enable <arena>` - Enable the arena with the specified name.
 * `/ma disable <arena>` - Disable the arena with the specified name.
-* `/ma protect <arena> [true|false]` - If false, the specified arena will not be protected against destruction.
 * `/ma force end` - Forcefully end all arenas.
 * `/ma force end <arena>` - Forcefully end the arena with the specified name; forces all players to leave.
 * `/ma force start <arena>` - Forcefully start the arena with the specified name; forces all players who aren't ready to leave.
