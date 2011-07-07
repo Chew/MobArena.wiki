@@ -43,6 +43,7 @@ The the following Permissions-nodes relate solely to MobArena commands. The node
     mobarena.setup.editarena
     mobarena.setup.setregion
     mobarena.setup.expandregion
+    mobarena.setup.showregion
     mobarena.setup.setlobbyregion
     mobarena.setup.expandlobbyregion
     mobarena.setup.setwarp
