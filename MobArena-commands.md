@@ -48,12 +48,13 @@ Only admins and the console can issue these commands. They include forcefully st
 Only admins (and the console, if it makes sense) can issue these commands. They include setting warp points, spawnpoints and region points.
 
 * `/ma arena` - Find out which arena is currently selected, and which arenas are available.
-* `/ma setarena <arena>` - Set the current arena to the arena with the given name.
+* `/ma setarena <arena>` - Set the _current arena_ to the arena with the given name.
 * `/ma addarena <arena>` - Create a new arena-node and set the current arena to it.
 * `/ma delarena <arena>` - Delete the arena with the given name.
-* `/ma editarena <arena> [true|false]` - Turn arena editing on/off for the current arena.
+* `/ma editarena (<arena>) ([true|false])` - Set/toggle edit mode for an arena. If no arena name is given, the _current arena_ will receive the command. If true/false is _not_ given, the command will work as a _toggle_. Thus simply typing `/ma editarena` twice will toggle edit mode on and off for the _current arena_. Typing `/ma editarena <arena>` will toggle edit mode for the given arena.
 * `/ma setregion [p1|p2]` - Set the given region point of the current arena.
 * `/ma expandregion <amount> [up|down|out]` - Expand the current arena's region by <amount> blocks either up, down or in all other directions (north, south, east, west).
+* `/ma showregion ([glowstone|white|red|green|blue])` - Shows the region of the _current arena_, given that it is in _edit mode_. The region is shown as a glass frame by default, but by specifying either `glowstone` or one of the listed colors, the region frame will be shown as either glowstone blocks or wool blocks with the given color.
 * `/ma setlobbyregion [l1|l2]` - Set the given lobby region point of the current arena.
 * `/ma expandlobbyregion <amount> [up|down|out]` - Expand the current arena's lobby region.
 * `/ma setwarp [arena|lobby|spectator]` - Set the given warp point.
