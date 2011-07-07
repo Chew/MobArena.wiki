@@ -10,7 +10,7 @@
 
 ## Permissions ##
 
-Permissions **is NOT required** for MobArena to work, but if you want that extra bit of control, here's a rundown of the different types of permissions nodes you can use with MobArena.
+Permissions **is NOT required** for MobArena to work, but if you want that extra bit of control, here's a rundown of the different types of Permissions-nodes you can use with MobArena.
 
 ### Classes ###
 
@@ -19,11 +19,11 @@ With the `mobarena.classes.<class>` nodes you can keep certain classes for certa
     mobarena.classes.Archer
     mobarena.classes.Oddjob
 
-I recommend letting everyone enjoy all the classes, but this could be used in combination with "leveling" plugins to allow players to use "better" classes at higher levels.
+I recommend letting everyone enjoy all the classes (`mobarena.classes.*`), but this could be used in combination with "leveling" plugins to allow players to use "better" classes at higher levels.
 
 ### Commands ###
 
-The the following permissions nodes relate solely to MobArena commands. The nodes should be self-explanatory, but do note that the first four nodes each cover two commands. Most notably `mobarena.admin.enable`, which covers both enabling and disabling arenas and MobArena in its entirety.
+The the following Permissions-nodes relate solely to MobArena commands. The nodes should be self-explanatory, but do note that the first four nodes each cover two commands. Most notably `mobarena.admin.enable`, which covers both enabling and disabling arenas and MobArena in its entirety.
 
     mobarena.use.join                   /ma join, /ma j
     mobarena.use.leave                  /ma leave, /ma l
