@@ -57,4 +57,4 @@ Lastly, we need the spawnpoints for the monsters. There can be 1 or more spawnpo
 * Repeat the first step with different names until you have all the spawnpoints you want.
 * If you want to remove a spawnpoint, type `/ma delspawn <name>`.
 
-Congratulations! You have now set up an arena! Type /ma join to test it out.
+Congratulations! You have now set up an arena! Type `/ma join` to test it out.
