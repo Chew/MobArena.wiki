@@ -12,6 +12,15 @@
 
 Permissions **is NOT required** for MobArena to work, but if you want that extra bit of control, here's a rundown of the different types of permissions nodes you can use with MobArena.
 
+### Classes ###
+
+With the `mobarena.classes.<class>` nodes you can keep certain classes for certain users. Simply insert the class name and you're good to go. Here's an example of nodes that allow the user/group to use the Archer and Oddjob classes.
+
+    mobarena.classes.Archer
+    mobarena.classes.Oddjob
+
+I recommend letting everyone enjoy all the classes, but this could be used in combination with "leveling" plugins to allow players to use "better" classes at higher levels.
+
 ### Commands ###
 
 The the following permissions nodes relate solely to MobArena commands. The nodes should be self-explanatory, but do note that the first four nodes each cover two commands. Most notably `mobarena.admin.enable`, which covers both enabling and disabling arenas and MobArena in its entirety.
@@ -46,12 +55,3 @@ The the following permissions nodes relate solely to MobArena commands. The node
 I recommend simply giving `mobarena.use.*` to all users, `mobarena.admin.*` to anyone you trust to enable and disable arenas if anything goes wrong; these commands can't break the arenas, so they're "safe" to give to a couple of people. Keep `mobarena.setup.*` to yourself (as the server host), however, and maybe a few other people you really trust with these commands.
 
 Note that _all ops_ (in ops.txt) can use the `mobarena.admin` and `mobarena.setup` commands, regardless of their permissions.
-
-### Classes ###
-
-With the `mobarena.classes.<class>` nodes you can keep certain classes for certain users. Simply insert the class name and you're good to go. Here's an example of nodes that allow the user/group to use the Archer and Oddjob classes.
-
-    mobarena.classes.Archer
-    mobarena.classes.Oddjob
-
-I recommend letting everyone enjoy all the classes, but this could be used in combination with "leveling" plugins to allow players to use "better" classes at higher levels.
