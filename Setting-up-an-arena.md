@@ -31,7 +31,7 @@ Firstly, let's set up the **arena region**: `p1` and `p2`. These two points shou
 * The 3-dimensional box or "cuboid" that these two points now span is the arena region.
 * If the arena is not entirely covered, you can use `/ma expandregion <amount> [up|down|out]` to expand the region an amount of blocks, either up, down or out (North, South, East and West, but not up and down).
 
-**Note:** Once the arena region is defined, the region will be protected against block breaking and block placing. To edit the arena blocks, you must type `/ma editarena <arena> [true|false]` to turn edit mode on/off.
+**Note:** Once the arena region, the warp points and the spawnpoints are defined, the region will be protected against block breaking and block placing. To edit the arena blocks, you must type `/ma editarena <arena> [true|false]` to turn edit mode on/off.
 
 ### Lobby region (optional) ###
 
