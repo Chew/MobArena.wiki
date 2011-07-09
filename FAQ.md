@@ -76,3 +76,6 @@ A: Support for some of these plugins will be added in v1.0. I can't support all 
 
 **Q: When will you finish v1.0?**
 A: I can't say for certain, so... ASAP.
+
+**Q: My chunk isn't loading and players are falling through the map!**
+A: Either get the new version or if this fails get BananaChunk.
