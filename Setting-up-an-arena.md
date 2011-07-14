@@ -10,7 +10,7 @@
 
 ## Arena Setup ##
 
-_Note: This guide will not teach you how to build an arena block by block. I assume that you have an arena already built and ready to be set up._
+_Note: This guide will not teach you how to build an arena block by block. I assume that you have an arena already built and ready to be set up. Check out [this thread](http://forums.bukkit.org/threads/mob-arena-post-your-arena-schematics.26312/) (thanks godgodgodgo) for arena schematics._
 
 For MobArena to work, you need not only the arena itself, but also a **lobby**. The lobby serves as the place where your players pick their arena class before the arena actually starts.
 
