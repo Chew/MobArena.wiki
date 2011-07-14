@@ -12,6 +12,15 @@
 
 Permissions **is NOT required** for MobArena to work, but if you want that extra bit of control, here's a rundown of the different types of Permissions-nodes you can use with MobArena.
 
+### Arenas ###
+
+The first nodes you'll want to give to users/groups is `mobarena.arenas.<arena>` for all the arenas you want to allow them to use. The arena name is the same as the one that appears in the config-file. This example allows the user/group to join the arenas Default and Pirate Ship.
+
+    mobarena.arenas.default
+    mobarena.arenas.pirate_ship
+
+I recommend letting everyone enjoy all your arenas (`mobarena.arenas.*`), but this could be used in combination with "leveling" plugins to allow players to use "better" classes at higher levels.
+
 ### Classes ###
 
 With the `mobarena.classes.<class>` nodes you can keep certain classes for certain users. Simply insert the class name and you're good to go. Here's an example of nodes that allow the user/group to use the Archer and Oddjob classes.
@@ -19,11 +28,11 @@ With the `mobarena.classes.<class>` nodes you can keep certain classes for certa
     mobarena.classes.Archer
     mobarena.classes.Oddjob
 
-I recommend letting everyone enjoy all the classes (`mobarena.classes.*`), but this could be used in combination with "leveling" plugins to allow players to use "better" classes at higher levels.
+As with arenas, I recommend letting everyone enjoy all the classes (`mobarena.classes.*`), unless you have a special reason not to.
 
 ### Commands ###
 
-The the following Permissions-nodes relate solely to MobArena commands. The nodes should be self-explanatory, but do note that the first four nodes each cover two commands. Most notably `mobarena.admin.enable`, which covers both enabling and disabling arenas and MobArena in its entirety.
+The the following Permissions-nodes relate solely to MobArena commands. The nodes should be self-explanatory, but do note that four of the first nodes each cover two commands. Most notably `mobarena.admin.enable`, which covers both enabling and disabling arenas and MobArena in its entirety.
 
     mobarena.use.join                   /ma join, /ma j
     mobarena.use.leave                  /ma leave, /ma l
