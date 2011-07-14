@@ -23,6 +23,7 @@ Some of the keys have values with a percentage character `%`. This character is 
 ### What the keys mean ###
 
 Here's a list of all the keys and a short description of when their values are printed. The letters in the brackets denote A for "all", meaning all players within the arena region (including spectators), and P for "player", meaning just one player.
+
     Key                         Event
     -----------------------------------------------------------------------------------------------
     ARENA_START               - Arena is started [A]
