@@ -69,13 +69,10 @@ A: I need a lot of information about your config-file, server setup, other plugi
 A: The waves will be more customizable in v1.0. For now, you'll have to stick with how the waves are set up by default (you _cannot_ add/remove monsters from the config-file, or you will get an error). Shake things up a bit now and then by altering the probabilities in the config-file, and change the rewards around a bit now and then. As of 0.89.2, Giants and Ghasts are now available in the special waves, but they behave very strangely, so don't make bug reports about them.
 
 **Q: What are the extra folders for? Some of them seem to be empty.**
-A: MobArena creates 3 folders within its own folder: `inventories`, `regions`, `agbackup`. The first folder holds temporary files for player inventories. If no arenas are running, this folder should be empty. If some files remain after a server crash, it means some players haven't had their inventories recovered. This can be resolved by typing `/ma restore`. The second folder holds temporary files for arena regions. These are used to rebuild the arena regions at arena end. The last folder holds regions for the patches that auto-generated arenas overwrite.
+A: MobArena creates 4 folders within its own folder: `inventories`, `regions`, `agbackup`, `logs`. The first folder holds temporary files for player inventories. If no arenas are running, this folder should be empty. If some files remain after a server crash, it means some players haven't had their inventories recovered. This can be resolved by typing `/ma restore`. The second folder holds temporary files for arena regions. These are used to rebuild the arena regions at arena end. The third folder holds regions for the patches that auto-generated arenas overwrite. The final folder holds log files for arenas.
 
 **Q: Can you add Permissions/iConomy/whatever support?**
 A: Support for some of these plugins will be added in v1.0. I can't support all Bukkit plugins, and I won't. Only ops can use the setup commands, so you don't NEED Permissions (although it is implemented as of v0.92). You can set up economy signs for your players so they can sell their rewards after each game, so you don't NEED iConomy. Just be creative, and be patient.
 
 **Q: When will you finish v1.0?**
 A: I can't say for certain, so... ASAP.
-
-**Q: My chunk isn't loading and players are falling through the map!**
-A: Either get the new version or if this fails get BananaChunk.
