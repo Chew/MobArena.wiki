@@ -26,3 +26,5 @@ The folder structure is thus:
             announcements.properties
 
 At this point in time, you're probably eager to skip ahead to [[setting up an arena]], but make sure to have a look at [[setting up the config-file]] to your liking. The config-file is where you customize the MobArena settings, classes, waves, and rewards.
+
+You should also check out this instructional video on YouTube: <http://www.youtube.com/watch?v=k-4OCnknTxM>
