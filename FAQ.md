@@ -32,7 +32,7 @@ A: Because you typed them incorrectly. All MobArena commands start with `/ma` fo
 ### Usage questions ###
 
 **Q: Why can only ops use my arena?**
-A: Everyone can use MobArena. You have a conflicting plugin.
+A: Everyone can use MobArena. You have a conflicting plugin, or your arena is located in the spawn region.
 
 **Q: It says I must be an op to use that command, but I am admin!**
 A: Yes, you're an "admin" (probably through some sort of Permissions-like plugin), not an op. Ops are specified in the `ops.txt` file in the server folder. Add your name in that file and you're good to go, or set up the [[Permissions]].
@@ -72,7 +72,7 @@ A: The waves will be more customizable in v1.0. For now, you'll have to stick wi
 A: MobArena creates 4 folders within its own folder: `inventories`, `regions`, `agbackup`, `logs`. The first folder holds temporary files for player inventories. If no arenas are running, this folder should be empty. If some files remain after a server crash, it means some players haven't had their inventories recovered. This can be resolved by typing `/ma restore`. The second folder holds temporary files for arena regions. These are used to rebuild the arena regions at arena end. The third folder holds regions for the patches that auto-generated arenas overwrite. The final folder holds log files for arenas.
 
 **Q: Can you add Permissions/iConomy/whatever support?**
-A: Support for some of these plugins will be added in v1.0. I can't support all Bukkit plugins, and I won't. Only ops can use the setup commands, so you don't NEED Permissions (although it is implemented as of v0.92). You can set up economy signs for your players so they can sell their rewards after each game, so you don't NEED iConomy. Just be creative, and be patient.
+A: Support for some of these plugins will be added in v1.0. I can't support all Bukkit plugins, and I won't. Only ops can use the setup commands, so you don't NEED Permissions (although it is implemented as of v0.92). You can set up economy signs for your players so they can sell their rewards after each game, so you don't NEED iConomy (although it is implemented as of v0.93). Just be creative, and be patient.
 
 **Q: When will you finish v1.0?**
 A: I can't say for certain, so... ASAP.
