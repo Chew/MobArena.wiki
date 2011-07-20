@@ -63,7 +63,8 @@ Here's a list of all the keys and a short description of when their values are p
     LOBBY_CLASS_PERMISSION    - Player doesn't have permission to use the class [P]
     LOBBY_PLAYER_READY        - Player punches the iron block [P]
     LOBBY_DROP_ITEM           - Player tries to drop an item in the lobby [P]
-    LOBBY_PICK_CLASS          - Player punches the iron block, but hasn't picked a class yet [P]
+    LOBBY_PICK_CLASS          - Player punches the iron block, but hasn't picked a class yet 
+	LOBBY_NOT_ENOUGH_PLAYERS  - ..., but there are not enough players [P][P]
     LOBBY_RIGHT_CLICK         - Player tries to right-click in the lobby [P]
     WARP_TO_ARENA             - Player from outside tries to warp into an arena [P]
     WARP_FROM_ARENA           - Player in arena tries to warp out [P]
