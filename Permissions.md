@@ -18,7 +18,7 @@ Permissions **is NOT required** for MobArena to work, but if you want that extra
     mobarena.classes.*
     mobarena.arenas.*
 
-For more detailed setup, keep reading...
+These nodes will allow all users to join, leave and spectate all arenas, and while in any arena lobby, they may choose whichever class they want. For a more detailed setup, keep reading...
 
 ### Arenas ###
 
