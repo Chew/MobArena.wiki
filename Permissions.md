@@ -12,6 +12,14 @@
 
 Permissions **is NOT required** for MobArena to work, but if you want that extra bit of control, here's a rundown of the different types of Permissions-nodes you can use with MobArena.
 
+**Note: The following three nodes are required if you want to allow _all players_ to play _all classes_ in _all arenas_:**
+
+    mobarena.use.*
+    mobarena.classes.*
+    mobarena.arenas.*
+
+For more detailed setup, keep reading...
+
 ### Arenas ###
 
 The first nodes you'll want to give to users/groups is `mobarena.arenas.<arena>` for all the arenas you want to allow them to use. The arena name is the same as the one that appears in the config-file. This example allows the user/group to join the arenas Default and Pirate Ship.
