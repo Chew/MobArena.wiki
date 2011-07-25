@@ -29,10 +29,13 @@ A: You can. There is a command that turns off block protection for editing purpo
 **Q: Why do the commands not work?**
 A: Because you typed them incorrectly. All MobArena commands start with `/ma` followed by one or more arguments. To join the arena, you type `/ma join`. To set the warp points, you type e.g. `/ma setwarp lobby`. All the commands work. If you can't get them to work, you're doing something wrong.
 
+**Q: Why do I only get x arrows when I have `arrow:y` in the config-file?**
+A: This is because of a problem in the Bukkit API. The solution is to use `arrow:64, arrow:64, arrow:64`, etc. until you have as many stacks of arrows as you want.
+
 ### Usage questions ###
 
 **Q: Why can only ops use my arena?**
-A: Everyone can use MobArena. You have a conflicting plugin, or your arena is located in the spawn region.
+A: Everyone can use MobArena. You have a conflicting plugin, or your arena is located in the spawn region. It could also be that your [[Permissions]] aren't set up properly.
 
 **Q: It says I must be an op to use that command, but I am admin!**
 A: Yes, you're an "admin" (probably through some sort of Permissions-like plugin), not an op. Ops are specified in the `ops.txt` file in the server folder. Add your name in that file and you're good to go, or set up the [[Permissions]].
@@ -41,7 +44,7 @@ A: Yes, you're an "admin" (probably through some sort of Permissions-like plugin
 A: You messed something up. As an admin, use the restore command to restore the player's inventory, or delete the inventory-file for the player in the `/plugins/MobArena/inventories` folder.
 
 **Q: I set everything up and joined the arena, but no monsters are spawning!**
-A: You have a conflicting plugin. Try disabling all other plugins first. MultiVerse is known to conflict with MobArena. A user has reported that [setting MultiVerse's `[mobs: false]` solves this conflict](http://forums.bukkit.org/threads/fun-mobarena-v0-91-1-become-a-mob-fighting-gladiator-860.19144/page-32#post-388628).
+A: You have a conflicting plugin. Try disabling all other plugins first. MultiVerse is known to conflict with MobArena. A user has reported that [setting MultiVerse's `[mobs: false]` solves this conflict](http://forums.bukkit.org/threads/fun-mobarena-v0-91-1-become-a-mob-fighting-gladiator-860.19144/page-32#post-388628). Furthermore, WorldGuard may conflict as well. A user has reported that [nesting WorldGuard regions with an 'allow' region inside of a 'deny' region causes this error](http://forums.bukkit.org/threads/fun-mobarena-v0-93-4-become-a-mob-fighting-gladiator-1000.19144/page-87#post-507224).
 
 **Q: Why can't people place any blocks in the arena?**
 A: Probably because you protected the region with WorldGuard. Stop doing that, and you'll be fine.
