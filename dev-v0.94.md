@@ -46,7 +46,7 @@ All MobArena waves must specify a _wave type_, which must be either `default`, `
 
 Default waves are waves that spawn an amount of monsters picked semi-randomly from an optional list of monsters. The amount of monsters grow at a configurable (but optional) rate. If no growth or monster-list is specified, default waves will consist of 5 different monster types (zombie, skeleton, spider, creeper, wolf), all equally likely to spawn, spawned at the "old" growth rate (player count + wave number). Nodes:
 
-**`growth: [old|slow|medium|fast|psycho]`** (optional) determines how fast the monster count grows with every wave. ´old´ means (player count + wave number), but the other four use a mathematical function to determine the monster count, also based on player count and wave number.
+**`growth: [old|slow|medium|fast|psycho]`** (optional) determines how fast the monster count grows with every wave. `old` means (player count + wave number), but the other four use a mathematical function to determine the monster count, also based on player count and wave number.
 
 **`monsters: <list of <monster>: <probability>>`** (optional) determines [[monster types]], and their individual probabilities of spawning on each wave. Note that the probabilities are just that, probabilities. They do not specify exact amounts, but only chance of spawning. The following sample will statistically spawn twice as many zombies as skeletons:
 
@@ -80,7 +80,7 @@ Boss waves consist of _one monster_ with a configurable (but optional) amount of
 
 **`health: [low|medium|high|psycho]`** (optional) determines how much health the boss has. Defaults to medium.
 
-**`abilities: <comma-separated list of boss abilities>`** (optional) determines which (if any) boss abilities this boss has. The boss can have several abilities; just separate each ability with a comma (e.g. ´arrows, fire-aura, throw-target´). Note that the abilities happen in a cycle every few seconds, so the more abilities, the longer it takes before each ability is used again. Here is an overview of the different abilities bosses can have:
+**`abilities: <comma-separated list of boss abilities>`** (optional) determines which (if any) boss abilities this boss has. The boss can have several abilities; just separate each ability with a comma (e.g. `arrows, fire-aura, throw-target`). Note that the abilities happen in a cycle every few seconds, so the more abilities, the longer it takes before each ability is used again. Here is an overview of the different abilities bosses can have:
 
         NAME                DESCRIPTION
         arrows              Shoots arrows
