@@ -110,6 +110,7 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
                         monsters:
                             zombies: 10
                             skeletons: 4
+                            exploding_sheep: 5
                     def2:
                         type: default
                         priority: 2
