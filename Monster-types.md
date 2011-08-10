@@ -15,3 +15,5 @@ Here's a list of all the different monster types MobArena supports. Most of the 
     slime, slimes
     giant, giants
     ghast, ghasts
+    
+    exploding_sheep
