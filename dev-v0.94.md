@@ -82,14 +82,20 @@ Boss waves consist of _one monster_ with a configurable (but optional) amount of
 
 **`abilities: <comma-separated list of boss abilities>`** (optional) determines which (if any) boss abilities this boss has. The boss can have several abilities; just separate each ability with a comma (e.g. ´arrows, fire-aura, throw-target´). Note that the abilities happen in a cycle every few seconds, so the more abilities, the longer it takes before each ability is used again. Here is an overview of the different abilities bosses can have:
 
-        NAME            DESCRIPTION
-        arrows          Shoots arrows
-        fireballs       Hurls fireballs
-        fire-aura       Burns all nearby (5 blocks radius) players
-        throw-target    Throws the target backwards (if in distance)
-        throw-nearby    Throws all nearby (5 blocks radius) players
-        fetch-target    Warps the target to the boss' location
-        fetch-distant   Warps all distant (8+ blocks) players to the boss' location
+        NAME                DESCRIPTION
+        arrows              Shoots arrows
+        fireballs           Hurls fireballs
+        fire-aura           Burns all nearby (5 blocks radius) players
+        lightning-aura      Strikes lightning 4 places around itself (3-block radius)
+        disorient-target    Spins the target around 45-315 degrees
+        root-target         Locks the target in place for a couple of seconds
+        warp-to-player      Picks a random player in the arena to warp to
+        throw-target        Throws the target backwards (if in distance)
+        throw-nearby        Throws all nearby (5 blocks radius) players
+        throw-distant       Throws all distant (8+ blocks) players
+        fetch-target        Warps the target to the boss' location
+        fetch-nearby        Warps all nearby (5 blocks radius) players to the boss' location
+        fetch-distant       Warps all distant (8+ blocks) players to the boss' location
 
 ## Sample config-file setup ##
 
@@ -132,10 +138,16 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
                         wave: 9
                         monster: spider
                         health: medium
-                        abilities: fire-aura, fireballs, throw-target
+                        abilities: fire-aura, disorient-target, fireballs, throw-nearby
                     boss2:
                         type: boss
                         wave: 13
                         monster: zombie_pigman
+                        health: high
+                        abilities: root-target, arrows, fetch-distant, fire-aura
+                    boss3:
+                        type: boss
+                        wave: 16
+                        monster: wolf
                         health: psycho
-                        abilities: arrows, fireballs, fire-aura, fetch-distant
+                        abilities: warp-to-player, fire-aura, throw-nearby, fireballs, fetch-target, arrows
