@@ -86,6 +86,8 @@ Boss waves consist of _one monster_ with a configurable (but optional) amount of
         arrows              Shoots arrows
         fireballs           Hurls fireballs
         fire-aura           Burns all nearby (5 blocks radius) players
+        living-bomb         Target burns for 3 seconds and explodes, with all nearby players burning for 2 seconds
+        chain-lightning     Strikes a nearby player with lightning, chaining to each player in range
         lightning-aura      Strikes lightning 4 places around itself (3-block radius)
         disorient-target    Spins the target around 45-315 degrees
         root-target         Locks the target in place for a couple of seconds
