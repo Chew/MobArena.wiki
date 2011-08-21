@@ -1,6 +1,7 @@
 ### Table of Contents ###
 * [[Installing MobArena]]
 * [[Setting up the config-file]]
+* [[Setting up the waves]]
 * **Setting up the announcements-file**
 * [[Setting up an arena]]
 * [[Setting up additional arenas]]
@@ -15,6 +16,10 @@
 _Note: You cannot add or remove announcements. If MobArena detects invalid announcement-keys, it will throw an error in the console. If a key is deleted, it will be recreated with a default value upon reload._
 
 The announcements-file, `plugins/MobArena/announcements.properties`, is a collection of **keys** and **values** in the format `key=value`. The keys denote in what type of context the values will be printed. For instance, the default value for the key `ARENA_START` is `Let the slaughter begin!`. This means that when an arena starts, it will print "Let the slaughter begin!" to all players in and around the arena.
+
+### The pipe-character ###
+
+Some announcements have a pipe-character `|`. This character separates the _chatbox announcement value_ from the _Spout notification value_. If your server is running Spout, and the clients connected are running the Spoutcraft client, they will receive the announcements as Spout notifications, given the pipe-character and a short version of the chatbox announcement. `ARENA_START=Arena started.|Start arena!`, for instance, will print "Arena started" to non-Spout clients in the chatbox, and "Start arena!" to Spout-clients in a notification/achievement popup.
 
 ### Variables ###
 
@@ -42,6 +47,10 @@ Here's a list of all the keys and a short description of when their values are p
     JOIN_PLAYER_LIMIT_REACHED - ..., but the player limit has been reached [P]
     JOIN_EMPTY_INV            - ..., but their inventory isn't empty [P]
     JOIN_STORE_INV_FAIL       - ..., but their inventory couldn't be saved to file [P]
+    JOIN_ARENA_EDIT_MODE      - ..., but the arena is in edit-mode [P]
+    JOIN_FEE_REQUIRED         - ..., but the player can't afford to to join [P]
+    JOIN_FEE_PAID=            - Player joins and pays the entry fee [P]
+    JOIN_EXISTING_INV_RESTORED- Player has their existing inventory restored [P]
     LEAVE_PLAYER_LEFT         - Player successfully leaves an arena [P]
     LEAVE_NOT_PLAYING         - Player tries to leave, but they are not in an arena [P]
     PLAYER_DIED               - Player dies [P]
@@ -70,6 +79,10 @@ Here's a list of all the keys and a short description of when their values are p
     WARP_FROM_ARENA           - Player in arena tries to warp out [P]
     WAVE_DEFAULT              - Default wave spawns [A]
     WAVE_SPECIAL              - Special wave spawns [A]
+    WAVE_SWARM                - Swarm wave spawns [A]
+    WAVE_BOSS=                - Boss wave spawns [A]
+    WAVE_BOSS_ABILITY         - Boss uses ability [A]
+    WAVE_BOSS_LOW_HEALTH      - Boss is low on health [A]
     WAVE_REWARD               - Player earns a reward during arena play [P]
     MISC_LIST_ARENAS          - List of arenas [P]
     MISC_LIST_PLAYERS         - List of live players [P]
