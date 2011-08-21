@@ -1,6 +1,7 @@
 ### Table of Contents ###
 * [[Installing MobArena]]
 * **Setting up the config-file**
+* [[Setting up the waves]]
 * [[Setting up the announcements-file]]
 * [[Setting up an arena]]
 * [[Setting up additional arenas]]
@@ -119,17 +120,7 @@ I recommend the default settings, but most of them can be changed without proble
 
 ### waves ###
 
-The waves-branch denotes the **distribution/probability** of monsters spawning. Note that this is **not** amounts/counts. With a value of 0, that monster will never spawn. With a value greater than 0, the monster will spawn depending on the values of all the other monsters. In the following example, every wave should (statistically, on average) spawn twice as many zombies as skeletons, and five times as many skeletons as creepers (spiders and wolves will not spawn) on the default waves:
-
-    waves:
-        default:
-            zombies: 10
-            skeletons: 5
-            creepers: 1
-            spiders: 0
-            wolves: 0
-
-Note that Ghasts and Giants are a bit wonky. Ghasts' fireballs are known to break arena walls, and Giants require at least 14 blocks of "air" between the floor and a possible ceiling.
+Please go to [[setting up the waves]] for more information.
 
 ### rewards ###
 
