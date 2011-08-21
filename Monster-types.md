@@ -12,8 +12,19 @@ Here's a list of all the different monster types MobArena supports. Most of the 
     powered_creeper, powered_creepers
     angry_wolf, angry_wolves
     human, humans
-    slime, slimes
     giant, giants
     ghast, ghasts
     
+    chicken, chickens
+    cow, cows
+    pig, pigs
+    sheep
+    squid, squids
+    
     exploding_sheep
+    
+    slime, slimes
+    slime_tiny, slimes_tiny
+    slime_small, slimes_small
+    slime_big, slimes_big
+    slime_huge, slimes_huge
