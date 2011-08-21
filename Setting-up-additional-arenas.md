@@ -1,6 +1,7 @@
 ### Table of Contents ###
 * [[Installing MobArena]]
 * [[Setting up the config-file]]
+* [[Setting up the waves]]
 * [[Setting up the announcements-file]]
 * [[Setting up an arena]]
 * **Setting up additional arenas**
