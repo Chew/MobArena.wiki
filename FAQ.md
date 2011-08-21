@@ -1,6 +1,7 @@
 ### Table of Contents ###
 * [[Installing MobArena]]
 * [[Setting up the config-file]]
+* [[Setting up the waves]]
 * [[Setting up the announcements-file]]
 * [[Setting up an arena]]
 * [[Setting up additional arenas]]
@@ -29,19 +30,16 @@ A: You can. There is a command that turns off block protection for editing purpo
 **Q: Why do the commands not work?**
 A: Because you typed them incorrectly. All MobArena commands start with `/ma` followed by one or more arguments. To join the arena, you type `/ma join`. To set the warp points, you type e.g. `/ma setwarp lobby`. All the commands work. If you can't get them to work, you're doing something wrong.
 
-**Q: Why do I only get x arrows when I have `arrow:y` in the config-file?**
-A: This is because of a problem in the Bukkit API. The solution is to use `arrow:64, arrow:64, arrow:64`, etc. until you have as many stacks of arrows as you want.
-
 ### Usage questions ###
 
 **Q: Why can only ops use my arena?**
 A: Everyone can use MobArena. You have a conflicting plugin, or your arena is located in the spawn region. It could also be that your [[Permissions]] aren't set up properly.
 
 **Q: It says I must be an op to use that command, but I am admin!**
-A: Yes, you're an "admin" (probably through some sort of Permissions-like plugin), not an op. Ops are specified in the `ops.txt` file in the server folder. Add your name in that file and you're good to go, or set up the [[Permissions]].
+A: Yes, you're an "admin" (probably through some sort of Permissions-like plugin), not an op. Ops are specified in the `ops.txt` file in the server folder. Add your name in that file and you're good to go, or set up the [[Permissions]] properly.
 
-**Q: I get a "Failed to store inventory" error and can't join!**
-A: You messed something up. As an admin, use the restore command to restore the player's inventory, or delete the inventory-file for the player in the `/plugins/MobArena/inventories` folder.
+**Q: I lost all my stored items in a reload!**
+A: Simply join the arena again, and then leave it. Your items will be restored.
 
 **Q: I set everything up and joined the arena, but no monsters are spawning!**
 A: You have a conflicting plugin. Try disabling all other plugins first. MultiVerse is known to conflict with MobArena. A user has reported that [setting MultiVerse's `[mobs: false]` solves this conflict](http://forums.bukkit.org/threads/fun-mobarena-v0-91-1-become-a-mob-fighting-gladiator-860.19144/page-32#post-388628). Furthermore, WorldGuard may conflict as well. A user has reported that [nesting WorldGuard regions with an 'allow' region inside of a 'deny' region causes this error](http://forums.bukkit.org/threads/fun-mobarena-v0-93-4-become-a-mob-fighting-gladiator-1000.19144/page-87#post-507224).
@@ -61,7 +59,7 @@ A: This is what's meant to happen. MobArena isn't meant to be a tedious, boring,
 A: Yes, and they can also burn to death or drown if you put lava or water in the lobby. Also, if you make it so people can leave the lobby, they can just join, pick a class and never leave. I'm sorry to say this, but I am never going to write a single line of code that fixes any of these "problems", when the most obvious solutions are to 1) not place any chests in the lobby (why the heck would you do that anyway?), and 2) make the lobby so you can't just walk out of it.
 
 **Q: OMG, people can cheat if they hold an item when they die!**
-A: Yes, and if you build your arena so they can throw items out of the arena, they can also just throw them out to their friends and pick them up afterwards. This is not a bug in MobArena, it's a problem with the Minecraft client, and there is _nothing_ I can do about it. Users have reported that creating a lava pit right in front of the spectator spot will cause the items to be disintegrated upon player death. Do that.
+A: Nope, not since v0.94.
 
 **Q: OMG, I get an error! Fix it!**
 A: I need a lot of information about your config-file, server setup, other plugins, etc. to be able to troubleshoot efficiently. You should ALWAYS follow the Troubleshooting-section in the main forum post before making a bug report to not waste your own and my time.
@@ -69,13 +67,10 @@ A: I need a lot of information about your config-file, server setup, other plugi
 ### Misc questions ###
 
 **Q: How do I add monster x to wave y?**
-A: The waves will be more customizable in v1.0. For now, you'll have to stick with how the waves are set up by default (you _cannot_ add/remove monsters from the config-file, or you will get an error). Shake things up a bit now and then by altering the probabilities in the config-file, and change the rewards around a bit now and then. As of 0.89.2, Giants and Ghasts are now available in the special waves, but they behave very strangely, so don't make bug reports about them.
+A: Read the [[setting up the waves]] section.
 
 **Q: What are the extra folders for? Some of them seem to be empty.**
 A: MobArena creates 4 folders within its own folder: `inventories`, `regions`, `agbackup`, `logs`. The first folder holds temporary files for player inventories. If no arenas are running, this folder should be empty. If some files remain after a server crash, it means some players haven't had their inventories recovered. This can be resolved by typing `/ma restore`. The second folder holds temporary files for arena regions. These are used to rebuild the arena regions at arena end. The third folder holds regions for the patches that auto-generated arenas overwrite. The final folder holds log files for arenas.
-
-**Q: Can you add Permissions/iConomy/whatever support?**
-A: Support for some of these plugins will be added in v1.0. I can't support all Bukkit plugins, and I won't. Only ops can use the setup commands, so you don't NEED Permissions (although it is implemented as of v0.92). You can set up economy signs for your players so they can sell their rewards after each game, so you don't NEED iConomy (although it is implemented as of v0.93). Just be creative, and be patient.
 
 **Q: When will you finish v1.0?**
 A: I can't say for certain, so... ASAP.
