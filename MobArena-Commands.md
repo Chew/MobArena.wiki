@@ -1,6 +1,7 @@
 ### Table of Contents ###
 * [[Installing MobArena]]
 * [[Setting up the config-file]]
+* [[Setting up the waves]]
 * [[Setting up the announcements-file]]
 * [[Setting up an arena]]
 * [[Setting up additional arenas]]
@@ -62,5 +63,8 @@ Only admins (and the console, if it makes sense) can issue these commands. They 
 * `/ma spawnpoints` - Get a list of spawnpoints for the currently selected arena.
 * `/ma addspawn <spawn>` - Add a spawnpoint with the given name.
 * `/ma delspawn <spawn>` - Delete the spawnpoint with the given name.
+* `/ma containers` - Get a list of containers for the currently selected arena.
+* `/ma addcontainer <container>` - Add the container you are currently pointing at.
+* `/ma delcontainer <container>` - Delete the container with the given name.
 * `/ma auto-generate <arena>` - Auto-generate a new arena with the given name. The arena will be generated just below the player in the world they are standing in.
 * `/ma auto-degenerate <arena>` - Degenerate the arena with the given name, effectively restoring the patch that was "bulldozed" with the auto-generator.
