@@ -11,6 +11,8 @@
 
 **Note: If you are impatient, go to the bottom of this page for an example config-file setup to see what the waves could look like. Modify them as you please, but make sure to read this page before asking any questions!**
 
+Make sure to check out [Agnate's MobArena Boss Thread](http://forums.bukkit.org/threads/mobarena-boss-and-wave-thread.31797/) if you need inspiration for adding some cool bosses to your arenas!
+
 ## About modules ##
 
 The new MobArena waves-system is extremely modular, meaning every time you plug in a new wave, you only have to provide the nodes required by the specific modules you are using. The modules can be broken into _wave branches_ and _wave types_. The structure of the waves-section in config-file is the following:
