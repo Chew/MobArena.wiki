@@ -76,7 +76,7 @@ Special waves are waves that spawn _one type_ of monster, and always a fixed amo
 
 Like _special waves_, swarm waves spawn just _one type_ of monster, but in a configurable (but optional) amount. The swarm wave monsters only have _1 health point_, meaning they will die with just one blow from anything. Their numbers are vast compared to default and special waves, however, so they may be a bit hard on some servers. Use with caution!
 
-**`monster: <monster>`** (required) which [[monster type]] the swarm consists of. Note that this is different from special waves, in that only one type is specified, and no probability value.
+**`monster: <monster>`** (required) which [[monster types]] the swarm consists of. Note that this is different from special waves, in that only one type is specified, and no probability value.
 
 **`amount: [low|medium|high|psycho]`** (optional) how many monsters should spawn. Defaults to low (which is still a lot).
 
@@ -84,7 +84,7 @@ Like _special waves_, swarm waves spawn just _one type_ of monster, but in a con
 
 Boss waves consist of _one monster_ with a configurable (but optional) amount of health, and a configurable (but optional) list of special abilities. The health of a boss monster is significantly higher than that of normal monsters, and thus take much longer to kill. The special abilities help increase the difficulty (and fun!) of a boss wave.
 
-**`monster: <monster>`** (required) the boss [[monster type]]. Note that only one monster will spawn.
+**`monster: <monster>`** (required) the boss [[monster types]]. Note that only one monster will spawn.
 
 **`health: [low|medium|high|psycho]`** (optional) how much health the boss has. Defaults to medium.
 
