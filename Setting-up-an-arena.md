@@ -1,6 +1,7 @@
 ### Table of Contents ###
 * [[Installing MobArena]]
 * [[Setting up the config-file]]
+* [[Setting up the waves]]
 * [[Setting up the announcements-file]]
 * **Setting up an arena**
 * [[Setting up additional arenas]]
@@ -34,14 +35,6 @@ Firstly, let's set up the **arena region**: `p1` and `p2`. These two points shou
 
 **Note:** Once the arena region, the warp points and the spawnpoints are defined, the region will be protected against block breaking and block placing. To edit the arena blocks, you must type `/ma editarena <arena> [true|false]` to turn edit mode on/off.
 
-### Lobby region (optional) ###
-
-If (for some reason) it isn't plausible to make the arena region cover the lobby, it is possible to define a _lobby region_ for the arena. This is done in the same way as with the arena region, however the commands are now `/ma setlobbyregion [l1|l2]` (note the lower case L instead of p), and `/ma expandlobbyregion <amount> [up|down|out]`.
-
-The lobby region is then treated as if it was part of the arena region for all events.
-
-Note: If you wish to get rid of a lobby region, simply delete the two coordinates `l1` and `l2` for the arena in the config-file and type `/ma config reload`.
-
 ### Warp points ###
 
 The **warp points** are the points to which the players will teleport on certain events. To set these warp points, use the command `/ma setwarp [arena|lobby|spectator]`.
@@ -58,4 +51,18 @@ Lastly, we need the spawnpoints for the monsters. There can be 1 or more spawnpo
 * Repeat the first step with different names until you have all the spawnpoints you want.
 * If you want to remove a spawnpoint, type `/ma delspawn <name>`.
 
-Congratulations! You have now set up an arena! Type `/ma join` to test it out.
+**Congratulations! You have now set up an arena! Type `/ma join` to test it out.**
+
+### Lobby region (optional) ###
+
+If (for some reason) it isn't plausible to make the arena region cover the lobby, it is possible to define a _lobby region_ for the arena. This is done in the same way as with the arena region, however the commands are now `/ma setlobbyregion [l1|l2]` (note the lower case L instead of p), and `/ma expandlobbyregion <amount> [up|down|out]`.
+
+The lobby region is then treated as if it was part of the arena region for all events.
+
+Note: If you wish to get rid of a lobby region, simply delete the two coordinates `l1` and `l2` for the arena in the config-file and type `/ma config reload`.
+
+### Refillable containers (optional) ###
+
+MobArena can save the contents of registered containers (chests, furnaces, dispensers) at arena start, and refill them on arena end. This is useful if you want traps (dispensers) or bonuses (chests) for your arena players, but don't want to walk in and refill the containers all the time.
+
+To register a container for refilling, simply walk up to the container, point at it with the crosshair, and type `/ma addcontainer <name>` (the name doesn't matter).
