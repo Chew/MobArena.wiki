@@ -11,13 +11,11 @@
 
 ## Permissions ##
 
-Permissions **is NOT required** for MobArena to work, but if you want that extra bit of control, here's a rundown of the different types of Permissions-nodes you can use with MobArena.
+A permissions plugin **is NOT required** for MobArena to work, but if you want that extra bit of control, here's a rundown of the different types of permission nodes you can use with MobArena.
 
-**Note: By default, MobArena allows all players to use all classes, arenas and usage commands. The following three nodes are required if you are using the legacy Permissions plugin (2.x or 3.x), and want to allow _all players_ to play _all classes_ in _all arenas_:**
+**Note: By default, MobArena allows all players to use all arenas and all classes! If you just want to get it up and running, there's no need to mess with any other permissions than the admin and setup permissions.**
 
-    mobarena.use.*
-    mobarena.classes.*
-    mobarena.arenas.*
+**Note 2: MobArena does not support the legacy Permissions 2.x and 3.x plugins, as they are inactive and unsupported.**
 
 ### Arenas ###
 
@@ -26,16 +24,16 @@ The first nodes you'll want to give to users/groups is `mobarena.arenas.<arena>`
     mobarena.arenas.default
     mobarena.arenas.pirate_ship
 
-I recommend letting everyone enjoy all your arenas (`mobarena.arenas.*` in legacy Permissions, but not required with SuperPerms/PermissionsBukkit), but this could be used in combination with "leveling" plugins to allow players to use "better" classes at higher levels.
+I recommend letting everyone enjoy all your arenas, but this could be used in combination with "leveling" plugins to allow players to use "better" classes at higher levels.
 
 ### Classes ###
 
-With the `mobarena.classes.<class>` nodes you can keep certain classes for certain users. Simply insert the class name and you're good to go. Here's an example of nodes that allow the user/group to use the Archer and Oddjob classes.
+With the `mobarena.classes.<class>` nodes you can keep certain classes for certain users. Simply insert the class name and you're good to go. Here's an example of nodes that allow the user/group to use the Archer and Oddjob classes only.
 
     mobarena.classes.Archer
     mobarena.classes.Oddjob
 
-As with arenas, I recommend letting everyone enjoy all the classes (`mobarena.classes.*` in legacy Permissions, but not required with SuperPerms/PermissionsBukkit), unless you have a special reason not to.
+As with arenas, I recommend letting everyone enjoy all the classes, unless you have a special reason not to.
 
 ### Commands ###
 
