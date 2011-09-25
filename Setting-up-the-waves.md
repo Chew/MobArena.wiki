@@ -30,7 +30,17 @@ The new MobArena waves-system is extremely modular, meaning every time you plug 
 
 ## Wave branches ##
 
-The waves are split into two branches, `recurrent` and `single`. _Recurrent waves_ (may) occur more than once (as in, they repeat), given a frequency (how often they occur) and a priority (how "important" they are, i.e. which wave should spawn if two recurrent waves clash). _Single waves_ occur just once, on the given wave (and always occur over recurrent waves, should they clash). As you can see, the two branches have one thing in common, the type-node. Other than that, their other nodes differ. Here's an overview of what nodes the branches support, if they are required, and what they do:
+The waves are split into two branches, `recurrent` and `single`. _Recurrent waves_ (may) occur more than once (as in, they repeat), given a frequency (how often they occur) and a priority (how "important" they are, i.e. which wave should spawn if two recurrent waves clash). _Single waves_ occur just once, on the given wave (and always occur over recurrent waves, should they clash).
+
+### Common nodes ###
+
+As you can see, the two branches have one thing in common, the `type`-node. Other than that, their other nodes differ. However, there are two additional nodes that can be used regardless of branch and type (doesn't work for boss waves, though):
+
+`amount-multiplier: <decimal value>` (optional) minimum value of 0.1, this multiplier helps determine how many monsters spawn per wave (minimum 1). If 8 mobs are supposed to spawn, and the value is `0.5`, only 4 mobs will spawn. If the value is `3`, 24 will spawn.
+
+`health-multiplier: <decimal value>` (optional) minimum value of 0.1, this multiplier helps determine the health for each monster in a wave. If a zombie spawns with the default of 20 health points and the value is `0.5`, the zombie will have 10 health points. If the value is `4`, it will be 80 health points.
+
+These two common nodes can be used to greatly customize the difficulty of the monsters in each wave. If you want more monsters, just set the amount-multiplier higher than 1, and maybe adjust the health with the health-multiplier accordingly. If you want the monsters to be tougher to kill, just up the health-multiplier.
 
 ### Recurrent waves ###
 
