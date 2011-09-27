@@ -11,9 +11,11 @@ Here's a list of all the different monster types MobArena supports. Most of the 
     zombie_pigman, zombie_pigmen
     powered_creeper, powered_creepers
     angry_wolf, angry_wolves
-    human, humans
     giant, giants
     ghast, ghasts
+    enderman, endermen
+    silverfish
+    cave_spider, cave_spiders
     
     chicken, chickens
     cow, cows
