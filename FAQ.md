@@ -36,7 +36,7 @@ A: Make sure the name in the config.yml file is in lowercase (for example, it sh
 ### Usage questions ###
 
 **Q: Why can only ops use my arena?**
-A: Everyone can use MobArena. You have a conflicting plugin, or your arena is located in the spawn region. It could also be that your [[Permissions]] aren't set up properly.
+A: Everyone can use MobArena by default. You have a conflicting plugin, or your arena is located in the spawn region (set spawn protection to 0, or move the lobby). It could also be that your [[Permissions]] aren't set up properly.
 
 **Q: It says I must be an op to use that command, but I am admin!**
 A: Yes, you're an "admin" (probably through some sort of Permissions-like plugin), not an op. Ops are specified in the `ops.txt` file in the server folder. Add your name in that file and you're good to go, or set up the [[Permissions]] properly.
