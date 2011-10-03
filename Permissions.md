@@ -15,7 +15,7 @@ A permissions plugin **is NOT required** for MobArena to work, but if you want t
 
 **Note: By default, MobArena allows all players to use all arenas and all classes! If you just want to get it up and running, there's no need to mess with any other permissions than the admin and setup permissions.**
 
-**Note 2: MobArena does not support the legacy Permissions 2.x and 3.x plugins, as they are inactive and unsupported.**
+**Note 2: MobArena does not support the legacy Permissions 2.x and 3.x plugins, as they are inactive and outdated.**
 
 ### Arenas ###
 
