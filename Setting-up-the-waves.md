@@ -13,7 +13,7 @@
 
 Make sure to check out [Agnate's MobArena Bosses and Waves Thread](http://forums.bukkit.org/threads/mobarena-boss-and-wave-thread.31797/) if you need inspiration for adding some cool bosses to your arenas!
 
-**New: ** Agnate has made a [WaveEditor for MobArena](http://www.agnate.ca/Minecraft/WaveEditor/)! If you want an easy-to-use GUI for setting up the waves in your config-file, this is what you're looking for!
+**New:** Agnate has made a [WaveEditor for MobArena](http://www.agnate.ca/Minecraft/WaveEditor/)! If you want an easy-to-use GUI for setting up the waves in your config-file, this is what you're looking for!
 
 ## About modules ##
 
