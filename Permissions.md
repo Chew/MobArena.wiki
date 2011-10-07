@@ -64,5 +64,6 @@ The the following Permissions-nodes relate solely to MobArena commands. The node
     mobarena.setup.spawnpoints
     mobarena.setup.addspawn
     mobarena.setup.delspawn
+    mobarena.setup.leaderboards
     mobarena.setup.autogenerate
     mobarena.setup.autodegenerate
