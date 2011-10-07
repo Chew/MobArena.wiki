@@ -66,3 +66,7 @@ Note: If you wish to get rid of a lobby region, simply delete the two coordinate
 MobArena can save the contents of registered containers (chests, furnaces, dispensers) at arena start, and refill them on arena end. This is useful if you want traps (dispensers) or bonuses (chests) for your arena players, but don't want to walk in and refill the containers all the time.
 
 To register a container for refilling, simply walk up to the container, point at it with the crosshair, and type `/ma addcontainer <name>` (the name doesn't matter). The container contents will now be stored every time the arena starts, and restored when it ends. This means you don't have to re-register the container if you change its contents.
+
+### Leaderboards (optional) ###
+
+Please refer to this thread: [Leaderboards](http://forums.bukkit.org/threads/19144/page-130#post-718186)
