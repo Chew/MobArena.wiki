@@ -71,6 +71,8 @@ To register a container for refilling, simply walk up to the container, point at
 
 Please refer to this thread: [Leaderboards](http://forums.bukkit.org/threads/19144/page-130#post-718186)
 
+Video for setting up Leaderboards:  http://www.youtube.com/watch?v=fqw2VqjhWYQ
+
 Current stats to track:
 
 * **Players:** playerName
