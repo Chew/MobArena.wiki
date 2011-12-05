@@ -70,3 +70,14 @@ To register a container for refilling, simply walk up to the container, point at
 ### Leaderboards (optional) ###
 
 Please refer to this thread: [Leaderboards](http://forums.bukkit.org/threads/19144/page-130#post-718186)
+
+Current stats to track:
+
+* **Players:** playerName
+* **Class:** className
+* **Kills:** kills
+* **Damage Done:** dmgDone
+* **Damage Taken:** dmgTaken
+* **Swings:** swings
+* **Hits:** hits
+* **Last Wave:** lastWave
