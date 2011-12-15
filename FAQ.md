@@ -21,6 +21,9 @@ A: Just read the instructions, watch the video, and make sure you understand how
 **Q: Why am I getting an error about "snakeyaml"?**
 A: The snakeyaml exception happens because you tried to load MobArena with an ill-formed config-file. Correct your mistakes (i.e. don't use tabs instead of spaces), check with the [online YML-parser](http://yaml-online-parser.appspot.com/) and try again, perhaps this time with a _proper_ text-editor (see previous question).
 
+**Q: How do I specify "item sub-types" like red wool or special potions?**
+A: As it says on the [[Setting up the config-file]]-page under the sub-section "Subtypes", you must _always_ use the notation `<item>:<metadata>:<amount>` if you want to specify special items with metadata.
+
 **Q: Is MobArena multi-world compatible?**
 A: MobArena is fully multiworld compatible. Make sure that the `world`-node (of the arena in the config-file, see [[setting up the config-file]] for more details) correctly shows the name of the world you are using. If you are using a special multiworld plugin, let me know so I can add it as a soft dependency to MobArena.
 
