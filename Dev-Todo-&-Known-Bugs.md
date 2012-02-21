@@ -1,13 +1,11 @@
-This to-do list shows what features and bug-fixes must be implemented before
-MobArena v0.95 is released.
+This to-do & known bugs list shows what features and bug-fixes must be implemented before MobArena v0.95 is released.
 
 * High priority items -will- be addressed before release.
 * Medium priority items will be looked into, but will only make it to the
   release if they can be implemented quickly and bug-free
 * Low priority items will be looked into if time permits.
 
-The to-do list is in no way final, and any reported, reproducible bugs will be
-added (high priority) as they are found/confirmed.
+The to-do list is in no way final, and any reported, reproducible bugs will be added (high priority) as they are found/confirmed.
 
 ### High priority:
 
