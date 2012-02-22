@@ -27,6 +27,8 @@ The to-do list is in no way final, and any reported, reproducible bugs will be a
 * **Fix class name case sensitivity**
   - Using a name like BeastMaster in the config-file won't work. Use Beastmaster
   - Signs are completely insensitive, so a sign with BeastMaster will match beastmaster, BeastMaster, beaSTMaSTer, etc. in the config file.
+* **Wait for Bukkit to fix potion effects lasting after an arena match**
+  - Possible fix is to manually remove the effects (using a single entry point for adding and removing potion effects).
 
 
 ### Medium priority:
