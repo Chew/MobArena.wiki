@@ -13,8 +13,7 @@ The to-do list is in no way final, and any reported, reproducible bugs will be a
   - The whole system is disabled right now
   - Use decorators and split methods if needed
   - Use a type of logger that collects information periodically
-* **Fix the auto-generate command (confirmed)**
-  - It doesn't set up the points right now
+* **[DONE] Fix the auto-generate command (confirmed)
 * **Fix containers (unconfirmed)**
   - Reports of the items not being restored
 * **Clean up the code before pushing to github**
