@@ -20,6 +20,7 @@
 * Fixed the wave matching algorithm so recurrent waves don't spawn out of order.
 * **Fixed wolf and projectile (arrows, splash potions) damage and kills not being registered for pet/archer classes.** This means that any damage/kills a pet wolf or projectile causes counts as damage/kills caused by the owner.
 * Fixed monsters spawning outside of the arena region in worlds that disallow monster spawning during arena sessions.
+* Fixed infinite stacks not working. `<item>:-1` will give an infinite amount of `<item>`. This is useful for alchemist-type classes. It will not, however, work with arrows. Instead, give archer-type classes the infinite arrows enchant on their bows.
 
 ### Added:
 * Added support for Minecraft 1.0 creatures; Blaze, Magma Cube, Snowman, Villager, Mushroom Cow, Ender Dragon.
