@@ -13,47 +13,63 @@
 
 A permissions plugin **is NOT required** for MobArena to work, but if you want that extra bit of control, here's a rundown of the different types of permission nodes you can use with MobArena.
 
-**Note: By default, MobArena allows all players to use all arenas and all classes, and ops can use all admin and setup commands. If you just want to get it up and running, there's no need to mess with any permissions at all.**
-
-**Note 2: MobArena does not support the legacy Permissions 2.x and 3.x plugins, as they are inactive and outdated.**
+**NOTE: MobArena uses sane defaults. This means that by default, all players can use all arenas and all classes, and ops can use all admin and setup commands. Unless you want to prevent some groups from accessing certain arenas or classes, or you want to give non-ops admin and setup permissions, there is no need to mess with any permissions at all, so go away from this page and remove all occurrences of `mobarena` in your permissions-file!**
 
 ### Arenas ###
 
-The first nodes you'll want to give to users/groups is `mobarena.arenas.<arena>` for all the arenas you want to allow them to use. The arena name is the same as the one that appears in the config-file. This example allows the user/group to join the arenas Default and Pirate Ship.
+Did you read the note at the top? If not, read it before you continue.
 
-    mobarena.arenas.default
-    mobarena.arenas.pirate_ship
+So, you want to remove permissions for certain arenas from certain users? Alright, that means you will have to _negate_ the permissions in your permissions plugin. In bPermissions, the negation modifier is a caret, `^`, in PermissionsEx it is a minus, `-`, and in PermissionsBukkit it is by setting the permission to `false`. The examples below revoke the permission for the default arena.
 
-I recommend letting everyone enjoy all your arenas, but this could be used in combination with "leveling" plugins to allow players to use "better" classes at higher levels.
+bPermissions: `^mobarena.arenas.default`
+PermissionsEx: `-mobarena.arenas.default`
+PermissionsBukkit: `mobarena.arenas.default: false`
+
+I recommend letting everyone enjoy all your arenas, but this could be used in combination with "leveling" plugins to allow players to use "harder" arenas at higher levels. It could also be used for sponsors-only arenas.
 
 ### Classes ###
 
-With the `mobarena.classes.<class>` nodes you can keep certain classes for certain users. Simply insert the class name and you're good to go. Here's an example of nodes that allow the user/group to use the Archer and Oddjob classes only.
+Did you read the note at the top? If not, read it before you continue.
 
-    mobarena.classes.Archer
-    mobarena.classes.Oddjob
+Alright, if you're reading this, you want to remove permissions for certain classes from certain users. As with the arena permissions, you need to use your permissions plugin to _negate_ the permissions. In bPermissions, the negation modifier is a caret, `^`, in PermissionsEx it is a minus, `-`, and in PermissionsBukkit it is by setting the permission to `false`. The examples below revoke the permission for the Knight class.
+
+bPermissions: `^mobarena.classes.knight`
+PermissionsEx: `-mobarena.classes.knight`
+PermissionsBukkit: `mobarena.classes.knight: false`
+
+**Note how the class name is lowercase.** This is important. Even if the Knight class is called `KnIGhT` in your config-file, it MUST be all lowercase in your permissions-file.
 
 As with arenas, I recommend letting everyone enjoy all the classes, unless you have a special reason not to.
 
 ### Commands ###
 
-The the following Permissions-nodes relate solely to MobArena commands. The nodes should be self-explanatory, but do note that four of the first nodes each cover two commands. Most notably `mobarena.admin.enable`, which covers both enabling and disabling arenas and MobArena in its entirety.
+Did you read the note at the top? If not, read it before you continue.
 
-    mobarena.use.join                   /ma join, /ma j
-    mobarena.use.leave                  /ma leave, /ma l
-    mobarena.use.spectate               /ma spectate, /ma spec
+If you're reading this, you want to either give certain users access to some of the admin and/or setup commands, or you want to remove some of the user commands from some groups. If this is not the case, stop reading and leave this page!
+
+The first group of commands are the user commands. They are accessible by all players by default, so don't put `mobarena.use.*` or something stupid like that in your permissions-file! If you want a group to not have access to the user commands, _negate_ the permission `mobarena.use`, which is the _parent permission node_ for all the user commands. See the classes and arenas sections for information on how to negate permissions. If that doesn't work, negate the `mobarena.use.join` and `mobarena.use.spectate` permissions. That should be enough.
+
+    mobarena.use.join
+    mobarena.use.leave
+    mobarena.use.spectate
+    mobarena.use.arenalist
+    mobarena.use.playerlist
+
+The admin commands are simple. They allow disabling/enabling MobArena and individual arenas, kicking players from the arenas, restoring player inventories if they got lost somehow, forcing arenas to start or end, and teleporting in and out of arenas regardless of what the arena state is. If you want to grant all of these permissions, use the _parent permission node_ `mobarena.admin`. Don't mess around with `*` or something stupid like that.
     
-    mobarena.admin.enable               /ma enable, /ma disable
-    mobarena.admin.protect
+    mobarena.admin.enable
+    mobarena.admin.kick
     mobarena.admin.restore
-    mobarena.admin.force.end
-    mobarena.admin.force.start
-    mobarena.admin.config.reload
+    mobarena.admin.force
+    mobarena.admin.teleport
     
+Setup commands are only for ops, just like admin commands. **Do not** give these permissions to random people, because they can remove your arenas and destroy your config-files, if they do something stupid. The setup commands allow you to manage arenas, regions, spawnpoints, chests, leaderboards, etc. They also allow you to set up new classes in-game. If you want to grant all of these permissions, use the _parent permission node_ `mobarena.setup`. Don't mess around with `*` or something stupid like that.
+
     mobarena.setup.arena
     mobarena.setup.setarena
     mobarena.setup.addarena
-    mobarena.setup.delarena
+    mobarena.setup.removearena
+    mobarena.setup.protect
     mobarena.setup.editarena
     mobarena.setup.setregion
     mobarena.setup.expandregion
@@ -62,8 +78,10 @@ The the following Permissions-nodes relate solely to MobArena commands. The node
     mobarena.setup.expandlobbyregion
     mobarena.setup.setwarp
     mobarena.setup.spawnpoints
-    mobarena.setup.addspawn
-    mobarena.setup.delspawn
+    mobarena.setup.containers
     mobarena.setup.leaderboards
+    mobarena.setup.checkdata
+    mobarena.setup.classes
+    mobarena.setup.config
     mobarena.setup.autogenerate
     mobarena.setup.autodegenerate
