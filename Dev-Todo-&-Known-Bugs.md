@@ -25,20 +25,17 @@ The to-do list is in no way final, and any reported, reproducible bugs will be a
   - Fireball is still bugged. It is not possible to fix it.
 * **[DONE]** Fix class name case sensitivity
 * **Wait for Bukkit to fix potion effects lasting after an arena match**
-  - Possible fix is to manually remove the effects (using a single entry point for adding and removing potion effects).
+  - Workaround is to use auto-respawn: false, and revoking the mobarena.use.leave command. Potion effects will be removed on death.
 
 
 ### Medium priority:
 
 * **[DONE]** Add /ma setclass <classname> command to allow hosts to add classes from
   in-game
-  - /ma addclassperm <perm> command to go with the above
-  - /ma delclassperm <perm> command to go with the above
 * **[DONE]** Add /ma help command to show some proper information and command lists,
   etc.
 * **Add /ma savearena <name> command to save arenas to (possibly ASCII) files,
   so they can be imported/loaded in other worlds or other servers.**
-  - /ma importarena <name> command to go with the above
 * **[DONE]** Implement the "better structured" command-handling
 
 
