@@ -26,6 +26,7 @@ The to-do list is in no way final, and any reported, reproducible bugs will be a
 * **[DONE]** Fix class name case sensitivity
 * **Wait for Bukkit to fix potion effects lasting after an arena match**
   - Workaround is to use auto-respawn: false, and revoking the mobarena.use.leave command. Potion effects will be removed on death.
+* **Prevent endermen from warping out of the arena.**
 
 
 ### Medium priority:
