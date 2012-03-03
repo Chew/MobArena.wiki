@@ -21,11 +21,9 @@ The to-do list is in no way final, and any reported, reproducible bugs will be a
   - Restructure for possible class-expansion
 * **Fix players still burning as spectators if killed by fire**
   - Probably just forgot calling the delayed Douse method
-* **Go over and attempt to fix all boss abilities**
-  - Look into fireball, lightning and general targetting
-* **Fix class name case sensitivity**
-  - Using a name like BeastMaster in the config-file won't work. Use Beastmaster
-  - Signs are completely insensitive, so a sign with BeastMaster will match beastmaster, BeastMaster, beaSTMaSTer, etc. in the config file.
+* **[DONE]** Go over and attempt to fix all boss abilities
+  - Fireball is still bugged. It is not possible to fix it.
+* **[DONE]** Fix class name case sensitivity
 * **Wait for Bukkit to fix potion effects lasting after an arena match**
   - Possible fix is to manually remove the effects (using a single entry point for adding and removing potion effects).
 
@@ -46,9 +44,7 @@ The to-do list is in no way final, and any reported, reproducible bugs will be a
 
 ### Low priority:
 
-* **When there are more than one arena, make /ma join show which arenas are
-  available**
+* **[DONE]** When there are more than one arena, make /ma join show which arenas are
+  available
 * **[DONE]** Use Paul's idea of "command matching", so /ma jo, /ma j, /ma jjoinn, etc.
   all link to the same command.
-  - If more than one command matches, ask "did you mean one of these: " and
-    list the matches
