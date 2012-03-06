@@ -24,8 +24,7 @@ The to-do list is in no way final, and any reported, reproducible bugs will be a
 * **[DONE]** Go over and attempt to fix all boss abilities
   - Fireball is still bugged. It is not possible to fix it.
 * **[DONE]** Fix class name case sensitivity
-* **Wait for Bukkit to fix potion effects lasting after an arena match**
-  - Workaround is to use auto-respawn: false, and revoking the mobarena.use.leave command. Potion effects will be removed on death.
+* **[DONE]** Fix potion effects not getting cleared.
 * **[DONE]** Prevent endermen from warping out of the arena.
 * **[DONE]** Harmful potions don't obey the pvp-enabled setting.
 
