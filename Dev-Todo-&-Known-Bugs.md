@@ -9,10 +9,7 @@ The to-do list is in no way final, and any reported, reproducible bugs will be a
 
 ### High priority:
 
-* **Fix logging (confirmed)**
-  - The whole system is disabled right now
-  - Use decorators and split methods if needed
-  - Use a type of logger that collects information periodically
+* **[DONE]** Fix logging (confirmed)
 * **[DONE]** Fix the auto-generate command (confirmed)
 * **Fix containers (unconfirmed)**
   - Reports of the items not being restored
@@ -22,7 +19,7 @@ The to-do list is in no way final, and any reported, reproducible bugs will be a
 * **Fix players still burning as spectators if killed by fire**
   - Probably just forgot calling the delayed Douse method
 * **[DONE]** Go over and attempt to fix all boss abilities
-  - Fireball is still bugged. It is not possible to fix it.
+  - Fireball is still bugged. It is not possible to (easily) fix it.
 * **[DONE]** Fix class name case sensitivity
 * **[DONE]** Fix potion effects not getting cleared.
 * **[DONE]** Prevent endermen from warping out of the arena.
