@@ -21,6 +21,7 @@
 * **Fixed wolf and projectile (arrows, splash potions) damage and kills not being registered for pet/archer classes.** This means that any damage/kills a pet wolf or projectile causes counts as damage/kills caused by the owner.
 * Fixed monsters spawning outside of the arena region in worlds that disallow monster spawning during arena sessions.
 * Fixed infinite stacks not working. `<item>:-1` will give an infinite amount of `<item>`. This is useful for alchemist-type classes. It will not, however, work with arrows. Instead, give archer-type classes the infinite arrows enchant on their bows.
+* Fixed logging. Each arena has a `log_session.yml` and a `log_totals.yml` in their respective folder. The logs are updated at the end of every session. Currently this is the only logging format available. JSON, XML and possibly SQL will be available later down the road.
 
 ### Added:
 * Added support for Minecraft 1.0 creatures; Blaze, Magma Cube, Snowman, Villager, Mushroom Cow, Ender Dragon.
