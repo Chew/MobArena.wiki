@@ -24,6 +24,10 @@ The to-do list is in no way final, and any reported, reproducible bugs will be a
 * **[DONE]** Fix potion effects not getting cleared.
 * **[DONE]** Prevent endermen from warping out of the arena.
 * **[DONE]** Harmful potions don't obey the pvp-enabled setting.
+* **Fix apparent PvP-bug in the lobby.**
+  - Might be solely 1.2.3-related.
+* **Fix monsters not spawning in certain arenas.**
+  - Figure out what causes this strange glitch by relocating arenas.
 
 
 ### Medium priority:
