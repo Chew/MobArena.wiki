@@ -28,6 +28,7 @@ The to-do list is in no way final, and any reported, reproducible bugs will be a
   - Might be solely 1.2.3-related.
 * **Fix monsters not spawning in certain arenas.**
   - Figure out what causes this strange glitch by relocating arenas.
+* **Fix monsters not spawning in Peaceful mode.**
 
 
 ### Medium priority:
