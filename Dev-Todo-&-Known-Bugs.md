@@ -29,6 +29,7 @@ The to-do list is in no way final, and any reported, reproducible bugs will be a
 * **Fix monsters not spawning in certain arenas.**
   - Figure out what causes this strange glitch by relocating arenas.
 * **Fix monsters not spawning in Peaceful mode.**
+* **Fix monsters not spawning at all when arenas aren't running.**
 
 
 ### Medium priority:
