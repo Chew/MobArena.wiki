@@ -1,6 +1,6 @@
 ### General:
 
-* Updated for CB 1.1-R6.
+* Updated for CB 1.2.4-R1.0
 * **MobArena now uses Vault!** This means if you are using an economy plugin, you must have the Vault plugin installed as well for economy rewards to work.
 * Invalid per-arena settings-nodes in the config-file will be removed, and missing nodes will be re-added. This should ensure that everyone has up-to-date settings-nodes between releases.
 * With MC 1.8, food no longer gave instant health regains, and MC 1.0 brought health potions. To emphasize the intent of the "health regeneration items" in MobArena, the default Chef class has been changed to a Chemist class. Furthermore, all default classes now get health potions instead of food. If you wish to use the new default classes, you must remove all your current classes (or copy them elsewhere), and then restart your server to let MobArena auto-generate the default ones.
@@ -24,7 +24,7 @@
 * Fixed logging. Each arena has a `log_session.yml` and a `log_totals.yml` in their respective folder. The logs are updated at the end of every session. Currently this is the only logging format available. JSON, XML and possibly SQL will be available later down the road.
 
 ### Added:
-* Added support for Minecraft 1.0 creatures; Blaze, Magma Cube, Snowman, Villager, Mushroom Cow, Ender Dragon.
+* Added support for Minecraft 1.0 and 1.2 creatures; Blaze, Magma Cube, Snowman, Villager, Mushroom Cow, Ender Dragon, Iron Golem, Ocelot.
 * Added support for potions. Remember that potions work like wool and ink sacks; you need to use the <item>:<data>:<amount> syntax for them to get properly added.
 * **Added support for enchanted class items.** The notation is `<item>((:<data>):<amount>) <eid>:<level>;<eid>:<level>;...`, which means the normal item notation (i.e. if an item doesn't have metadata, you don't need to include it) followed by a _space_, and then a semicolon-separated list of pairs `<eid>:<level>`, where `<eid>` is the enchantment ID. Note that if Bukkit doesn't allow a certain item to be enchanted with a certain enchantment, there is _nothing_ I can do about it. You can find a list of enchantment IDs here: [Link](http://www.minecraftwiki.net/wiki/Talk:Enchanting#Effect_IDs).
 * Added region verification and adjustment code, such that an ill-defined region will get automatically expanded to contain all spawnpoints, containers and the arena warp. This should eliminate most of the trouble some people are having with mobs disappearing and players getting kicked for being outside the region, due to the region being ill-defined.
