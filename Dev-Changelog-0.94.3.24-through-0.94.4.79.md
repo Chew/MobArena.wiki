@@ -7,9 +7,24 @@
 * Completely rewrote the command handling.
 
 ### Fixed:
+* **Fixed "Can not set to an empty path" start up error**
 * **Fixed all permissions issues.**
 * **Fixed experience orbs not getting cleared on arena end.**
 * **Fixed an old exploit where stealing class items was possible** by crashing the client while holding items in the craft slots.
+* Fixed breaking leaderboard signs crashing MobArena on start up
+* Fixed Bows not being indestructible in Arenas
+* Fixed "mobarena.admin.teleport" not allowing warping into and out of Arenas
+* Fixed itemstacks of >64 not giving the full amount
+* Fixed "logging: [true/false]" not being listened to
+* Fixed Arena players being invincible in certain circumstances
+* Fixed Removing Potion Effects at Arena end workaround
+* Fixed restoring Food Levels after Arena in certain circumstances
+* Fixed adding/removing class permissions with the in-game command
+* Fixed Arenas not being able to be located above Y=127
+* Fixed Players getting double economy rewards
+* Fixed "/ma listclassperms" command not being usable
+* Fixed "/ma setclass classname" breaking on gear with multiple enchants
+* Fixed Boss setting "ability-announce: [true/false]" not being listened to
 * Fixed minecarts and boats not getting cleared on arena end.
 * Fixed additional arenas not staying in the config-file after reloading.
 * Fixed gamemodes restoring too early.
@@ -24,6 +39,16 @@
 * Fixed logging. Each arena has a `log_session.yml` and a `log_totals.yml` in their respective folder. The logs are updated at the end of every session. Currently this is the only logging format available. JSON, XML and possibly SQL will be available later down the road.
 
 ### Added:
+* Added MultiWorld (the plugin) support
+* Added a debug message (to the server console) for when players get kicked with the message "Leaving so soon?"
+* Added the ability to craft Snowmen and Iron Golems in the Arena
+* Added a command (/ma removeleaderboard [arenaname]) to remove a leaderboard from the config.yml
+    * If you provide no arena name, it removes it from your currently selected arena
+* **Configurable Class Limits** per Arena
+    * These will automatically generate for each Arena and Class
+    * If a value is -1, anyone can use the class
+    * If a value is 0, no one can use the class
+    * If a value is > 0, a limited amount of players can use the class
 * Added support for Minecraft 1.0 and 1.2 creatures; Blaze, Magma Cube, Snowman, Villager, Mushroom Cow, Ender Dragon, Iron Golem, Ocelot.
 * Added support for potions. Remember that potions work like wool and ink sacks; you need to use the <item>:<data>:<amount> syntax for them to get properly added.
 * **Added support for enchanted class items.** The notation is `<item>((:<data>):<amount>) <eid>:<level>;<eid>:<level>;...`, which means the normal item notation (i.e. if an item doesn't have metadata, you don't need to include it) followed by a _space_, and then a semicolon-separated list of pairs `<eid>:<level>`, where `<eid>` is the enchantment ID. Note that if Bukkit doesn't allow a certain item to be enchanted with a certain enchantment, there is _nothing_ I can do about it. You can find a list of enchantment IDs here: [Link](http://www.minecraftwiki.net/wiki/Talk:Enchanting#Effect_IDs).
@@ -103,6 +128,12 @@
 * Added new per-arena setting: `auto-ignite-tnt: [true|false]` (default: false). If true, any TNT block placed will be automatically ignited on the spot. This should work well as an anti-camping setting, while still allowing players to use TNT as a weapon.
 
 ### Changed:
+* Picking the “random” class sign now doesn’t assign you a class until after you hit the ready block
+* Potions not affecting players logic
+* Soft-Restore/Protection Logic
+    * This is not a fix for the shortcomings of this feature
+* Joining an Arena, now it’s only allowed if you’re spectating or not currently in an Arena
+* New, non-deprecated method for spawning monsters and pets
 * **Changed per-arena setting: `final-wave`.** The final-wave is now actually the last wave that will be played in an arena session, i.e. if final-wave: 50, MobArena will spawn exactly 50 waves, and when wave 51 is about to spawn, the arena ends instead. In the previous versions, final-wave was offset by one wave, such that in the above example, the arena would end after wave 49, and wave 50 would never spawn.
 * **Changed per-arena settings: `wave-interval` and `clear-wave-before-next`.** The wave-interval works as it always did, but it is no longer ignored if clear-wave-before-next is true. The wave-interval specifies the absolute minimum amount of time between waves, e.g. if set to 10, even with clear-wave-before-next: true, and all monsters killed within 2 seconds, it will still take another 8 seconds for the wave to spawn, and if the 10 seconds pass and monsters are still alive, the next wave will start as soon as all monsters are dead. Note that this behavior is only applicable to clear-wave-before-next being true; if it is false, the waves will spawn at every interval.
 * Removed per-arena settings: `force-restore`, `detonate-creepers`, `detonate-damage`, `max-idle-time`, `special-modulo`, `repair-delay`. MobArena will automatically remove these settings for you.
