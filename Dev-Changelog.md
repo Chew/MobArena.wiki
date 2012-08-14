@@ -1,6 +1,7 @@
 ### General:
 
-* Updated for CB 1.2.5-R1.0
+* All Listed Changes/Fixes/Additions are from 0.94.3.24 up until 0.94.4.79
+* Updated for CB 1.2.5-R5.0
 * **MobArena now uses Vault!** This means if you are using an economy plugin, you must have the Vault plugin installed as well for economy rewards to work.
 * Invalid per-arena settings-nodes in the config-file will be removed, and missing nodes will be re-added. This should ensure that everyone has up-to-date settings-nodes between releases.
 * With MC 1.8, food no longer gave instant health regains, and MC 1.0 brought health potions. To emphasize the intent of the "health regeneration items" in MobArena, the default Chef class has been changed to a Chemist class. Furthermore, all default classes now get health potions instead of food. If you wish to use the new default classes, you must remove all your current classes (or copy them elsewhere), and then restart your server to let MobArena auto-generate the default ones.
