@@ -1,6 +1,6 @@
 ### General:
 
-* All Listed Changes/Fixes/Additions are from 0.94.3.24 up until 0.94.4.79
+* **All Listed Changes/Fixes/Additions are from 0.94.3.24 up until 0.94.4.79**
 * Updated for CB 1.2.5-R5.0
 * **MobArena now uses Vault!** This means if you are using an economy plugin, you must have the Vault plugin installed as well for economy rewards to work.
 * Invalid per-arena settings-nodes in the config-file will be removed, and missing nodes will be re-added. This should ensure that everyone has up-to-date settings-nodes between releases.
