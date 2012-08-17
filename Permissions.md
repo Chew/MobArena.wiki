@@ -47,11 +47,11 @@ Did you read the note at the top? If not, read it before you continue.
 
 If you're reading this, you want to either give certain users access to some of the admin and/or setup commands, or you want to remove some of the user commands from some groups. If this is not the case, stop reading and leave this page!
 
-The first group of commands are the user commands. They are accessible by all players by default, so don't put `mobarena.use.*` or something stupid like that in your permissions-file! If you want a group to not have access to the user commands, _negate_ the permission `mobarena.use`, which is the _parent permission node_ for all the user commands. See the classes and arenas sections for information on how to negate permissions. If that doesn't work, negate the `mobarena.use.join` and `mobarena.use.spectate` permissions. That should be enough.
+The first group of commands are the user commands. They are accessible by all players by default, so don't put `mobarena.use.*` or something stupid like that in your permissions-file! If you want a group to not have access to the user commands, _negate_ the permission `mobarena.use`, which is the _parent permission node_ for all the user commands. See the classes and arenas sections for information on how to negate permissions. If that doesn't work, negate the `mobarena.use.join` and `mobarena.use.spec` permissions. That should be enough.
 
     mobarena.use.join
     mobarena.use.leave
-    mobarena.use.spectate
+    mobarena.use.spec
     mobarena.use.arenalist
     mobarena.use.playerlist
 
