@@ -44,9 +44,21 @@ As you can see, the two branches have one thing in common, the `type`-node. Othe
 
 These two common nodes can be used to greatly customize the difficulty of the monsters in each wave. If you want more monsters, just set the amount-multiplier higher than 1, and maybe adjust the health with the health-multiplier accordingly. If you want the monsters to be tougher to kill, just up the health-multiplier.
 
+An additional node can be used to help determine where enemies will spawn:
+
+`spawnpoints: <list of created spawnpoints>`
+
+For example, we can make a swarm wave spawn monsters only on spawns 1, 2, 5, and 10 if players are in range:
+
+    swarm3:
+        type: swarm
+        wave: 11
+        monster: zombie_pigman
+        spawnpoints: s1, s2, s5, s10
+
 ### Recurrent waves ###
 
-`type: [default|special|swarm|boss]` (required) determines the wave type. Read the **Wave types** section further down for more details.
+`type: [default|special|swarm|supply|upgrade|boss]` (required) determines the wave type. Read the **Wave types** section further down for more details.
 
 `frequency: #` (required) determines how often the wave will/can spawn. With a frequency of 1, the wave can potentially spawn on every single wave number. The implicit default waves in MobArena have a frequency of 1, and the implicit special waves have a frequency of 4, which means the default waves (can) spawn every wave, and the special waves (can) spawn every 4th wave.
 
@@ -56,7 +68,7 @@ These two common nodes can be used to greatly customize the difficulty of the mo
 
 ### Single waves ###
 
-`type: [default|special|swarm|boss]` (required) determines the wave type. Read the **Wave types** section further down for more details.
+`type: [default|special|swarm|supply|upgrade|boss]` (required) determines the wave type. Read the **Wave types** section further down for more details.
 
 `wave: #` (required) determines the wave on which this wave _will_ spawn. No matter what priority a recurrent wave have, if it clashes with a single wave, the single wave will always spawn instead of the recurrent waves. Single waves are good for extraordinary waves like "swarm" waves, "boss" waves or even normal waves with specific monster types, for instance.
 
@@ -92,7 +104,23 @@ Like _special waves_, swarm waves spawn just _one type_ of monster, but in a con
 
 `monster: <monster>` (required) which [[monster types]] the swarm consists of. Note that this is different from special waves, in that only one type is specified, and no probability value.
 
-`amount: [low|medium|high|psycho]` (optional) how many monsters should spawn. Defaults to low (which is still a lot). See [[Formulas]] for more info.
+`amount: [very_low|low|medium|high|very_high|psycho]` (optional) how many monsters should spawn. Defaults to low (which is still a lot). See [[Formulas]] for more info.
+
+### Supply waves ###
+
+These waves spawn one monster per player, and will drop a random item from a customized drop list (same notation as the class items). The monster list notation is identical to that of default and special waves.
+
+        drops: grilled_pork, cooked_chicken, cooked_beef, cooked_fish:2
+
+### Upgrade waves ###
+
+These waves don't spawn any monsters, but will give customizable items to the arena players. The class names are optional (you don't have to give items to all classes), and it is possible to use the All identifier to specify items that will be given to all players regardless of class. The give-all-items flag determines if all items in the list should be given, or just a random item off the list (like with rewards and supply waves). In the following example, all players get a healing potion, and on top of that, all Archers get 64 arrows, and all Oddjobs get either 2 TNT or a Netherrack:
+
+        upgrades:
+            All: potion:8197:1
+            Archer: arrow:64
+            Oddjob: tnt:2, netherrack
+        give-all-items: false
 
 ### Boss waves ###
 
@@ -110,8 +138,11 @@ Boss waves consist of _one monster_ with a configurable (but optional) amount of
         fire-aura           Burns all nearby (5 blocks radius) players
         lightning-aura      Strikes lightning 4 places around itself (3-block radius)
         living-bomb         A random player is set on fire, and explodes after 3 seconds
+        obsidian-bomb       Spawns an Obsidian block which explodes after 4 seconds
         chain-lightning     Lightning strikes the target and jumps to a nearby player
         disorient-target    Spins the target around 45-315 degrees
+        disorient-nearby    Spins all nearby (5 blocks radius) players
+        disorient-distant   Spins all distant (8+ blocks) players
         root-target         Locks the target in place for a couple of seconds
         warp-to-player      Picks a random player in the arena to warp to
         shuffle-positions   Swaps everyone's (including the boss) positions around
@@ -119,9 +150,9 @@ Boss waves consist of _one monster_ with a configurable (but optional) amount of
         throw-target        Throws the target backwards (if in distance)
         throw-nearby        Throws all nearby (5 blocks radius) players
         throw-distant       Throws all distant (8+ blocks) players
-        fetch-target        Warps the target to the boss' location
-        fetch-nearby        Warps all nearby (5 blocks radius) players to the boss' location
-        fetch-distant       Warps all distant (8+ blocks) players to the boss' location
+        pull-target         Warps the target to the boss' location
+        pull-nearby         Warps all nearby (5 blocks radius) players to the boss' location
+        pull-distant        Warps all distant (8+ blocks) players to the boss' location
 
 `ability-announce: [true|false]` (optional) should boss abilities be announced to arena players? Defaults to true.
 
@@ -154,10 +185,21 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
                         type: special
                         priority: 5
                         frequency: 4
+                        wave: 4
                         monsters:
                             powered_creepers: 10
                             angry_wolves: 10
                             zombie_pigmen: 10
+                    upgrade1:
+                        type: upgrade
+                        priority: 7
+                        frequency: 10
+                        wave: 10
+                        upgrades:
+                            All: potion:8197:2
+                            Archer: arrow:64
+                            Oddjob: tnt:2, netherrack
+                        give-all-items: true
                 single:
                     swarm1:
                         type: swarm
@@ -184,3 +226,10 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
                         health: psycho
                         abilities: warp-to-player, fire-aura, throw-nearby, fireballs, fetch-target, arrows
                         ability-interval: 1
+                    supply1:
+                        type: supply
+                        wave: 19
+                        monsters:
+                            cows: 10
+                            pigs: 5
+                        drops: grilled_pork, cooked_chicken, cooked_beef, cooked_fish:2
