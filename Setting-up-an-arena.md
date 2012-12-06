@@ -23,6 +23,8 @@ A well-formed lobby has an **iron block**, which the players will punch when the
 
 With an arena and an associated lobby built and ready, we can now set the whole thing up.
 
+**NOTE**: Before starting, be aware that every point you set is based on where you are standing when you type the command.
+
 ### Arena region ###
 
 Firstly, let's set up the **arena region**: `p1` and `p2`. These two points should span the entire arena region, lobby and spectator area. The reason for this is that all protection, cleanup and announcements work inside of this region. To set the region, use the command `/ma setregion [p1|p2]`.
