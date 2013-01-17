@@ -21,6 +21,8 @@ Here's a list of all the different monster types MobArena supports. Most of the 
     witch, witches
     wither, withers
     wither_skeleton, wither_skeletons
+    baby_zombie, baby_zombies
+    zombie_villager, zombie_villagers
     
     chicken, chickens
     cow, cows
