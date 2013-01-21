@@ -41,7 +41,9 @@ The boss health node `health`, used in boss waves, denotes how much health the b
 
 The `multiplier` variable is defined by the health node, and has the following values:
 
-    low    = 8
-    medium = 15
-    high   = 25
-    psycho = 40
+    very_low  = 4
+    low       = 8
+    medium    = 15
+    high      = 25
+    very_high = 40
+    psycho    = 60
