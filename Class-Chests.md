@@ -6,7 +6,7 @@ If some of your favorite items aren't supported by MobArena's internal item pars
 **Note: The Class Chests will only work for arenas where the `use-class-chests` setting is set to `true`**
 * * *
 
-The idea behind the class chests is to simply place some **chests below the corresponding class signs** in the lobby, and fill them with whatever items you want the given class to have. This suggests a type of "control room" setup, where an admin-only access room below the lobby contains the chests, allowing admins to warp down there and change the contents of the chests.
+The idea behind the class chests is to simply place some **chests below the corresponding class signs** in the lobby, and fill them with whatever items you want the given class to have. When the players activate the class signs, the **contents of the chests are copied to the player inventory**. This suggests a type of "control room" setup, where an admin-only access room below the lobby contains the chests, allowing admins to warp down there and change the contents of the chests.
 
 ![Lobby and Control Room](1.png)
 
