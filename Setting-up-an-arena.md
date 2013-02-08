@@ -78,7 +78,7 @@ Video for setting up Leaderboards:  http://www.youtube.com/watch?v=fqw2VqjhWYQ
 Current stats to track:
 
 * **Players:** playerName
-* **Class:** className
+* **Class:** class
 * **Kills:** kills
 * **Damage Done:** dmgDone
 * **Damage Taken:** dmgTaken
