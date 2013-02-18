@@ -14,6 +14,8 @@ For easier access and modification of the class chests, omitting the control roo
 
 The class chests can be located **up to 6 blocks below the sign** itself or below the block right behind the sign (for wall signs, this would be the block the sign is attached to). The chest may also be in the block directly behind the sign itself - this is safe, because MobArena prevents players in the lobby from opening inventories, so if your lobby is in a tight spot, this might be the better option.
 
+**Multiple sign rows:** It is possible to have two rows of class signs in the lobby and still use this feature. Simply place the class chest for the sign of the bottom row exactly at the 6-block limit, and the class chest for the sign of the top row one block up and behind the other chest (in a stair-like fashion). The blocks are searched in a vertical/pillar-like fashion, which is the reason this works.
+
 ![Chests Below](2.png)
 
 To get **auto-equipped armor** from the class chests, place the armor pieces in the **last four slots of the third row** in the chest (the order doesn't matter). MobArena will check these four slots, and if any of them are armor pieces, they will be equipped.
