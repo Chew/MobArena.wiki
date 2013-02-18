@@ -128,7 +128,7 @@ Boss waves consist of _one monster_ with a configurable (but optional) amount of
 
 `monster: <monster>` (required) the boss [[monster types]]. Note that only one monster will spawn.
 
-`health: [very_low|low|medium|high|very_high|psycho]` (optional) how much health the boss has. Defaults to medium. See [[Formulas]] for more info.
+`health: <amount>|[very_low|low|medium|high|very_high|psycho]` (optional) how much health the boss has. Can be either a flat value, e.g. 40 or 800, or one of the scaling values. Defaults to the scaling value medium. See [[Formulas]] for more info about the scaling values.
 
 `abilities: <comma-separated list of boss abilities>` (optional) determines which (if any) boss abilities this boss has. The boss can have several abilities; just separate each ability with a comma (e.g. `arrows, fire-aura, throw-target`). Note that the abilities happen in a cycle every few seconds, so the more abilities, the longer it takes before each ability is used again. Here is an overview of the different abilities bosses can have:
 
