@@ -13,8 +13,6 @@
 
 Make sure to check out [Agnate's MobArena Bosses and Waves Thread](http://forums.bukkit.org/threads/mobarena-boss-and-wave-thread.31797/) if you need inspiration for adding some cool bosses to your arenas!
 
-**New:** Agnate has made a [WaveEditor for MobArena](http://www.agnate.ca/Minecraft/WaveEditor/)! If you want an easy-to-use GUI for setting up the waves in your config-file, this is what you're looking for!
-
 ## About modules ##
 
 The new MobArena waves-system is extremely modular, meaning every time you plug in a new wave, you only have to provide the nodes required by the specific modules you are using. The modules can be broken into _wave branches_ and _wave types_. The structure of the waves-section in config-file is the following:
@@ -127,6 +125,8 @@ These waves don't spawn any monsters, but will give customizable items to the ar
 Boss waves consist of _one monster_ with a configurable (but optional) amount of health, and a configurable (but optional) list of special abilities. The health of a boss monster is significantly higher than that of normal monsters, and thus take much longer to kill. The special abilities help increase the difficulty (and fun!) of a boss wave.
 
 `monster: <monster>` (required) the boss [[monster types]]. Note that only one monster will spawn.
+
+`name: <name>` (optional) the name of the boss. Shows the given name in a name tag above the boss' head.
 
 `health: <amount>|[verylow|low|medium|high|veryhigh|psycho]` (optional) how much health the boss has. Can be either a flat value, e.g. 40 or 800, or one of the scaling values. Defaults to the scaling value medium. See [[Formulas]] for more info about the scaling values.
 
