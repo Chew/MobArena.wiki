@@ -4,6 +4,7 @@ If some of your favorite items aren't supported by MobArena's internal item pars
 
 * * *
 **Note: The Class Chests will only work for arenas where the `use-class-chests` setting is set to `true`**
+
 **Note: In v0.94.4.97 and later, trapped chests can be used as class chests as well**
 * * *
 
