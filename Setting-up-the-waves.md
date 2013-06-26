@@ -86,6 +86,8 @@ Default waves are waves that spawn an amount of monsters picked semi-randomly fr
             zombies: 10
             skeletons: 5
 
+`fixed: [true|false]` (optional) the probability values in the monsters list becomes amount values instead, such that the above wave will spawn exactly 10 zombies and 5 skeletons, regardless of player count and wave number.
+
 ### Special waves ###
 
 Special waves are waves that spawn _one type_ of monster, and always a fixed amount. Unlike with _default waves_, the (optional) monster list with probabilities determines which monster out of the entire list should spawn. The monsters-node's notation is identical to that of _default waves_.
@@ -122,7 +124,7 @@ These waves don't spawn any monsters, but will give or upgrade items. The class 
             Oddjob: tnt:2, netherrack
         give-all-items: false
 
-**Advanced setup**: Since MobArena v0.94.4.99, the Upgrade Waves can be set up to upgrade/replace certain weapons and armor, as well as add/remove permissions. The setup follows the setup of the classes-section. In the following example, the Knight class gets its diamond sword enchanted and its iron chestplate replaced with a diamond chestplate. The Archer just gets some more arrows (legacy setup) while the Wizard class gets the permission to cast the Forcepush spell from MagicSpells:
+**Advanced setup**: Since MobArena v0.95, the Upgrade Waves can be set up to upgrade/replace certain weapons and armor, as well as add/remove permissions. The setup follows the setup of the classes-section. In the following example, the Knight class gets its diamond sword enchanted and its iron chestplate replaced with a diamond chestplate. The Archer just gets some more arrows (legacy setup) while the Wizard class gets the permission to cast the Forcepush spell from MagicSpells:
 
     classes:
         Knight:
