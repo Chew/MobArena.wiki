@@ -221,7 +221,7 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
                         frequency: 10
                         wave: 10
                         upgrades:
-                            All: potion:8197:2
+                            all: potion:8197:2
                             Archer: arrow:64
                             Oddjob: tnt:2, netherrack
                         give-all-items: true
@@ -244,6 +244,22 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
                         monster: zombie_pigman
                         health: high
                         abilities: root-target, arrows, fetch-distant, fire-aura
+                    upgrade2:
+                        type: upgrade
+                        wave: 14
+                        upgrades:
+                            all: potion:8197:2
+                            Knight:
+                                armor: diamond_helmet
+                                items: diamond_sword 16:2;19:1
+                            Tank:
+                                items: iron_sword 19:3
+                            Oddjob:
+                                armor: iron_chestplate, iron_leggings
+                            Wizard:
+                                permissions:
+                                - magicspells.cast.ChainLightning
+                        give-all-items: true
                     boss3:
                         type: boss
                         wave: 16
@@ -251,6 +267,7 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
                         health: psycho
                         abilities: warp-to-player, fire-aura, throw-nearby, fireballs, fetch-target, arrows
                         ability-interval: 1
+                        reward: diamond_chestplate
                     supply1:
                         type: supply
                         wave: 19
