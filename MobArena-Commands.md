@@ -56,7 +56,9 @@ Only admins (and the console, if it makes sense) can issue these commands. They 
 * `/ma protect (<arena>) ([true|false])` - Set/toggle protection for an arena, under the same conditions and with the same syntax of arguments as `/ma editarena`. If protection is off, players will be able to break the arena region during arena play. Note that this changes the `protect`-node in the config-file for the specified arena, and that if set to `false`, this ignores `soft-restore: true`. Use this only with `force-restore: true`, or if you want to rebuild your arena all the time.
 * `/ma setregion [p1|p2]` - Set the given region point of the current arena.
 * `/ma expandregion <amount> [up|down|out]` - Expand the current arena's region by <amount> blocks either up, down or in all other directions (north, south, east, west).
-* `/ma showregion ([glowstone|white|red|green|blue])` - Shows the region of the _current arena_, given that it is in _edit mode_. The region is shown as a glass frame by default, but by specifying either `glowstone` or one of the listed colors, the region frame will be shown as either glowstone blocks or wool blocks with the given color.
+* `/ma showregion ([glowstone|white|red|green|blue])` - Shows the region of the _current arena_. The region is shown as a red wool frame by default, but by specifying either `glowstone` or one of the listed colors, the region frame will be shown as either glowstone blocks or wool blocks with the given color.
+* `/ma showspawns` - Shows the spawnpoints of the _current arena_ as red wool blocks.
+* `/ma checkspawns` - Shows the spawnpoints (of the arena you are currently standing in) which cover your current location as red wool blocks. This command can be used to check if specific points in your arena are actually covered by spawnpoints or not.
 * `/ma setlobbyregion [l1|l2]` - Set the given lobby region point of the current arena.
 * `/ma expandlobbyregion <amount> [up|down|out]` - Expand the current arena's lobby region.
 * `/ma setwarp [arena|lobby|spectator]` - Set the given warp point.
