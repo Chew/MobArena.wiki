@@ -13,6 +13,8 @@
 
 Have a bug report or a suggestions? Why not look in the FAQ first, and see if it has an answer for you?
 
+**Note: The information on this page may be obsolete. Visit [this page](http://garbagemule.binhoster.com/mobarena/faq/) for an updated FAQ**
+
 ### Setup and general questions ###
 
 **Q: How do I edit the config-file?**
