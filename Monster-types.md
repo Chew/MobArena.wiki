@@ -22,6 +22,7 @@ Here's a list of all the different monster types MobArena supports. Most of the 
     wither, withers
     wither_skeleton, wither_skeletons
     baby_zombie, baby_zombies
+    baby_pigman, baby_pigmen
     zombie_villager, zombie_villagers
     
     chicken, chickens
