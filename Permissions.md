@@ -109,5 +109,8 @@ What you have to do instead is make an //auxiliary default//-group that contains
 
     donor:
       inherits: default-aux
+      permissions:
       - essentials.balance.others
       - essentials.kit
+
+This sample setup is **pseudo code** and cannot be simply copy/pasted into your own permissions file. It's your job to figure out how your permissions plugin works, and what its syntax is.
