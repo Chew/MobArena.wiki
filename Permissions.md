@@ -27,6 +27,8 @@ PermissionsBukkit: `mobarena.arenas.default: false`
 
 I recommend letting everyone enjoy all your arenas, but this could be used in combination with "leveling" plugins to allow players to use "harder" arenas at higher levels. It could also be used for sponsors-only arenas.
 
+Still confused? Check the [sample setup](./Permissions#sample-setup) at the bottom of the page!
+
 ### Classes ###
 
 Did you read the note at the top? If not, read it before you continue.
@@ -40,6 +42,8 @@ PermissionsBukkit: `mobarena.classes.knight: false`
 **Note how the class name is lowercase.** This is important. Even if the Knight class is called `KnIGhT` in your config-file, it MUST be all lowercase in your permissions-file.
 
 As with arenas, I recommend letting everyone enjoy all the classes, unless you have a special reason not to.
+
+Still confused? Check the [sample setup](./Permissions#sample-setup) at the bottom of the page!
 
 ### Commands ###
 
@@ -85,3 +89,25 @@ Setup commands are only for ops, just like admin commands. **Do not** give these
     mobarena.setup.config
     mobarena.setup.autogenerate
     mobarena.setup.autodegenerate
+
+### Sample setup ###
+
+Assume you have a class called DiamondKnight that you only want your donors to be able to use (very common use case). How do you set up your permissions plugin when you have to revoke the class permission from the default group, but the donor group inherits from the default group? It's very simple: You're doing it wrong...
+
+What you have to do instead is make an //auxiliary default//-group that contains all your default permissions, and have your default group inherit from that group, and furthermore revoke the DiamondKnight class permission in MobArena. Your donor group then also inherits from the auxiliary group, and everything is wonderful. Confusing? Here's a pseudo-code example:
+
+    default-aux:
+      permissions:
+      - essentials.balance
+      - essentials.pay
+      - essentials.sell
+
+    default:
+      inherits: default-aux
+      permissions:
+      - -mobarena.classes.diamondknight
+
+    donor:
+      inherits: default-aux
+      - essentials.balance.others
+      - essentials.kit
