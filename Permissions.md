@@ -19,11 +19,11 @@ A permissions plugin **is NOT required** for MobArena to work, but if you want t
 
 Did you read the note at the top? If not, read it before you continue.
 
-So, you want to remove permissions for certain arenas from certain users? Alright, that means you will have to _negate_ the permissions in your permissions plugin. In bPermissions, the negation modifier is a caret, `^`, in PermissionsEx it is a minus, `-`, and in PermissionsBukkit it is by setting the permission to `false`. The examples below revoke the permission for the default arena.
+So, you want to remove permissions for certain arenas from certain users? Alright, that means you will have to _negate_ or _revoke_ the permissions in your permissions plugin. In bPermissions, the negation modifier is a caret, `^`, in GroupManager and PermissionsEx it is a minus, `-`, and in zPermissions it is by setting the permission to `false`. The examples below revoke the permission for the default arena.
 
-bPermissions: `^mobarena.arenas.default`  
-PermissionsEx: `-mobarena.arenas.default`  
-PermissionsBukkit: `mobarena.arenas.default: false`
+bPermissions: `^mobarena.arenas.default`
+GroupManager: `-mobarena.arenas.default`  
+zPermissions: `mobarena.arenas.default: false`
 
 I recommend letting everyone enjoy all your arenas, but this could be used in combination with "leveling" plugins to allow players to use "harder" arenas at higher levels. It could also be used for sponsors-only arenas.
 
@@ -33,11 +33,11 @@ Still confused? Check the [sample setup](./Permissions#sample-setup) at the bott
 
 Did you read the note at the top? If not, read it before you continue.
 
-Alright, if you're reading this, you want to remove permissions for certain classes from certain users. As with the arena permissions, you need to use your permissions plugin to _negate_ the permissions. In bPermissions, the negation modifier is a caret, `^`, in PermissionsEx it is a minus, `-`, and in PermissionsBukkit it is by setting the permission to `false`. The examples below revoke the permission for the Knight class.
+Alright, if you're reading this, you want to remove permissions for certain classes from certain users. As with the arena permissions, you need to _negate_ or _revoke_ the permissions in your permissions plugin. In bPermissions, the negation modifier is a caret, `^`, in GroupManager and PermissionsEx it is a minus, `-`, and in zPermissions it is by setting the permission to `false`.  The examples below revoke the permission for the Knight class.
 
-bPermissions: `^mobarena.classes.knight`  
-PermissionsEx: `-mobarena.classes.knight`  
-PermissionsBukkit: `mobarena.classes.knight: false`
+bPermissions: `^mobarena.classes.knight`
+GroupManager: `-mobarena.classes.knight`  
+zPermissions: `mobarena.classes.knight: false`
 
 **Note how the class name is lowercase.** This is important. Even if the Knight class is called `KnIGhT` in your config-file, it MUST be all lowercase in your permissions-file.
 
