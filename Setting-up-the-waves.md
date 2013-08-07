@@ -9,11 +9,26 @@
 * [[Permissions]]
 * [[FAQ]]
 
+**On this page:**
+* [About Modules](./Setting-up-the-waves#about-modules)
+* [Wave Branches](./Setting-up-the-waves#wave-branches)
+  * [Common Nodes](./Setting-up-the-waves#common-nodes)
+  * [`recurrent`](./Setting-up-the-waves#recurrent-waves)
+  * [`single`](./Setting-up-the-waves#single-waves)
+* [Wave Types](./Setting-up-the-waves#wave-types)
+  * [`default`](./Setting-up-the-waves#default-waves)
+  * [`special`](./Setting-up-the-waves#special-waves)
+  * [`swarm`](./Setting-up-the-waves#swarm-waves)
+  * [`supply`](./Setting-up-the-waves#supply-waves)
+  * [`upgrade`](./Setting-up-the-waves#upgrade-waves)
+  * [`boss`](./Setting-up-the-waves#boss-waves)
+* [A Sample Setup](./Setting-up-the-waves#sample-config-file-setup)
+
 **Note: If you are impatient, go to the bottom of this page for an example config-file setup to see what the waves could look like. Modify them as you please, but make sure to read this page before asking any questions!**
 
 Make sure to check out [Agnate's MobArena Bosses and Waves Thread](http://forums.bukkit.org/threads/mobarena-boss-and-wave-thread.31797/) if you need inspiration for adding some cool bosses to your arenas!
 
-## About modules ##
+## About Modules
 
 The new MobArena waves-system is extremely modular, meaning every time you plug in a new wave, you only have to provide the nodes required by the specific modules you are using. The modules can be broken into _wave branches_ and _wave types_. The structure of the waves-section in config-file is the following:
 
@@ -28,11 +43,11 @@ The new MobArena waves-system is extremely modular, meaning every time you plug 
                     type: <wave type>    <-- Wave type
                     wave: #
 
-## Wave branches ##
+## Wave Branches
 
 The waves are split into two branches, `recurrent` and `single`. _Recurrent waves_ (may) occur more than once (as in, they repeat), given a frequency (how often they occur) and a priority (how "important" they are, i.e. which wave should spawn if two recurrent waves clash). _Single waves_ occur just once, on the given wave (and always occur over recurrent waves, should they clash).
 
-### Common nodes ###
+### Common Nodes
 
 As you can see, the two branches have one thing in common, the `type`-node. Other than that, their other nodes differ. However, there are two additional nodes that can be used regardless of branch and type (doesn't work for boss waves, though):
 
@@ -54,7 +69,7 @@ For example, we can make a swarm wave spawn monsters only on spawns 1, 2, 5, and
         monster: zombie_pigman
         spawnpoints: s1, s2, s5, s10
 
-### Recurrent waves ###
+### Recurrent Waves
 
 `type: [default|special|swarm|supply|upgrade|boss]` (required) determines the wave type. Read the **Wave types** section further down for more details.
 
@@ -64,17 +79,17 @@ For example, we can make a swarm wave spawn monsters only on spawns 1, 2, 5, and
 
 `wave: #` (optional) determines the first wave number on which this wave can/will spawn. This is useful for offsetting waves with similar frequencies. Note that if no wave is specified, it will default to the value of the (required) frequency-node. The implicit default waves in MobArena have wave value of 1, and the implicit special waves have a wave value of 4 (same as the frequency), which means the default waves may begin spawning from wave 1, and the special waves may begin spawning from wave 4.
 
-### Single waves ###
+### Single Waves
 
 `type: [default|special|swarm|supply|upgrade|boss]` (required) determines the wave type. Read the **Wave types** section further down for more details.
 
 `wave: #` (required) determines the wave on which this wave _will_ spawn. No matter what priority a recurrent wave have, if it clashes with a single wave, the single wave will always spawn instead of the recurrent waves. Single waves are good for extraordinary waves like "swarm" waves, "boss" waves or even normal waves with specific monster types, for instance.
 
-## Wave types ##
+## Wave Types
 
 All MobArena waves must specify a _wave type_, which must be either `default`, `special`, `swarm`, or `boss`. These different wave type modules introduce some new required and optional nodes. Note that no matter what the wave type is, any wave _must_ adhere to the requirements of the wave branch (read above).
 
-### Default waves ###
+### Default Waves
 
 Default waves are waves that spawn an amount of monsters picked semi-randomly from an optional list of monsters. The amount of monsters grow at a configurable (but optional) rate. If no growth or monster-list is specified, default waves will consist of 5 different monster types (zombie, skeleton, spider, creeper, wolf), all equally likely to spawn, spawned at the "old" growth rate (player count + wave number). Nodes:
 
@@ -88,7 +103,7 @@ Default waves are waves that spawn an amount of monsters picked semi-randomly fr
 
 `fixed: [true|false]` (optional) the probability values in the monsters list becomes amount values instead, such that the above wave will spawn exactly 10 zombies and 5 skeletons, regardless of player count and wave number.
 
-### Special waves ###
+### Special Waves
 
 Special waves are waves that spawn _one type_ of monster, and always a fixed amount. Unlike with _default waves_, the (optional) monster list with probabilities determines which monster out of the entire list should spawn. The monsters-node's notation is identical to that of _default waves_.
 
@@ -98,7 +113,7 @@ Special waves are waves that spawn _one type_ of monster, and always a fixed amo
             powered-creepers: 4
             slimes: 2
 
-### Swarm waves ###
+### Swarm Waves
 
 Like _special waves_, swarm waves spawn just _one type_ of monster, but in a configurable (but optional) amount. The swarm wave monsters only have _1 health point_, meaning they will die with just one blow from anything. Their numbers are vast compared to default and special waves, however, so they may be a bit hard on some servers. Use with caution!
 
@@ -106,13 +121,13 @@ Like _special waves_, swarm waves spawn just _one type_ of monster, but in a con
 
 `amount: [very_low|low|medium|high|very_high|psycho]` (optional) how many monsters should spawn. Defaults to low (which is still a lot). See [[Formulas]] for more info.
 
-### Supply waves ###
+### Supply Waves
 
 These waves spawn one monster per player, and will drop a random item from a customized drop list (same notation as the class items). The monster list notation is identical to that of default and special waves.
 
         drops: grilled_pork, cooked_chicken, cooked_beef, cooked_fish:2
 
-### Upgrade waves ###
+### Upgrade Waves
 
 These waves don't spawn any monsters, but will give or upgrade items. The class names are optional (you don't have to give items to all classes), and it is possible to use the `all` identifier to specify items that will be given to all players regardless of class. The `give-all-items` flag determines if all items in the list should be given, or just a random item off the list (like with rewards and supply waves).
 
@@ -145,7 +160,7 @@ These waves don't spawn any monsters, but will give or upgrade items. The class 
 
 Explanation: Items listed in the `armor` node will be considered armor, and (if valid) will replace any item currently in the armor slots of the players. Items in the `items` node will be checked if they are weapons or not; if they are weapons, then MobArena will search through the players' inventories for weapons with the same ID, and then replace the first weapon that matches it (automatic upgrades). If no weapon is found, it will default to a generic item, which will just be added to the inventory.
 
-### Boss waves ###
+### Boss Waves
 
 Boss waves consist of _one monster_ with a configurable (but optional) amount of health, and a configurable (but optional) list of special abilities. The health of a boss monster is significantly higher than that of normal monsters, and thus take much longer to kill. The special abilities help increase the difficulty (and fun!) of a boss wave.
 
@@ -183,7 +198,7 @@ Boss waves consist of _one monster_ with a configurable (but optional) amount of
 
 `ability-interval: <seconds>` (optional) time between each ability. Defaults to 3.
 
-## Sample config-file setup ##
+## Sample config-file setup
 
 If you want to try a sample setup, here's one that you can use. Simply copy this block of text, and paste it into your own config-file, replacing the waves-section.
 
