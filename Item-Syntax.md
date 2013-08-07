@@ -1,0 +1,65 @@
+# The Basics
+Items in MobArena follow a very specific syntax that you **must** obey, or you will experience missing items or errors. Be attentive to the details, because if you aren't, there will be consequences.
+
+The basic syntax for a regular, unmodified item is the following:
+
+    [<id>|<name>]((:<data>):<amount>)
+
+Confusing? Let's break it down. This _pseudo-pattern_ denotes three ways of defining an item.
+
+### 1. Single items
+
+    [<id>|<name>]
+
+This means you can use either the item ID (`<id>`) or the item name (`<name>`), both as defined in the [Material _enum_ of the Bukkit API](http://jd.bukkit.org/rb/apidocs/src-html/org/bukkit/Material.html#line.65) (the IDs are the numbers in parentheses). The item names are case-insensitive.
+
+**Make sure to read [the important note on item IDs](./Item-Syntax#an-important-note-on-using-item-ids)!**
+
+Examples: `diamond_sword`, `stone`, `42` (iron block), `322` (snowball)
+
+### 2. Multiple items
+
+    [<id>|<name>]:<amount>
+
+This way, you append an `<amount>` to the item, specifying how many of the given item you want. This is useful for giving out stuff like arrows or potions that you generally want to give more than one of.
+
+Note that if you use this syntax, it is indeed the _amount_ you specify, not the item sub-type. We go over sub-types in the [next section](./Item-Syntax#1-item-sub-types-potions-wool-dyes-etc).
+
+**Make sure to read [the important note on item IDs](./Item-Syntax#an-important-note-on-using-item-ids)!**
+
+Examples: `arrow:64`, `grilled_pork:4`, `46:10` (10x TNT), `142:5` (5x potato)
+
+### 3. Item Sub-Types (potions, wool, dyes etc.)
+
+    [<id>|<name>]:<data>:<amount>
+
+This way, you append **BOTH** a `<data>` value (the sub-type) and an `<amount>`, regardless of how many of the given item you want. This syntax is mostly used with potions, which have special sub-type values in the 8000's and 16000's. Check out [this page](http://www.minecraftwiki.net/wiki/Potions#Primary_potions) for the potion sub-types.
+
+For wool and dyes (ink sacks), you don't have to use the numeric data value. Instead, you can use the _color names_ as defined in the [DyeColor _enum_ of the Bukkit API](http://jd.bukkit.org/rb/apidocs/src-html/org/bukkit/DyeColor.html#line.10).
+
+**Make sure to read [the important note on item IDs](./Item-Syntax#an-important-note-on-using-item-ids)!**
+
+Examples: `wool:blue:1` (one blue wool), `ink_sack:brown:10` (ten cocoa beans), `potion:8201:1` (one strength potion), `373:8197:2` (two health potions)
+
+### An important note on using item IDs
+
+If you choose to use item IDs, there is a catch. If an item is _alone_ in its node, it **MUST** be enclosed in apostrophes, or YAML will crap itself. For example, if you decide to have a Barbarian class that only has a pair of _lederhosen_ as armor, and nothing put a couple of health potions, you need to do it like this:
+
+    classes:
+        Barbarian:
+            items: '373:8197:2'
+            armor: '300'
+
+In other words, you have to put `'300'` in the `armor`-node, _not just_ `300`, and you have to put `'373:8197:2'` in the `items`-node, _not just_ `373:8197:2`. This requirement is removed if you use the item names instead, or if you add [enchantments](./Item-Syntax#enchantments) to the given item.
+
+### Enchantments
+
+Enchantments can be added to items by appending a space, followed by a _semi-colon separated list_ of pairs `<eid>:<level>`, where `<eid>` is an enchantment ID as defined by the [Enchantment Wrappers in the Bukkit API](http://jd.bukkit.org/rb/apidocs/src-html/org/bukkit/enchantments/Enchantment.html#line.12) (the numbers in the parentheses at the end of each line), i.e.:
+
+    <item> <eid>:<level>;<eid>:<level>;...
+
+The `<item>` is any item following the normal item syntax as described above. Here is an example:
+
+    diamond_sword 16:2;19:5
+
+This line gives a diamond sword with sharpness (ID 16) level 2, and knockback (ID 19) level 5.
