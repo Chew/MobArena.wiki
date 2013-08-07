@@ -28,6 +28,4 @@ The folder structure is thus:
 
 At this point in time, you're probably eager to skip ahead to [[setting up an arena]], but make sure to have a look at [[setting up the config-file]] to your liking. The config-file is where you customize the MobArena settings, classes, waves, and rewards.
 
-You should also check out this video on getting started with MobArena (made by Flamers): <http://www.youtube.com/watch?v=FDfbbn8jffo>
-
-There is also the old instructional video from v0.67: <http://www.youtube.com/watch?v=k-4OCnknTxM>
+The old instructional video from v0.67 is still relevant: <http://www.youtube.com/watch?v=k-4OCnknTxM>
