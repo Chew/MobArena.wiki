@@ -1,13 +1,24 @@
-# The Basics
+**On this page:**
+* [Overview](./Item-Syntax#an-overview)
+* [Single Items](./Item-Syntax#1-single-items)
+* [Multiple Items](./Item-Syntax#2-multiple-items)
+* [Item Sub-Types](./Item-Syntax#3-item-sub-types-potions-wool-dyes-etc)
+* [Note about item IDs](./Item-Syntax#an-important-note-on-using-item-ids)
+* [Enchantments](./Item-Syntax#enchantments)
+
+### An Overview
+
 Items in MobArena follow a very specific syntax that you **must** obey, or you will experience missing items or errors. Be attentive to the details, because if you aren't, there will be consequences.
 
-The basic syntax for a regular, unmodified item is the following:
+MobArena allows these three different ways of defining items:
+    
+    Single:    [<id>|<name>]
+    Multiple:  [<id>|<name>]:<amount>
+    Sub-types: [<id>|<name>]:<data>:<amount>
 
-    [<id>|<name>]((:<data>):<amount>)
+Confusing? Let's break them down one by one.
 
-Confusing? Let's break it down. This _pseudo-pattern_ denotes three ways of defining an item.
-
-### 1. Single items
+### 1. Single Items
 
     [<id>|<name>]
 
@@ -17,13 +28,13 @@ This means you can use either the item ID (`<id>`) or the item name (`<name>`), 
 
 Examples: `diamond_sword`, `stone`, `42` (iron block), `322` (snowball)
 
-### 2. Multiple items
+### 2. Multiple Items
 
     [<id>|<name>]:<amount>
 
 This way, you append an `<amount>` to the item, specifying how many of the given item you want. This is useful for giving out stuff like arrows or potions that you generally want to give more than one of.
 
-Note that if you use this syntax, it is indeed the _amount_ you specify, not the item sub-type. We go over sub-types in the [next section](./Item-Syntax#1-item-sub-types-potions-wool-dyes-etc).
+Note that if you use this syntax, it is indeed the _amount_ you specify, not the item sub-type. We go over sub-types in the [next section](./Item-Syntax#3-item-sub-types-potions-wool-dyes-etc).
 
 **Make sure to read [the important note on item IDs](./Item-Syntax#an-important-note-on-using-item-ids)!**
 
