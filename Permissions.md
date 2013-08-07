@@ -21,7 +21,7 @@ Did you read the note at the top? If not, read it before you continue.
 
 So, you want to remove permissions for certain arenas from certain users? Alright, that means you will have to _negate_ or _revoke_ the permissions in your permissions plugin. In bPermissions, the negation modifier is a caret, `^`, in GroupManager and PermissionsEx it is a minus, `-`, and in zPermissions it is by setting the permission to `false`. The examples below revoke the permission for the default arena.
 
-bPermissions: `^mobarena.arenas.default`
+bPermissions: `^mobarena.arenas.default`  
 GroupManager: `-mobarena.arenas.default`  
 zPermissions: `mobarena.arenas.default: false`
 
@@ -35,7 +35,7 @@ Did you read the note at the top? If not, read it before you continue.
 
 Alright, if you're reading this, you want to remove permissions for certain classes from certain users. As with the arena permissions, you need to _negate_ or _revoke_ the permissions in your permissions plugin. In bPermissions, the negation modifier is a caret, `^`, in GroupManager and PermissionsEx it is a minus, `-`, and in zPermissions it is by setting the permission to `false`.  The examples below revoke the permission for the Knight class.
 
-bPermissions: `^mobarena.classes.knight`
+bPermissions: `^mobarena.classes.knight`  
 GroupManager: `-mobarena.classes.knight`  
 zPermissions: `mobarena.classes.knight: false`
 
