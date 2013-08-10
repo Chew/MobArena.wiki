@@ -5,6 +5,7 @@
 * [Item Sub-Types](./Item-Syntax#3-item-sub-types-potions-wool-dyes-etc)
 * [Note about item IDs](./Item-Syntax#an-important-note-on-using-item-ids)
 * [Enchantments](./Item-Syntax#enchantments)
+* [Economy Money](./Item-Syntax#economy-money)
 
 ### An Overview
 
@@ -74,3 +75,11 @@ The `<item>` is any item following the normal item syntax as described above. He
     diamond_sword 16:2;19:5
 
 This line gives a diamond sword with sharpness (ID 16) level 2, and knockback (ID 19) level 5.
+
+### Economy Money
+
+    $<amount>
+
+MobArena supports entry fees and rewards in the form of money from economy plugins. This feature _requires Vault_. The format quite simply means that you type in a dollar sign followed by a valid monetary value.
+
+Examples: `$1`, `$5`, `$3.14` (v0.96+), `$0.99` (v0.96+)
