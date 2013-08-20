@@ -18,7 +18,7 @@ The class chests can be located **up to 6 blocks below the sign** itself or belo
 
 ![Chests Below](2.png)
 
-To get **auto-equipped armor** from the class chests, place the armor pieces in the **last four slots of the third row** in the chest (the order doesn't matter). MobArena will check these four slots, and if any of them are armor pieces, they will be equipped.
+To get **auto-equipped armor** from the class chests, place the armor pieces in the **last four slots of the third row** in the chest. MobArena will check these four slots, and if any of them are armor pieces, they will be equipped. Note that the item placed in the very last slot (bottom right), will always be equipped as a helmet (this allows wool blocks, pumpkins, etc. to be used as helmets). The order of the other three slots doesn't matter.
 
 ![Armor Slots](3.png)
 
