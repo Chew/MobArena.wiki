@@ -87,7 +87,7 @@ For example, we can make a swarm wave spawn monsters only on spawns 1, 2, 5, and
 
 ## Wave Types
 
-All MobArena waves must specify a _wave type_, which must be either `default`, `special`, `swarm`, or `boss`. These different wave type modules introduce some new required and optional nodes. Note that no matter what the wave type is, any wave _must_ adhere to the requirements of the wave branch (read above).
+All MobArena waves must specify a _wave type_, which must be either `default`, `special`, `swarm`, `supply`, `upgrade` or `boss`. These different wave type modules introduce some new required and optional nodes. Note that no matter what the wave type is, any wave _must_ adhere to the requirements of the wave branch (read above).
 
 ### Default Waves
 
