@@ -88,6 +88,9 @@ The `classes`-section is slightly more complicated. It is divided into _class-br
         Wolf Master:
             items: stone_sword, grilled_pork, bone:2
             armor: 298,299,300,301
+        Crusader:
+            items: iron_sword, hay_block:17
+            armor: 302,303,304,305
 
 ### Unbreakable weapons/armor (v0.96+)
 
@@ -126,12 +129,22 @@ classes:
 
 ### Pet classes
 
-For every bone (Material name: `bone`, data value: `352`) in a class' items-list, one wolf pet will spawn upon arena start. In the example above, every player that picks the **Wolf Master** class will have 2 wolves spawn upon arena start. The wolves are invincible, but deal less damage than normal wolves.
+For every bone (Material name: `bone`, data value: `352`) in a class' items-list (or class chest), one wolf pet will spawn upon arena start. In the example above, every player that picks the **Wolf Master** class will have 2 wolves spawn upon arena start. The wolves are invincible, but deal less damage than normal wolves.
 <pre>
 classes:
     Wolf Master:
         items: stone_sword, grilled_pork, <font color="blue">bone:2</font>
         armor: 298,299,300,301
+</pre>
+
+### Mounts (v0.96+)
+
+To give a class a horse mount, give it a hay block in the items-list (or place a hay block in the class chest). The item stack amount (in the first encountered stack) determines the variant and barding of the horse in a bit string pattern similar to the UNIX file permissions. To calculate the item stack amount, use [this tool](http://garbagemule.binhoster.com/mobarena/tools/mount/). In the example above, every player that picks the **Crusader** class will have a white horse with gold barding upon arena start. The mounts are invincible.
+<pre>
+classes:
+    Crusader:
+        items: iron_sword, <font color="blue">hay_block:17</font>
+        armor: 302,303,304,305
 </pre>
 
 ## arenas
