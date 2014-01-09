@@ -1,4 +1,5 @@
-**Note: The setup procedure on this page works ONLY on MobArena v0.96+ - for the legacy setup procedure, visit the [[Setting up an arena]]-page!**
+**Note: The setup procedure on this page works on MobArena v0.96+ ONLY!  
+For the legacy setup procedure, visit the [[Setting up an arena]]-page.**
 
 Once our arena is built, it's time to set up the MobArena regions, warps, and points. Before we do so, let's take a look at what these things are and what MobArena uses them for...
 
