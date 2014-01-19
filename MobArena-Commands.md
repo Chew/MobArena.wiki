@@ -33,6 +33,8 @@ Only admins and the console can issue these commands. They include forcefully st
 
 ### Setup commands ###
 
+**Note: A lot of these commands are obsolete in v0.96+ and have been replaced by Setup Mode**
+
 Only admins (and the console, if it makes sense) can issue these commands. They include setting warp points, spawnpoints and region points.
 
 * `/ma arena` - Find out which arena is currently selected, and which arenas are available.
