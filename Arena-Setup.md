@@ -16,7 +16,7 @@ Once our arena is built, it's time to set up the MobArena regions, warps, and po
 
 We will set up the arena using _Setup Mode_. When we enter Setup Mode, MobArena will temporarily store our inventory and give us a set of golden tools (the _Toolbox_), each with a different function. We will also be able to _fly_, making moving around the arena a lot easier. Last, but not least, we will _not_ be able to chat or type normal commands while in Setup Mode, because Setup Mode starts an _isolated conversation_ with us.
 
-**To enter Setup Mode:** Type `/ma setup <arena>`, where `<arena>` is the name of an arena. Note that if you only have one arena, you don't have to type the arena name.
+**To enter Setup Mode:** Type `/ma setup <arena>`, where `<arena>` is the name of an arena. Note that if you only have one arena, you don't have to type the arena name. If the arena you want to set up has not yet been created, first type `/ma addarena <arena>` to create it.
 
 **To leave Setup Mode:** Type `done`.
 
