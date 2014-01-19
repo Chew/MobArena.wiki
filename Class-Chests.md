@@ -1,5 +1,3 @@
-# MobArena Class Chests
-
 If some of your favorite items aren't supported by MobArena's internal item parser, or if you just want to be able to configure your class items from in-game, the **class chests** may be what you're looking for!
 
 * * *
