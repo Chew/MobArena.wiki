@@ -1,16 +1,3 @@
-### Table of Contents ###
-* [[Installing MobArena]]
-* [[Setting up the config-file]]
-* [[Setting up the waves]]
-* [[Setting up the announcements-file]]
-* [[Setting up an arena]]
-* [[Setting up additional arenas]]
-* **MobArena commands**
-* [[Permissions]]
-* [[FAQ]]
-
-## Commands ##
-
 Note: All MobArena commands start with `/ma`, and most of them can be disabled using [[Permissions]].
 
 If you are looking for ways to disable non-MobArena commands, look in the global-settings section of [[setting up the config-file]].
