@@ -1,13 +1,9 @@
-### Table of Contents ###
-* [[Installing MobArena]]
-* [[Setting up the config-file]]
-* [[Setting up the waves]]
-* [[Setting up the announcements-file]]
-* [[Setting up an arena]]
-* **Setting up additional arenas**
-* [[MobArena commands]]
-* [[Permissions]]
-* [[FAQ]]
+
+.
+
+### PLEASE NOTE: The information on this page is valid for v0.95.5 and below only! For v0.96 and above, please refer to the [[Arena Setup]]-page!
+
+.
 
 ## Additional Arenas ##
 
