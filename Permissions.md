@@ -1,14 +1,3 @@
-### Table of Contents ###
-* [[Installing MobArena]]
-* [[Setting up the config-file]]
-* [[Setting up the waves]]
-* [[Setting up the announcements-file]]
-* [[Setting up an arena]]
-* [[Setting up additional arenas]]
-* [[MobArena commands]]
-* **Permissions**
-* [[FAQ]]
-
 ## Permissions ##
 
 A permissions plugin **is NOT required** for MobArena to work, but if you want that extra bit of control, here's a rundown of the different types of permission nodes you can use with MobArena.
