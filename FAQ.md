@@ -1,16 +1,3 @@
-### Table of Contents ###
-* [[Installing MobArena]]
-* [[Setting up the config-file]]
-* [[Setting up the waves]]
-* [[Setting up the announcements-file]]
-* [[Setting up an arena]]
-* [[Setting up additional arenas]]
-* [[MobArena commands]]
-* [[Permissions]]
-* **FAQ**
-
-## Frequently Asked Questions ##
-
 Have a bug report or a suggestions? Why not look in the FAQ first, and see if it has an answer for you?
 
 **Note: The information on this page may be obsolete. Visit [this page](http://garbagemule.binhoster.com/mobarena/faq/) for an updated FAQ**
