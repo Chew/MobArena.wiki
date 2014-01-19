@@ -6,17 +6,6 @@
 .
 
 
-### Table of Contents ###
-* [[Installing MobArena]]
-* [[Setting up the config-file]]
-* [[Setting up the waves]]
-* [[Setting up the announcements-file]]
-* **Setting up an arena**
-* [[Setting up additional arenas]]
-* [[MobArena commands]]
-* [[Permissions]]
-* [[FAQ]]
-
 ## Arena Setup ##
 
 _Note: This guide will not teach you how to build an arena block by block. I assume that you have an arena already built and ready to be set up. Check out [this thread](http://forums.bukkit.org/threads/mob-arena-post-your-arena-schematics.26312/) (thanks godgodgodgo) for arena schematics._
