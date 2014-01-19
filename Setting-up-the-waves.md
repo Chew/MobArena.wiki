@@ -1,14 +1,3 @@
-### Table of Contents ###
-* [[Installing MobArena]]
-* [[Setting up the config-file]]
-* **Setting up the waves**
-* [[Setting up the announcements-file]]
-* [[Setting up an arena]]
-* [[Setting up additional arenas]]
-* [[MobArena commands]]
-* [[Permissions]]
-* [[FAQ]]
-
 **On this page:**
 * [About Modules](./Setting-up-the-waves#about-modules)
 * [Wave Branches](./Setting-up-the-waves#wave-branches)
