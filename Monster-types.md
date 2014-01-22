@@ -14,6 +14,7 @@ Here's a list of all the different monster types MobArena supports. Most of the 
     silverfish
     cave_spider, cave_spiders
     blaze, blazes
+    enderdragon, enderdragons
     snowman, snowmen, snow_golem, snow_golems
     iron_golem, iron_golems
     witch, witches
