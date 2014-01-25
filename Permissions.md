@@ -14,7 +14,7 @@ zPermissions: `mobarena.arenas.default: false`
 
 I recommend letting everyone enjoy all your arenas, but this could be used in combination with "leveling" plugins to allow players to use "harder" arenas at higher levels. It could also be used for sponsors-only arenas.
 
-Still confused? Check the [sample setup](./Permissions#Sample-setup) at the bottom of the page!
+Still confused? Check the [sample setup](#sample-setup) at the bottom of the page!
 
 ### Classes ###
 
