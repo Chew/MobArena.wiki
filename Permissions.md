@@ -30,7 +30,7 @@ zPermissions: `mobarena.classes.knight: false`
 
 As with arenas, I recommend letting everyone enjoy all the classes, unless you have a special reason not to.
 
-Still confused? Check the [sample setup](./Permissions#sample-setup) at the bottom of the page!
+Still confused? Check the [sample setup](#sample-setup) at the bottom of the page!
 
 ### Commands ###
 
