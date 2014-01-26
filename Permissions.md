@@ -83,21 +83,21 @@ Assume you have a class called DiamondKnight that you only want your donors to b
 
 What you have to do instead is make an _auxiliary default_-group that contains all your default permissions, and have your default group inherit from that group, and furthermore revoke the DiamondKnight class permission in MobArena. Your donor group then also inherits from the auxiliary group, and everything is wonderful. Confusing? Here's a pseudo-code example:
 
-    default-aux:                      <-- This is the auxiliary group that is to
-      permissions:                        be inherited by the default group and
-      - essentials.balance                the donor group. It is not used for
-      - essentials.pay                    anything else.
+    default-aux:                            <-- This is the auxiliary group that is to
+      permissions:                              be inherited by the default group and
+      - essentials.balance                      the donor group. It is not used for
+      - essentials.pay                          anything else.
       - essentials.sell
 
-    default:                          <-- This is the default group. It inherits
-      inherits: default-aux               from default-aux, but also revokes the
-      permissions:                        permission for the donor class.
+    default:                                <-- This is the default group. It inherits
+      inherits: default-aux                     from default-aux, but also revokes the
+      permissions:                              permission for the special class.
       - -mobarena.classes.diamondknight
 
-    donor:                            <-- This is the donor group, which also
-      inherits: default-aux               inherits from default-aux, but it
-      permissions:                        does not revoke any class permissions,
-      - essentials.balance.others         which means it has access to all of
-      - essentials.kit                    them.
+    donor:                                  <-- This is the donor group, which also
+      inherits: default-aux                     inherits from default-aux, but it
+      permissions:                              does not revoke any class permissions,
+      - essentials.balance.others               which means it has access to all of
+      - essentials.kit                          them by default.
 
 This sample setup is **pseudo code** and cannot be simply copy/pasted into your own permissions file. It's your job to figure out how your permissions plugin works, and what its syntax is.
