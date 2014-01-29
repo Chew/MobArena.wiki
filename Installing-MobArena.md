@@ -13,4 +13,4 @@ The folder structure is thus:
             config.yml
             announcements.yml
 
-At this point in time, you're probably eager to skip ahead to [[Arena Setup]], but make sure to have a look at [[setting up the config-file]] to your liking. The config-file is where you customize the MobArena settings, classes, waves, and rewards.
+At this point in time, you're probably eager to skip ahead to the [[arena setup page|Arena Setup]], but make sure to have a look at [[setting up the config-file]] to your liking. The config-file is where you customize the MobArena settings, classes, waves, and rewards.
