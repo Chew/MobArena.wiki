@@ -1,15 +1,15 @@
 **On this page:**
-* [Overview](./Setting-up-the-config-file#an-overview)
-* [`global-settings`](./Setting-up-the-config-file#global-settings)
-* [`classes`](./Setting-up-the-config-file#classes)
-  * [Unbreakable items](./Setting-up-the-config-file#unbreakable-weaponsarmor-v096)
-  * [Per-class permissions](./Setting-up-the-config-file#per-class-permissions)
-  * [Pet classes](./Setting-up-the-config-file#pet-classes)
-* [`arenas`](./Setting-up-the-config-file#arenas)
-  * [`settings`](./Setting-up-the-config-file#settings)
-  * [`waves`](./Setting-up-the-config-file#waves)
-  * [`rewards`](./Setting-up-the-config-file#rewards)
-  * [`coords`](./Setting-up-the-config-file#coords)
+* [Overview](./Setting-up-the-config-file#wiki-an-overview)
+* [`global-settings`](./Setting-up-the-config-file#wiki-global-settings)
+* [`classes`](./Setting-up-the-config-file#wiki-classes)
+  * [Unbreakable items](./Setting-up-the-config-file#wiki-unbreakable-weaponsarmor-v096)
+  * [Per-class permissions](./Setting-up-the-config-file#wiki-per-class-permissions)
+  * [Pet classes](./Setting-up-the-config-file#wiki-pet-classes)
+* [`arenas`](./Setting-up-the-config-file#wiki-arenas)
+  * [`settings`](./Setting-up-the-config-file#wiki-settings)
+  * [`waves`](./Setting-up-the-config-file#wiki-waves)
+  * [`rewards`](./Setting-up-the-config-file#wiki-rewards)
+  * [`coords`](./Setting-up-the-config-file#wiki-coords)
 
 ### An Overview
 
