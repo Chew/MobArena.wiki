@@ -1,6 +1,6 @@
 Note: All MobArena commands start with `/ma`, and most of them can be disabled using [[Permissions]].
 
-If you are looking for ways to disable non-MobArena commands, look in the global-settings section of [[setting up the config-file]].
+If you are looking for ways to disable non-MobArena commands, look in the `global-settings`-section of the [[config-file setup page|setting up the config-file]].
 
 ### Player commands ###
 
