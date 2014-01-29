@@ -5,7 +5,7 @@
   * [Unbreakable items](./Setting-up-the-config-file#wiki-unbreakable-weaponsarmor-v096)
   * [Per-class permissions](./Setting-up-the-config-file#wiki-per-class-permissions)
   * [Pet classes](./Setting-up-the-config-file#wiki-pet-classes)
-  * [Mounts](./Setting-up-the-config-file#wiki-mounts)
+  * [Mounts](./Setting-up-the-config-file#wiki-mounts-v096)
 * [`arenas`](./Setting-up-the-config-file#wiki-arenas)
   * [`settings`](./Setting-up-the-config-file#wiki-settings)
   * [`waves`](./Setting-up-the-config-file#wiki-waves)
