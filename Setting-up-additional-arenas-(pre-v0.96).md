@@ -1,6 +1,6 @@
 .
 
-### PLEASE NOTE: The information on this page is valid for v0.95.5 and below only! For v0.96 and above, please refer to the [[Arena Setup]]-page!
+### PLEASE NOTE: The information on this page is valid for v0.95.5 and below only! For v0.96 and above, please refer to the [[new setup page|Arena Setup]]!
 
 .
 
