@@ -20,6 +20,8 @@ We will set up the arena using _Setup Mode_. When we enter Setup Mode, MobArena 
 
 **To leave Setup Mode:** Type `done`.
 
+Note that if you have just installed MobArena, there will be a premade arena-node called `default` in the config-file already. If you want a different name, create a new arena first, and then remove the default arena by typing `/ma delarena default`.
+
 In the next section, we will take a look at the different commands available in Setup Mode...
 
 
