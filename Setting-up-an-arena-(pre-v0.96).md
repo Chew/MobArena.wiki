@@ -14,7 +14,7 @@ For MobArena to work, you need not only the arena itself, but also a **lobby**. 
 
 ## Make a lobby ##
 
-A well-formed lobby has an **iron block**, which the players will punch when they are ready, and a **sign for every class** in the config-file (by default: Knight, Archer, Tank, Chef, Oddjob). The class names must be written on the first line of the signs (case-sensitive), and it cannot have any colors or other effects associated with it.
+A well-formed lobby has an **iron block**, which the players will punch when they are ready, and a **sign for every class** in the config-file (by default: Knight, Archer, Tank, Chemist, Oddjob). The class names must be written on the first line of the signs (case-sensitive), and it cannot have any colors or other effects associated with it.
 
 ## Setting up the arena ##
 
