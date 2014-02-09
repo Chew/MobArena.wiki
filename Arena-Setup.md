@@ -1,7 +1,18 @@
 _**Note:** The setup procedure on this page works on MobArena **v0.96+ ONLY**!_  
 _For the legacy setup procedure, visit the [[legacy setup page|Setting-up-an-arena-(pre-v0.96)]]._
 
-## Building an arena
+**On this page:**
+* [Building an arena](#building-an-arena)
+  * [About regions, warps, etc.](#about-regions-warps-etc)
+* [Setup Mode](#setup-mode)
+  * [Commands](#setup-mode-commands)
+  * [The Toolbox](#the-toolbox)
+    * [Regions](#regions-)
+    * [Warps](#warps-)
+    * [Spawnpoints](#spawnpoints-)
+    * [Chests](#chests-)
+
+# Building an arena
 
 A well-built arena consists of a **lobby** for class selection, an **arena floor**, and either a **spectator area** or an **exit point**. Let's go over each one...
 
@@ -26,7 +37,7 @@ Once our arena is built, it's time to set up the MobArena regions, warps, and po
 **Containers:** The _containers_ of an arena are locations of chests, dispensers, etc. which contain items that will be renewed when the arena ends. Only registered containers will have their contents renewed, so it is not enough to simply put a chest in the arena - it also needs to be registered using the Chests tool.
 
 
-## Setup Mode
+# Setup Mode
 
 We will set up the arena using _Setup Mode_. When we enter Setup Mode, MobArena will temporarily store our inventory and give us a set of golden tools (the _Toolbox_), each with a different function. We will also be able to _fly_, making moving around the arena a lot easier. Last, but not least, we will _not_ be able to chat or type normal commands while in Setup Mode, because Setup Mode starts an _isolated conversation_ with us.
 
