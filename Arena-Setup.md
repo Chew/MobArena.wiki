@@ -1,6 +1,20 @@
 _**Note:** The setup procedure on this page works on MobArena **v0.96+ ONLY**!_  
 _For the legacy setup procedure, visit the [[legacy setup page|Setting-up-an-arena-(pre-v0.96)]]._
 
+## Building an arena
+
+A well-built arena consists of a **lobby** for class selection, an **arena floor**, and either a **spectator area** or an **exit point**. Let's go over each one...
+
+**Lobby:** The lobby is where your players will be selecting their classes when they join an arena. A well-formed lobby consists of _a sign for each class_, which the players will click to choose a given class, as well as an _iron block_, which the players will click when they are ready to start. The signs must have the name of the class on the first line (case-sensitive), but you can put whatever you want on the remaining three lines. Note that MobArena _does not_ "register" class sign creation, so you _will not_ get a confirmation message (if you do, it is another plugin interfering).
+
+**Arena floor:** This is where your players will be fighting monsters. The arena floor should be enclosed in walls, and possibly with a roof, such that the players and monsters have no way of getting out. This ensures that players won't be able to just wander out of the arena.
+
+**Spectator area:** When players want to spectate a session, they can use the `/ma spec` command to get warped to the spectator area of an arena. This is also where arena players are warped to when they die, if `spectate-after-death: true` in the config-file. The area should be designed so that it _is not_ possible for the spectators to wander out (into the arena or away from the area), because spectators are invincible.
+
+**Exit point:** Upon typing `/ma leave`, arena players and spectators will be warped to the location they joined from, unless the arena has an exit warp (optional). Using exit points, it is possible to control exactly where players go after a session.
+
+## About regions, warps, etc.
+
 Once our arena is built, it's time to set up the MobArena regions, warps, and points. Before we do so, let's take a look at what these things are and what MobArena uses them for...
 
 **Regions:** An arena needs an _arena region_, and optionally a _lobby region_. MobArena uses the arena region to make sure that players aren't cheating (by kicking them from the arena if they move outside the region), and to make sure that only MobArena's own mobs are spawned inside of it. MobArena is extremely xenophobic (afraid of strangers), so it tries its best to keep unwanted mobs out of the sessions. Regions are set using the Region tools.
