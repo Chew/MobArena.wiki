@@ -1,4 +1,4 @@
-If some of your favorite items aren't supported by MobArena's internal item parser, or if you just want to be able to configure your class items from in-game, the **class chests** may be what you're looking for!
+If some of your favorite items aren't supported by MobArena's internal [[item parser|Item Syntax]], or if you just want to be able to configure your class items from in-game, the **class chests** may be what you're looking for!
 
 * * *
 **Note: The Class Chests will only work for arenas with `use-class-chests: true`, and the classes _MUST_ exist in the config-file for MobArena to recognize them, however the items and armor lists can be empty.**
@@ -20,6 +20,6 @@ To get **auto-equipped armor** from the class chests, place the armor pieces in 
 
 ![Armor Slots](img/3.png)
 
-The class chests are the best way to add items that are not currently supported by the MobArena item parser. This is because the class chests **simply copy the contents of the chests** to the player inventories, thus making any items supported by Bukkit supported by MobArena.
+The class chests are the best way to add items that are not currently supported by the MobArena [[item parser|Item Syntax]]. This is because the class chests **simply copy the contents of the chests** to the player inventories, thus making any items supported by Bukkit supported by MobArena.
 
 ![Dyed Armor](img/4.png)
