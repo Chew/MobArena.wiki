@@ -1,3 +1,8 @@
+**On this page:**
+* [About Class Chests](#about-class-chests)
+* [Linked Class Chests](#linked-class-chests)
+
+## About Class Chests
 If some of your favorite items aren't supported by MobArena's internal [[item parser|Item Syntax]], or if you just want to be able to configure your class items from in-game, the **class chests** may be what you're looking for!
 
 * * *
@@ -23,3 +28,12 @@ To get **auto-equipped armor** from the class chests, place the armor pieces in 
 The class chests are the best way to add items that are not currently supported by the MobArena [[item parser|Item Syntax]]. This is because the class chests **simply copy the contents of the chests** to the player inventories, thus making any items supported by Bukkit supported by MobArena.
 
 ![Dyed Armor](img/4.png)
+
+## Linked Class Chests
+If per-arena class chest setups is too troublesome (e.g. if you have many arenas), if you don't need per-arena setups, or if you simply want a single, global class chest for each class, _linked class chests_ are what you're looking for.
+
+When you link a chest to a class, MobArena will always copy the contents of that chest to the player's inventory, when they pick the given class, regardless of any local class chests (note that the arena must still have `use-class-chests: true`).
+
+To link a chest to a class, simply look at the chest and type `/ma classchest <class>`, and you're done! The linked class chests may exist in any world, but remember that there can only be one class chest per class, and that local class chests will be ignored!
+
+To unlink a class chest, you will have to open the config-file and remove the `classchest` node from the given class.
