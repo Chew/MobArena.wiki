@@ -43,6 +43,6 @@ Only ops (and the console, if it makes sense) can issue these commands. They inc
 * `/ma setting <arena> <setting>` - Check the current value of the given setting for the given arena.
 * `/ma setting <arena> <setting> <value>` - Set the value of the given setting for the given arena to the given value.
 * `/ma checkspawns` - Shows the spawnpoints (of the arena you are currently standing in) which cover your current location as red wool blocks. This command can be used to check if specific points in your arena are actually covered by spawnpoints or not.
-* `/ma classchest <class>` - While looking at a chest, link the chest to the given class as a [[class chest|Class Chests]].
+* `/ma classchest <class>` - While looking at a chest, link the chest to the given class as a [[linked class chest|Class Chests]]. Linking a class chest means MobArena will always copy the items from the linked chest, regardless of any local class chests in arena lobbies. This is useful if you want a global class chest for a class.
 * `/ma auto-generate <arena>` - Auto-generate a new arena with the given name. The arena will be generated just below the player in the world they are standing in.
 * `/ma auto-degenerate <arena>` - Degenerate the arena with the given name, effectively restoring the patch that was "bulldozed" with the auto-generator.
