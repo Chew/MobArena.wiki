@@ -45,6 +45,8 @@ The first group of commands are the user commands. They are accessible by all pl
     mobarena.use.spec
     mobarena.use.arenalist
     mobarena.use.playerlist
+    mobarena.use.notready
+    mobarena.use.class
 
 The admin commands are simple. They allow disabling/enabling MobArena and individual arenas, kicking players from the arenas, restoring player inventories if they got lost somehow, forcing arenas to start or end, and teleporting in and out of arenas regardless of what the arena state is. If you want to grant all of these permissions, use the _parent permission node_ `mobarena.admin`. Don't mess around with `*` or something stupid like that.
     
@@ -56,24 +58,19 @@ The admin commands are simple. They allow disabling/enabling MobArena and indivi
     
 Setup commands are only for ops, just like admin commands. **Do not** give these permissions to random people, because they can remove your arenas and destroy your config-files, if they do something stupid. The setup commands allow you to manage arenas, regions, spawnpoints, chests, leaderboards, etc. They also allow you to set up new classes in-game. If you want to grant all of these permissions, use the _parent permission node_ `mobarena.setup`. Don't mess around with `*` or something stupid like that.
 
-    mobarena.setup.arena
-    mobarena.setup.setarena
+    mobarena.setup.config
+    mobarena.setup.setup
+    mobarena.setup.setting
     mobarena.setup.addarena
     mobarena.setup.removearena
-    mobarena.setup.protect
     mobarena.setup.editarena
-    mobarena.setup.setregion
-    mobarena.setup.expandregion
-    mobarena.setup.showregion
-    mobarena.setup.setlobbyregion
-    mobarena.setup.expandlobbyregion
-    mobarena.setup.setwarp
     mobarena.setup.spawnpoints
     mobarena.setup.containers
-    mobarena.setup.leaderboards
     mobarena.setup.checkdata
+    mobarena.setup.checkspawns
+    mobarena.setup.classchest
     mobarena.setup.classes
-    mobarena.setup.config
+    mobarena.setup.leaderboards
     mobarena.setup.autogenerate
     mobarena.setup.autodegenerate
 
