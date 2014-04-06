@@ -4,10 +4,10 @@ Here's a list of all the different monster types MobArena supports. Most of the 
     skeleton, skeletons
     spider, spiders
     creeper, creepers
-    wolf, wolves (these don't attack unless provoked, bukkit bug)
+    wolf, wolves                        (these don't attack unless provoked, bukkit bug)
     zombie_pigman, zombie_pigmen
     powered_creeper, powered_creepers
-    angry_wolf, angry_wolves (these don't attack unless provoked, bukkit bug)
+    angry_wolf, angry_wolves            (these don't attack unless provoked, bukkit bug)
     giant, giants
     ghast, ghasts
     enderman, endermen
@@ -34,6 +34,12 @@ Here's a list of all the different monster types MobArena supports. Most of the 
     villager, villagers
     ocelot, ocelots
     bat, bats
+
+    horse, horses
+    donkey, donkeys
+    mule, mules
+    skeleton_horse, skeleton_horses
+    undead_horse, undead_horses
     
     exploding_sheep
     
