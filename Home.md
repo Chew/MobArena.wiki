@@ -4,7 +4,7 @@ To get MobArena up and running on your server, you'll first have to download it 
 
 When the plugin has been loaded up, you'll have to build an arena if you haven't already. Then it's time to set it up. Follow the instructions on the [[Arena Setup]] page, which has all the information you'll need to get your arena up and running in no time at all. After setup, you're ready to play! Check out the [[Using MobArena]] page for a brief description of the usage commands.
 
-After the arena has been set up, you may want to configure the waves, the rewards, the classes, or perhaps some of the arena-specific settings. The various pages on this wiki will help you configure MobArena to your liking. Here are a couple of links to get you started:
+The default arena setup is only meant as a starting point, so you may want to configure the waves, the rewards, the classes, or perhaps some of the arena-specific settings. The various pages on this wiki will help you configure MobArena to your liking. Here are a couple of links to get you started:
 
 * [[Setting up the config-file]]
 * [[Setting up the waves]]
