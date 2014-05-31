@@ -48,15 +48,17 @@ These two common nodes can be used to greatly customize the difficulty of the mo
 
 An additional node can be used to help determine where enemies will spawn:
 
-`spawnpoints: <list of created spawnpoints>`
+`spawnpoints: <semi-colon separated list of spawnpoints>`
 
-For example, we can make a swarm wave spawn monsters only on spawns 1, 2, 5, and 10 if players are in range:
+For example, we can make a swarm wave spawn monsters only on spawns `5,53,198`, `-16,54,185`, and `-7,53,179` if players are in range:
 
     swarm3:
         type: swarm
         wave: 11
         monster: zombie_pigman
-        spawnpoints: s1, s2, s5, s10
+        spawnpoints: 5,53,198; -16,54,185, -7,53,179
+
+Note that these spawnpoints must exist in the `spawnpoints`-list of the `coords`-section to work.
 
 ### Recurrent Waves
 
