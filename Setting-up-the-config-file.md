@@ -166,7 +166,7 @@ The settings-branch is quite extensive, and besides the `world`-node, it is basi
 * `share-items-in-arena: [true|false]` - If false, players will not be able to drop items in the arena.
 * `min-players: <amount>` - Gives a lower limit on how many players are required to start the arena. The default of `0` is the same as `1`, which means 1 or more players may start the arena.
 * `max-players: <amount>` - Gives an upper limit on how many players may join the arena. The default of `0` means no limit.
-* `max-join-distance: <distance>` - The maximum distance (in blocks) from which players can join or spectate the arena. If 0 (default), there is no limit. Note that the distance is calculated from every corner of the arena region, and that players not in the arena world won't be able to join or spectate.
+* `max-join-distance: <distance>` - The maximum distance (in blocks) from which players can join or spectate the arena. If 0 (default), there is no limit, and players can join from any world. Note that the distance is calculated from every corner of the arena region, and that players not in the arena world won't be able to join or spectate.
 * `first-wave-delay: <time>` - The time (in seconds) before the first wave of monsters upon arena start.
 * `wave-interval: <time>` - The time (in seconds) between each new wave of monsters. If clear-wave-before-next: true, this setting will be ignored.
 * `final-wave: <number>` - The number of the final wave before the arena is force ended. This is useful if you want to set a cap on how many waves an arena will have.
