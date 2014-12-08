@@ -169,6 +169,8 @@ Boss waves consist of _one monster_ with a configurable (but optional) amount of
 
 `drops: <item list>` (optional) a comma-separated list of items dropped by the boss when killed. The boss will drop exactly the items listed. This could be used to have the boss drop a "key" to advance in the arena, or to gain access to a shed full of weapon chests or something wonderful like that. The item syntax is the same as the one for Supply Waves.
 
+`potions: <potion list>` (optional) a comma-separated list of potion effects that will be applied to the boss when it spawns. Use this to slow down or speed up bosses that don't move at quite the speed you want, or perhaps to give a boss the wither effect to limit the amount of time it will stay alive. The potion syntax is `<effect>:<amplifier>:<seconds>`. The amplifier and duration are optional, and will default to 0 (level 1) and pseudo-infinity, respectively. Note that `slow`, `slow:0`, and `slow:0:600` are identical, except the last one will only last 10 minutes (600 seconds). Check the sample config-file at the bottom for more examples.
+
 `abilities: <comma-separated list of boss abilities>` (optional) determines which (if any) boss abilities this boss has. The boss can have several abilities; just separate each ability with a comma (e.g. `arrows, fire-aura, throw-target`). Note that the abilities happen in a cycle every few seconds, so the more abilities, the longer it takes before each ability is used again. Here is an overview of the different abilities bosses can have:
 
         NAME                DESCRIPTION
@@ -254,6 +256,7 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
                         monster: spider
                         health: medium
                         abilities: fire-aura, disorient-target, fireballs, throw-nearby
+                        potions: speed:3:20, wither, increase_damage:1
                         ability-interval: 5
                     boss2:
                         type: boss
@@ -284,6 +287,7 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
                         monster: wolf
                         health: psycho
                         abilities: warp-to-player, fire-aura, throw-nearby, fireballs, fetch-target, arrows
+                        potions: slow:1
                         ability-interval: 1
                         reward: diamond_chestplate
                     supply1:
@@ -293,3 +297,11 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
                             cows: 10
                             pigs: 5
                         drops: grilled_pork, cooked_chicken, cooked_beef, cooked_fish:2
+                    boss4:
+                        type: boss
+                        wave: 20
+                        monster: blaze
+                        health: low
+                        abilities: fire-aura, throw-nearby
+                        potions: speed
+                        reward: diamond_helmet
