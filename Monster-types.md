@@ -40,6 +40,9 @@ Here's a list of all the different monster types MobArena supports. Most of the 
     mule, mules
     skeleton_horse, skeleton_horses
     undead_horse, undead_horses
+
+    guardian, guardians
+    rabbit, rabbits
     
     exploding_sheep
     
