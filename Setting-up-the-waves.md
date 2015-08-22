@@ -56,7 +56,7 @@ For example, we can make a swarm wave spawn monsters only on spawns `5,53,198`, 
         type: swarm
         wave: 11
         monster: zombie_pigman
-        spawnpoints: 5,53,198; -16,54,185, -7,53,179
+        spawnpoints: 5,53,198; -16,54,185; -7,53,179
 
 Note that these spawnpoints must exist in the `spawnpoints`-list of the `coords`-section to work.
 
