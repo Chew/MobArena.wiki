@@ -110,7 +110,7 @@ Like _special waves_, swarm waves spawn just _one type_ of monster, but in a con
 
 `monster: <monster>` (required) which [[monster types]] the swarm consists of. Note that this is different from special waves, in that only one type is specified, and no probability value.
 
-`amount: [very_low|low|medium|high|very_high|psycho]` (optional) how many monsters should spawn. Defaults to low (which is still a lot). See [[Formulas]] for more info.
+`amount: [low|medium|high|psycho]` (optional) how many monsters should spawn. Defaults to low (which is still a lot). See [[Formulas]] for more info.
 
 ### Supply Waves
 
