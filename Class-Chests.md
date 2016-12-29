@@ -23,6 +23,8 @@ The class chests can be located **up to 6 blocks below the sign** itself or belo
 
 To get **auto-equipped armor** from the class chests, place the armor pieces in the **last four slots of the third row** in the chest. MobArena will check these four slots, and if any of them are armor pieces, they will be equipped. Note that the item placed in the very last slot (bottom right), will always be equipped as a helmet (this allows wool blocks, pumpkins, etc. to be used as helmets). The order of the other three slots doesn't matter.
 
+The **fifth last slot**, right next to the armor slots, will be equipped as an **off-hand** item.
+
 ![Armor Slots](img/3.png)
 
 The class chests are the best way to add items that are not currently supported by the MobArena [[item parser|Item Syntax]]. This is because the class chests **simply copy the contents of the chests** to the player inventories, thus making any items supported by Bukkit supported by MobArena.
