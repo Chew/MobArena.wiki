@@ -146,11 +146,13 @@ To give a class a horse mount, give it a hay block in the items-list (or place a
 |              | **None** | **Iron** | **Gold** | **Diamond** |
 | ------------ |:--------:|:--------:|:--------:|:-----------:|
 | **Horse**    |     1    |     9    |    17    |      25     |
-| **Donkey**   |     2    |    10    |    18    |      26     |
-| **Mule**     |     3    |    11    |    19    |      27     |
-| **Skeleton** |     4    |    12    |    20    |      28     |
-| **Zombie**   |     5    |    13    |    21    |      29     |
-| **Llama**    |     6    |    14    |    22    |      30     |
+| **Donkey**   |     2    |     -    |     -    |       -     |
+| **Mule**     |     3    |     -    |     -    |       -     |
+| **Skeleton** |     4    |     -    |     -    |       -     |
+| **Zombie**   |     5    |     -    |     -    |       -     |
+| **Llama**    |     6    |     -    |     -    |       -     |
+
+Note that only normal horses can have barding.
 
 In the example above, every player that picks the **Crusader** class will have a white horse with gold barding upon arena start. The mounts are invincible.
 <pre>
