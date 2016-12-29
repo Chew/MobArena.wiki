@@ -2,6 +2,7 @@
 * [Overview](./Setting-up-the-config-file#wiki-an-overview)
 * [`global-settings`](./Setting-up-the-config-file#wiki-global-settings)
 * [`classes`](./Setting-up-the-config-file#wiki-classes)
+  * [Slot-specific armor nodes](./Setting-up-the-config-file#slot-specific-armor-nodes)
   * [Price](./Setting-up-the-config-file#price)
   * [Unbreakable items](./Setting-up-the-config-file#wiki-unbreakable-weaponsarmor)
   * [Per-class permissions](./Setting-up-the-config-file#wiki-per-class-permissions)
