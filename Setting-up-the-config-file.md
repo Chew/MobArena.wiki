@@ -150,7 +150,6 @@ To give a class a horse mount, give it a hay block in the items-list (or place a
 | **Mule**     |     3    |     -    |     -    |       -     |
 | **Skeleton** |     4    |     -    |     -    |       -     |
 | **Zombie**   |     5    |     -    |     -    |       -     |
-| **Llama**    |     6    |     -    |     -    |       -     |
 
 Note that only normal horses can have barding.
 
