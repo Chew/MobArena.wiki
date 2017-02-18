@@ -2,6 +2,7 @@
 * [Overview](./Setting-up-the-config-file#wiki-an-overview)
 * [`global-settings`](./Setting-up-the-config-file#wiki-global-settings)
 * [`classes`](./Setting-up-the-config-file#wiki-classes)
+  * [Bring your own items](./Setting-up-the-config-file#bring-your-own-items)
   * [Slot-specific armor nodes](./Setting-up-the-config-file#slot-specific-armor-nodes)
   * [Price](./Setting-up-the-config-file#price)
   * [Unbreakable items](./Setting-up-the-config-file#wiki-unbreakable-weaponsarmor)
@@ -85,6 +86,12 @@ The `classes`-section is slightly more complicated. It is divided into _class-br
             items: iron_sword, hay_block:17
             armor: 302,303,304,305
             price: $5
+
+### Bring your own items
+
+MobArena allows you to just bring your own items into the arena via the implicit 'My Items' class. What this means is that if you just place a sign in the lobby with the text My Class, you'll get the items that you had before joining the arena. Items are still restored on dying in or leaving the arena.
+
+For a smooth, own-items-only experience, ditch the signs and set the per-arena setting `default-class` to `myitems`.
 
 ### Slot-specific armor nodes
 
@@ -170,8 +177,8 @@ The settings-branch is quite extensive, and besides the `world`-node, it is basi
 * `world: <name>` - The name of the world the arena resides in.
 * `enabled: [true|false]` - If false, players cannot join the arena.
 * `protect: [true|false]` - If false, the arena will not be protected from explosions and players breaking the blocks.
-* `logging: [true|false]` - **This setting is currently bugged, do not set to true!** If true, at every arena end, relevant information about the arena session will be appended to a file `plugins/MobArena/logs/<arena>.log`. Note that there is no sort of limit on how big this file can become, so keep an eye on it.
 * `entry-fee: [$<amount>|<item>:<amount>]` - Follows the exact same notation as the class items and rewards (read the [[Item Syntax]]-page). `$20` will subtract 20 of whatever currency you use from the players upon joining. `$5, stick:2` will require the player to have 5 currency units and 2 sticks to join the arena. The entry-fee will be refunded if the player leaves before the arena starts.
+* `default-class: <class>` - If non-empty, this class is automatically assigned to players when they join the arena. The class name must be all lowercase and with no spaces.
 * `clear-wave-before-next: [true|false]` - If true, no monsters will spawn before all monsters of the previous wave have been killed.
 * `clear-boss-before-next: [true|false]` - If true, no new waves will spawn before the current boss (if any) is dead.
 * `clear-wave-before-boss: [true|false]` - If true, a boss wave will not spawn until all previous monsters have been killed.
