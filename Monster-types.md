@@ -1,59 +1,22 @@
-Here's a list of all the different monster types MobArena supports. Most of the types exist in both a singular and plural form (i.e. `zombie` and `zombies` are exactly the same type), and this is purely a convenience thing. Use these monster types when configuring the waves in MobArena.
+MobArena supports any monster available in the [EntityType enum](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html). You don't have to write the names in all caps, and you can omit or include underscores (`_`), hyphens (`-`), and periods (`.`) as you please.
 
-    zombie, zombies
-    skeleton, skeletons
-    spider, spiders
-    creeper, creepers
-    wolf, wolves
-    zombie_pigman, zombie_pigmen
-    powered_creeper, powered_creepers
-    angry_wolf, angry_wolves
-    giant, giants
-    ghast, ghasts
-    enderman, endermen
-    silverfish
-    cave_spider, cave_spiders
-    blaze, blazes
-    enderdragon, enderdragons
-    snowman, snowmen, snow_golem, snow_golems
-    iron_golem, iron_golems
-    witch, witches
-    wither, withers
-    wither_skeleton, wither_skeletons
-    baby_zombie, baby_zombies
-    baby_pigman, baby_pigmen
-    zombie_villager, zombie_villagers
-    baby_zombie_villager, baby_zombie_villagers
-    
-    chicken, chickens
-    cow, cows
-    mushroom_cow, mushroom_cows
-    pig, pigs
-    sheep
-    squid, squids
-    villager, villagers
-    ocelot, ocelots
-    bat, bats
+Some monsters are a little special. Creepers, for instance, can be charged or powered, meaning their explosions become much more powerful, and their appearance changes. Another example is slimes and magma cubes, which have different sizes.
 
-    horse, horses
-    donkey, donkeys
-    mule, mules
-    skeleton_horse, skeleton_horses
-    undead_horse, undead_horses
+MobArena supports some of the variations of these different monster types, and they are listed here:
 
-    guardian, guardians
-    rabbit, rabbits
-    
-    exploding_sheep
-    
-    slime, slimes
-    slime_tiny, slimes_tiny
-    slime_small, slimes_small
-    slime_big, slimes_big
-    slime_huge, slimes_huge
+* `explodingsheep` is a MobArena-specific type of sheep that bounces around and explodes when in the proximity of a player
+* `poweredcreeper` is a charged/powered creeper
+* `angrywolf` is an aggressive wolf with red eyes
+* `babyzombie ` is a baby-version of a zombie
+* `babypigman` is a baby-version of a pigman
+* `babyzombievillager` is a baby-version of a zombie villager
+* `killerbunny` is a killer bunny version of a rabbit
 
-    magmacube, magmacubes
-    magmacube_tiny, magmacubes_tiny
-    magmacube_small, magmacubes_small
-    magmacube_big, magmacubes_big
-    magmacube_huge, magmacubes_huge
+As for slimes and magma cubes, both monster types are assigned a random size when they spawn. However, they also both support size suffixes that force them to be a specific size. They are:
+
+* `tiny` size 1
+* `small` size 2
+* `big` size 3
+* `huge` size 4
+
+As an example, `slimehuge` will spawn a size 4 slime, while `magmacubetiny` will spawn a size 1 magma cube.
