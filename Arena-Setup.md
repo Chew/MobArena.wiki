@@ -1,6 +1,3 @@
-_**Note:** The setup procedure on this page works on MobArena **v0.96+ ONLY**!_  
-_For the legacy setup procedure, visit the [[legacy setup page|Setting-up-an-arena-(pre-v0.96)]]._
-
 **On this page:**
 * [Building an arena](#building-an-arena)
   * [About regions, warps, etc.](#about-regions-warps-etc)
