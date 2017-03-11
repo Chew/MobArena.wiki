@@ -1,6 +1,6 @@
 ### Getting started
 
-To get MobArena up and running on your server, you'll first have to download it and stick it in your server's plugins-folder. If you're not quite sure how, here's a quick how-to: [[Installing MobArena]]
+To get MobArena up and running on your server, you'll first have to download it and stick it in your server's plugins-folder.
 
 When the plugin has been loaded up, you'll have to build an arena if you haven't already. Then it's time to set it up. Follow the instructions on the [[Arena Setup]] page, which has all the information you'll need to get your arena up and running in no time at all. After setup, you're ready to play! Check out the [[Using MobArena]] page for a brief description of the usage commands.
 
