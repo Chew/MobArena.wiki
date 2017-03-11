@@ -14,10 +14,10 @@ Also make sure to have a look at the [[Item Syntax]] page, if you're planning to
 
 ### More information
 
-Always make sure to check the pages on the wiki when you're in doubt - 99% of the information you'll ever need is right here. Check out the [[list of wiki pages|https://github.com/garbagemule/MobArena/wiki/_pages]] to see if maybe you'd be able to find your answer there. You can also check the BukkitDev [[project page|http://dev.bukkit.org/bukkit-plugins/mobarena/]] and the [[MobArena-thread|http://forums.bukkit.org/threads/19144/]] on the Bukkit Forums.
+Always make sure to check the pages on the wiki when you're in doubt - 99% of the information you'll ever need is right here. Check out the [[list of wiki pages|https://github.com/garbagemule/MobArena/wiki/_pages]] to see if maybe you'd be able to find your answer there. You can also check the project pages on [[Spigot|https://www.spigotmc.org/resources/mobarena.34110/]] and [[Bukkit|http://dev.bukkit.org/bukkit-plugins/mobarena/]].
 
 ### Suggestions, bugs, etc.
 
-If you think you have found a bug, or if you have a suggestion for the plugin, you can create a ticket on the BukkitDev project page. Make sure to be as descriptive as possible, because the more information you can provide, the easier it is to do something about your bug report or feature request.
+If you think you have found a bug, or if you have a suggestion for the plugin, you can create a ticket here on Github. Make sure to be as descriptive as possible, because the more information you can provide, the easier it is to do something about your bug report or feature request.
 
 If you'd rather have a little chat about the plugin, you can visit the [[IRC channel|http://webchat.esper.net/?channels=#mobarena]] (#mobarena @ EsperNet) - please note that IRC is _idle chat_, which means people will appear to be in the channel, but they might not be at their computers when you join. Hop on, ask your question, and then hang around until you get an answer; it may be seconds, minutes or hours, but there is no harm in hanging around the channel indefinitely (as many people do).
