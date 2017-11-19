@@ -6,6 +6,7 @@
 * [Note about item IDs](./Item-Syntax#wiki-an-important-note-on-using-item-ids)
 * [Enchantments](./Item-Syntax#wiki-enchantments)
 * [Economy Money](./Item-Syntax#wiki-economy-money)
+* [Command Rewards](./Item-Syntax#wiki-command-rewards)
 
 ### An Overview
 
@@ -85,3 +86,15 @@ This line gives a diamond sword with sharpness (ID 16) level 2, and knockback (I
 MobArena supports entry fees and rewards in the form of money from economy plugins. This feature _requires Vault_. The format quite simply means that you type in a dollar sign followed by a valid monetary value.
 
 Examples: `$1`, `$5`, `$3.14` (v0.96+), `$0.99` (v0.96+)
+
+### Command Rewards
+
+Since v0.99, MobArena supports commands as rewards. This means that you can have the server run a command that targets the recipient player. This is useful for granting persistent permissions via your permissions plugin, or integrating with rewards from other plugins, like rewarding tokens or special items with lore. The basic syntax is this:
+
+    cmd:/give <player> dirt
+
+If the player is "garbagemule", this setting will run the command "/give garbagemule dirt" when the arena session ends. Note that this syntax will display as `[MobArena] You just earned a reward: /give <player> dirt`, which isn't very pretty. If you want the reward to have a title, simply expand the `cmd` with the name in a parenthesis:
+
+    cmd(a very nice thing):/give <player> dirt
+
+This will display as `[MobArena] You just earned a reward: a very nice thing`
