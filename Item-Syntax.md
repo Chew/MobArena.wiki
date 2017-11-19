@@ -23,7 +23,9 @@ Confusing? Let's break them down one by one.
 
     [<id>|<name>]
 
-This means you can use either the item ID (`<id>`) or the item name (`<name>`), both as defined in the [Material _enum_ of the Bukkit API](http://jd.bukkit.org/rb/apidocs/src-html/org/bukkit/Material.html#line.65) (the IDs are the numbers in parentheses). The item names are case-insensitive.
+This means you can use either the item ID (`<id>`), or the item name (`<name>`) as defined in the [Material enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). The item names are case-insensitive.
+
+Note that the Material enum changes when there are new items or sometimes if items were reworked. As an example, the `SPLASH_POTION` enum value is not available in versions prior to Minecraft 1.9. Before then, splash potions were simply `POTION`s with a higher data value.
 
 **Make sure to read [the important note on item IDs](./Item-Syntax#an-important-note-on-using-item-ids)!**
 
