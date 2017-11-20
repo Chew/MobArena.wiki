@@ -3,7 +3,7 @@
 * [Linked Class Chests](#linked-class-chests)
 
 ## About Class Chests
-If some of your favorite items aren't supported by MobArena's internal [[item parser|Item Syntax]], or if you just want to be able to configure your class items from in-game, the **class chests** may be what you're looking for!
+If some of your favorite items aren't supported by MobArena's internal [[item parser|Item and Reward Syntax]], or if you just want to be able to configure your class items from in-game, the **class chests** may be what you're looking for!
 
 * * *
 **Note: The Class Chests will only work for arenas with `use-class-chests: true`, and the classes _MUST_ exist in the config-file for MobArena to recognize them, however the items and armor lists can be empty.**
