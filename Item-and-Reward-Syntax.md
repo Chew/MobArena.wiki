@@ -1,12 +1,12 @@
 **On this page:**
-* [Overview](./Item-Syntax#wiki-an-overview)
-* [Single Items](./Item-Syntax#wiki-1-single-items)
-* [Multiple Items](./Item-Syntax#wiki-2-multiple-items)
-* [Item Sub-Types](./Item-Syntax#wiki-3-item-sub-types-potions-wool-dyes-etc)
-* [Note about item IDs](./Item-Syntax#wiki-an-important-note-on-using-item-ids)
-* [Enchantments](./Item-Syntax#wiki-enchantments)
-* [Economy Money](./Item-Syntax#wiki-economy-money)
-* [Command Rewards](./Item-Syntax#wiki-command-rewards)
+* [Overview](./Item-Syntax#an-overview)
+* [Single Items](./Item-Syntax#1-single-items)
+* [Multiple Items](./Item-Syntax#2-multiple-items)
+* [Item Sub-Types](./Item-Syntax#3-item-sub-types-potions-wool-dyes-etc)
+* [Note about item IDs](./Item-Syntax#an-important-note-on-using-item-ids)
+* [Enchantments](./Item-Syntax#enchantments)
+* [Economy Money](./Item-Syntax#economy-money)
+* [Command Rewards](./Item-Syntax#command-rewards)
 
 ### An Overview
 
