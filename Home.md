@@ -10,7 +10,7 @@ The default arena setup is only meant as a starting point, so you may want to co
 * [[Setting up the waves]]
 * [[MobArena Commands]]
 
-Also make sure to have a look at the [[Item/Reward Syntax]] page, if you're planning to change the classes or the rewards. MobArena uses its own semi-compact item syntax in the config-file, so you'll need to get familiar with it to get things like enchantments and sub-types to work.
+Also make sure to have a look at the [[Item & Reward Syntax]] page, if you're planning to change the classes or the rewards. MobArena uses its own semi-compact item syntax in the config-file, so you'll need to get familiar with it to get things like enchantments and sub-types to work.
 
 ### More information
 
