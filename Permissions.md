@@ -70,6 +70,7 @@ Setup commands are only for ops, just like admin commands. **Do not** give these
     mobarena.setup.checkspawns
     mobarena.setup.classchest
     mobarena.setup.classes
+    mobarena.setup.signs
     mobarena.setup.leaderboards
     mobarena.setup.autogenerate
     mobarena.setup.autodegenerate
