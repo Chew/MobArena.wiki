@@ -22,15 +22,15 @@ Make sure to check out [Agnate's MobArena Bosses and Waves Thread](http://forums
 The new MobArena waves-system is extremely modular, meaning every time you plug in a new wave, you only have to provide the nodes required by the specific modules you are using. The modules can be broken into _wave branches_ and _wave types_. The structure of the waves-section in config-file is the following:
 
         waves:
-            recurrent:                   <-- Wave branch
-                <wave name>:
-                    type: <wave type>    <-- Wave type
-                    frequency: #
-                    priority: #
-            single:                      <-- Wave branch
-                <wave name>:
-                    type: <wave type>    <-- Wave type
-                    wave: #
+          recurrent:                   <-- Wave branch
+            <wave name>:
+              type: <wave type>        <-- Wave type
+              frequency: #
+              priority: #
+          single:                      <-- Wave branch
+            <wave name>:
+              type: <wave type>        <-- Wave type
+              wave: #
 
 ## Wave Branches
 
@@ -57,10 +57,10 @@ An additional node can be used to help determine where enemies will spawn:
 For example, we can make a swarm wave spawn monsters only on spawns `5,53,198`, `-16,54,185`, and `-7,53,179` if players are in range:
 
     swarm3:
-        type: swarm
-        wave: 11
-        monster: zombie_pigman
-        spawnpoints: 5,53,198; -16,54,185; -7,53,179
+      type: swarm
+      wave: 11
+      monster: zombie_pigman
+      spawnpoints: 5,53,198; -16,54,185; -7,53,179
 
 Note that these spawnpoints must exist in the `spawnpoints`-list of the `coords`-section to work.
 
@@ -92,9 +92,9 @@ Default waves are waves that spawn an amount of monsters picked semi-randomly fr
 
 `monsters: <list of <monster>: <probability>>` (optional) determines [[monster types]], and their individual probabilities of spawning on each wave. Note that the probabilities are just that, probabilities. They do not specify exact amounts, but only chance of spawning. The following sample will statistically spawn twice as many zombies as skeletons:
 
-        monsters:
-            zombies: 10
-            skeletons: 5
+      monsters:
+        zombies: 10
+        skeletons: 5
 
 `fixed: [true|false]` (optional) the probability values in the monsters list becomes amount values instead, such that the above wave will spawn exactly 10 zombies and 5 skeletons, regardless of player count and wave number.
 
@@ -104,9 +104,9 @@ Special waves are waves that spawn _one type_ of monster, and always a fixed amo
 
 `monsters: <list of <monster>: <probability>>` (optional) determines [[monster types]], and their probabilities of spawning on each wave. The following sample will statistically spawn powered-creepers twice as often as slimes:
 
-        monsters:
-            powered-creepers: 4
-            slimes: 2
+      monsters:
+        powered-creepers: 4
+        slimes: 2
 
 ### Swarm Waves
 
@@ -120,7 +120,7 @@ Like _special waves_, swarm waves spawn just _one type_ of monster, but in a con
 
 These waves spawn one monster per player, and will drop a random item from a customized drop list (same notation as the class items). The monster list notation is identical to that of default and special waves.
 
-        drops: grilled_pork, cooked_chicken, cooked_beef, cooked_fish:2
+      drops: grilled_pork, cooked_chicken, cooked_beef, cooked_fish:2
 
 ### Upgrade Waves
 
@@ -128,11 +128,11 @@ These waves don't spawn any monsters, but will give or upgrade items. The class 
 
 **Legacy setup**: In the following example, all players get a healing potion, and on top of that, all Archers get 64 arrows, and all Oddjobs get either 2 TNT or a Netherrack:
 
-            upgrades:
-              all: potion:8197:1
-              Archer: arrow:64
-              Oddjob: tnt:2, netherrack
-            give-all-items: false
+        upgrades:
+          all: potion:8197:1
+          Archer: arrow:64
+          Oddjob: tnt:2, netherrack
+        give-all-items: false
 
 **Advanced setup**: Since MobArena v0.95, the Upgrade Waves can be set up to upgrade/replace certain weapons and armor, as well as add/remove permissions. The setup follows the setup of the classes-section. In the following example, the Knight class gets its diamond sword enchanted and its iron chestplate replaced with a diamond chestplate. The Archer just gets some more arrows (legacy setup) while the Wizard class gets the permission to cast the Forcepush spell from MagicSpells:
 
