@@ -46,6 +46,10 @@ As you can see, the two branches have one thing in common, the `type`-node. Othe
 
 These two common nodes can be used to greatly customize the difficulty of the monsters in each wave. If you want more monsters, just set the amount-multiplier higher than 1, and maybe adjust the health with the health-multiplier accordingly. If you want the monsters to be tougher to kill, just up the health-multiplier.
 
+You can also add potion effects to the mobs:
+
+`potions: <potion list>` (optional) a comma-separated list of potion effects that will be applied to the mobs of the wave when it spawns. Available potion effects are listed in the [PotionEffectType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) constants in the Bukkit API. The potion syntax is `<effect>:<amplifier>:<seconds>`. The amplifier and duration are optional, and will default to 0 (level 1) and pseudo-infinity, respectively. Note that `slow`, `slow:0`, and `slow:0:600` are identical, except the last one will only last 10 minutes (600 seconds). Check the sample config-file at the bottom for more examples.
+
 An additional node can be used to help determine where enemies will spawn:
 
 `spawnpoints: <semi-colon separated list of spawnpoints>`
@@ -168,8 +172,6 @@ Boss waves consist of _one monster_ with a configurable (but optional) amount of
 `reward: <item>` (optional) a reward for getting the killing blow on the boss. This reward will only be given to one player (the killer, if any).
 
 `drops: <item list>` (optional) a comma-separated list of items dropped by the boss when killed. The boss will drop exactly the items listed. This could be used to have the boss drop a "key" to advance in the arena, or to gain access to a shed full of weapon chests or something wonderful like that. The item syntax is the same as the one for Supply Waves.
-
-`potions: <potion list>` (optional) a comma-separated list of potion effects that will be applied to the boss when it spawns. Use this to slow down or speed up bosses that don't move at quite the speed you want, or perhaps to give a boss the wither effect to limit the amount of time it will stay alive. The potion syntax is `<effect>:<amplifier>:<seconds>`. The amplifier and duration are optional, and will default to 0 (level 1) and pseudo-infinity, respectively. Note that `slow`, `slow:0`, and `slow:0:600` are identical, except the last one will only last 10 minutes (600 seconds). Check the sample config-file at the bottom for more examples.
 
 `abilities: <comma-separated list of boss abilities>` (optional) determines which (if any) boss abilities this boss has. The boss can have several abilities; just separate each ability with a comma (e.g. `arrows, fire-aura, throw-target`). Note that the abilities happen in a cycle every few seconds, so the more abilities, the longer it takes before each ability is used again. Here is an overview of the different abilities bosses can have:
 
