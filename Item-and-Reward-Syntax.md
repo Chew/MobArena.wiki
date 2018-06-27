@@ -69,7 +69,7 @@ In other words, you have to put `'300'` in the `armor`-node, _not just_ `300`, a
 
 ### Enchantments
 
-Enchantments can be added to items by appending a space, followed by a _semi-colon separated list_ of pairs `<eid>:<level>`, where `<eid>` is an enchantment ID as defined by the [Enchantment Wrappers in the Bukkit API](http://jd.bukkit.org/rb/apidocs/src-html/org/bukkit/enchantments/Enchantment.html#line.12) (the numbers in the parentheses at the end of each line), i.e.:
+Enchantments can be added to items by appending a space, followed by a _semi-colon separated list_ of pairs `<eid>:<level>`, where `<eid>` is an enchantment ID as defined by the ["ID (JE)" column](https://minecraft.gamepedia.com/Enchanting/ID) on the Minecraft Gamepedia, i.e.:
 
     <item> <eid>:<level>;<eid>:<level>;...
 
