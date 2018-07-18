@@ -48,7 +48,7 @@ These two common nodes can be used to greatly customize the difficulty of the mo
 
 You can also add potion effects to the mobs:
 
-`potions: <potion list>` (optional) a comma-separated list of potion effects that will be applied to the mobs of the wave when it spawns. Available potion effects are listed in the [PotionEffectType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) constants in the Bukkit API. The potion syntax is `<effect>:<amplifier>:<seconds>`. The amplifier and duration are optional, and will default to 0 (level 1) and pseudo-infinity, respectively. Note that `slow`, `slow:0`, and `slow:0:600` are identical, except the last one will only last 10 minutes (600 seconds). Check the sample config-file at the bottom for more examples.
+`effects: <potion list>` (optional) a comma-separated list of potion effects that will be applied to the mobs of the wave when it spawns. Available potion effects are listed in the [PotionEffectType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html) constants in the Bukkit API. The potion effect syntax is `<effect>:<amplifier>:<seconds>`. The amplifier and duration are optional, and will default to 0 (level 1) and pseudo-infinity, respectively. Note that `slow`, `slow:0`, and `slow:0:600` are identical, except the last one will only last 10 minutes (600 seconds). Check the sample config-file at the bottom for more examples.
 
 An additional node can be used to help determine where enemies will spawn:
 
@@ -253,7 +253,7 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
                         monster: spider
                         health: medium
                         abilities: fire-aura, disorient-target, fireballs, throw-nearby
-                        potions: speed:3:20, wither, increase_damage:1
+                        effects: speed:3:20, wither, increase_damage:1
                         ability-interval: 5
                     boss2:
                         type: boss
@@ -283,7 +283,7 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
                         monster: wolf
                         health: psycho
                         abilities: warp-to-player, fire-aura, throw-nearby, fireballs, fetch-target, arrows
-                        potions: slow:1
+                        effects: slow:1
                         ability-interval: 1
                         reward: diamond_chestplate
                     supply1:
@@ -299,5 +299,5 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
                         monster: blaze
                         health: low
                         abilities: fire-aura, throw-nearby
-                        potions: speed
+                        effects: speed
                         reward: diamond_helmet
