@@ -171,30 +171,31 @@ Boss waves consist of _one monster_ with a configurable (but optional) amount of
 
 `abilities: <comma-separated list of boss abilities>` (optional) determines which (if any) boss abilities this boss has. The boss can have several abilities; just separate each ability with a comma (e.g. `arrows, fire-aura, throw-target`). Note that the abilities happen in a cycle every few seconds, so the more abilities, the longer it takes before each ability is used again. Here is an overview of the different abilities bosses can have:
 
-        NAME                DESCRIPTION
-        arrows              Shoots arrows
-        fireballs           Hurls fireballs
-        fire-aura           Burns all nearby (5 blocks radius) players
-        lightning-aura      Strikes lightning 4 places around itself (3-block radius)
-        living-bomb         A random player is set on fire, and explodes after 3 seconds
-        obsidian-bomb       Spawns an Obsidian block which explodes after 4 seconds
-        chain-lightning     Lightning strikes the target and jumps to a nearby player
-        disorient-target    Spins the target around 45-315 degrees
-        disorient-nearby    Spins all nearby (5 blocks radius) players
-        disorient-distant   Spins all distant (8+ blocks) players
-        root-target         Locks the target in place for a couple of seconds
-        warp-to-player      Picks a random player in the arena to warp to
-        shuffle-positions   Swaps everyone's (including the boss) positions around
-        flood               Places a water block on a random player's location
-        throw-target        Throws the target backwards (if in distance)
-        throw-nearby        Throws all nearby (5 blocks radius) players
-        throw-distant       Throws all distant (8+ blocks) players
-        pull-target         Pulls the target towards the boss' location
-        pull-nearby         Pulls all nearby (5 blocks radius) players towards the boss' location
-        pull-distant        Pulls all distant (8+ blocks) players towards the boss' location
-        fetch-target        Warps the target to the boss' location
-        fetch-nearby        Warps all nearby (5 blocks radius) players to the boss' location
-        fetch-distant       Warps all distant (8+ blocks) players to the boss' location
+    NAME                DESCRIPTION
+    ---------------------------------------------------------------------------
+    arrows              Shoots arrows
+    fireballs           Hurls fireballs
+    fire-aura           Burns all nearby (5 blocks radius) players
+    lightning-aura      Strikes lightning 4 places around itself (3-block radius)
+    living-bomb         A random player is set on fire, and explodes after 3 seconds
+    obsidian-bomb       Spawns an Obsidian block which explodes after 4 seconds
+    chain-lightning     Lightning strikes the target and jumps to a nearby player
+    disorient-target    Spins the target around 45-315 degrees
+    disorient-nearby    Spins all nearby (5 blocks radius) players
+    disorient-distant   Spins all distant (8+ blocks) players
+    root-target         Locks the target in place for a couple of seconds
+    warp-to-player      Picks a random player in the arena to warp to
+    shuffle-positions   Swaps everyone's (including the boss) positions around
+    flood               Places a water block on a random player's location
+    throw-target        Throws the target backwards (if in distance)
+    throw-nearby        Throws all nearby (5 blocks radius) players
+    throw-distant       Throws all distant (8+ blocks) players
+    pull-target         Pulls the target towards the boss' location
+    pull-nearby         Pulls all nearby (5 blocks radius) players towards the boss' location
+    pull-distant        Pulls all distant (8+ blocks) players towards the boss' location
+    fetch-target        Warps the target to the boss' location
+    fetch-nearby        Warps all nearby (5 blocks radius) players to the boss' location
+    fetch-distant       Warps all distant (8+ blocks) players to the boss' location
 
 `ability-announce: [true|false]` (optional) should boss abilities be announced to arena players? Defaults to true.
 
