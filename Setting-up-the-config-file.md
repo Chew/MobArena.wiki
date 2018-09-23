@@ -212,6 +212,7 @@ The settings-branch is quite extensive, and besides the `world`-node, it is basi
 * `max-players: <amount>` - Gives an upper limit on how many players may join the arena. The default of `0` means no limit.
 * `max-join-distance: <distance>` - The maximum distance (in blocks) from which players can join or spectate the arena. If 0 (default), there is no limit, and players can join from any world. Note that the distance is calculated from every corner of the arena region, and that players not in the arena world won't be able to join or spectate.
 * `first-wave-delay: <time>` - The time (in seconds) before the first wave of monsters upon arena start.
+* `next-wave-delay: <time>` - The time (in seconds) before the next wave of monsters spawns. Note that if `wave-interval: 20` and `next-wave-delay: 5`, there will always be at least 25 seconds between each wave.
 * `wave-interval: <time>` - The time (in seconds) between each new wave of monsters. If clear-wave-before-next: true, this setting will be ignored.
 * `final-wave: <number>` - The number of the final wave before the arena is force ended. This is useful if you want to set a cap on how many waves an arena will have.
 * `monster-limit: <amount>` - The maximum amount of monsters MobArena is allowed to spawn for this arena. The next wave, if any, will not spawn until there is room for more monsters.
