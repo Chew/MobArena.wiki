@@ -51,15 +51,17 @@ Examples: `wool:blue:1` (one blue wool), `ink_sack:brown:10` (ten cocoa beans), 
 
 ### Enchantments
 
-Enchantments can be added to items by appending a space, followed by a _semi-colon separated list_ of pairs `<eid>:<level>`, where `<eid>` is an enchantment ID as defined by the [Enchantment enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html):
+Enchantments can be added to items by appending a space, followed by a _semi-colon separated list_ of pairs `<ench>:<level>`, where `<ench>` is the name of an enchantment ([list of enchantment names](https://minecraft.gamepedia.com/Enchanting#Summary_of_enchantments)), and `<level>` is the enchantment level:
 
-    <item> <eid>:<level>;<eid>:<level>;...
+    <item> <ench>:<level>;<ench>:<level>;...
+
+The enchantment name must be all lowercase and with underscores instead of spaces, e.g. `bane_of_arthropods` for Bane of Arthropods and `fire_protection` for Fire Protection. For Minecraft versions prior to 1.13, you need to use the Enchantment wrapper names in the [Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html), e.g. `protection_fire` instead of `fire_protection`.
 
 The `<item>` is any item following the normal item syntax as described above. Here is an example:
 
-    diamond_sword sharpness:2;knockback:5
+    diamond_sword bane_of_arthropods:2;knockback:5
 
-This line gives a diamond sword with sharpness level 2, and knockback level 5.
+This line gives a diamond sword with Bane of Arthropods level 2, and Knockback level 5.
 
 ### Economy Money
 
