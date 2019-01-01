@@ -2,7 +2,7 @@
 * [Overview](./Item-and-Reward-Syntax#an-overview)
 * [Single Items](./Item-and-Reward-Syntax#1-single-items)
 * [Multiple Items](./Item-and-Reward-Syntax#2-multiple-items)
-* [Item Sub-Types](./Item-and-Reward-Syntax#3-item-sub-types-potions-wool-dyes-etc)
+* [Item Sub-Types (potions, wool, dyes, etc.)](./Item-and-Reward-Syntax#3-item-sub-types-potions-wool-dyes-etc)
 * [Enchantments](./Item-and-Reward-Syntax#enchantments)
 * [Economy Money](./Item-and-Reward-Syntax#economy-money)
 * [Command Rewards](./Item-and-Reward-Syntax#command-rewards)
