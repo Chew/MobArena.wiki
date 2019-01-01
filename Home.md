@@ -1,3 +1,11 @@
+# This documentation is no longer maintained
+
+**See current documentation at [mobarena.readthedocs.io](https://mobarena.readthedocs.io/).**
+
+
+***
+
+
 ### Getting started
 
 To get MobArena up and running on your server, you'll first have to download it and stick it in your server's plugins-folder.
