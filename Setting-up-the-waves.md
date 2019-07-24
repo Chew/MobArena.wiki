@@ -267,7 +267,7 @@ If you want to try a sample setup, here's one that you can use. Simply copy this
           type: upgrade
           wave: 14
           upgrades:
-            all: potion:8197:2
+            all: potion:instant_heal:2
             Knight:
               armor: diamond_helmet
               items: diamond_sword sharpness:2;knockback:1
