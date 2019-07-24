@@ -254,7 +254,7 @@ In the following example, players will receive either four arrows or a gold bar 
           '3': arrow:4, gold_ingot
           '10': diamond
         after:
-          '7': iron_spade, iron_hoe, iron_axe, iron_pickaxe
+          '7': iron_shovel, iron_hoe, iron_axe, iron_pickaxe
           '19': diamond_sword
           '20': $200
 
