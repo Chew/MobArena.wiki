@@ -115,7 +115,8 @@ Temporary permissions can be useful if you want to allow your classes to use spe
 | Syntax | Result |
 | ------ | ------ |
 | `perm:mobarena.admin.kick` | Temporarily grants the `mobarena.admin.kick` permission |
-| `perm:-mobarena.use.leave` | Temporarily removes the `mobarena.use.leave` permission |
+| `perm:-mobarena.use.leave` | Temporarily revokes the `mobarena.use.leave` permission |
+| `perm:^mobarena.use.leave` | Same as above |
 
 ### Notes
 
