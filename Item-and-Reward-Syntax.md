@@ -59,9 +59,9 @@ If you have [Vault](https://github.com/milkbowl/Vault) installed alongside an ec
 
 | Syntax | Result |
 | ------ | ------ |
-| `$5 | 5 units |
-| `$3.14 | 3.14 units |
-| `$0.01 | 0.01 units |
+| `$5` | 5 units |
+| `$3.14` | 3.14 units |
+| `$0.01` | 0.01 units |
 
 ### Notes
 
