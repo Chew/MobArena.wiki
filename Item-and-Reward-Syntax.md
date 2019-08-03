@@ -143,7 +143,7 @@ The syntax forms work as follows:
 | Syntax | Result |
 | ------ | ------ |
 | `effect:speed` | Infinite duration Speed I |
-| `effect:speed:1` | Infinite duration Speed II (yes, amplifiers are zero-indexed, so 1 means 2) |
+| `effect:speed:1` | Infinite duration Speed II (amplifiers are zero-indexed) |
 | `effect:speed:0:30` | Speed I that lasts 30 seconds |
 
 ### Notes
