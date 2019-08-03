@@ -119,47 +119,43 @@ The optional `price` node can be used to give classes a per-session price. When 
 ### Unbreakable weapons/armor
 
 The optional `unbreakable-weapons` and `unbreakable-armor` nodes can be used to toggle on or off the unbreakability of class items and armor. The nodes _default to true_, so they are really only necessary if you want to toggle OFF the feature, i.e. if you want items to deteriorate and break! If that's what you want, set the nodes to false.
-<pre>
-classes:
-  FrailTank:
-    items: diamond_sword
-    armor: diamond_helmet, diamond_chestplate, diamond_leggings, diamond_boots
-    <font color="blue">unbreakable-weapons: false</font>
-    <font color="blue">unbreakable-armor: false</font>
-</pre>
+
+    classes:
+      FrailTank:
+        items: diamond_sword
+        armor: diamond_helmet, diamond_chestplate, diamond_leggings, diamond_boots
+        unbreakable-weapons: false
+        unbreakable-armor: false
 
 ### Per-class permissions
 
 Using the optional `permissions`-node, you can give classes special permissions to customize them even more. Each permission must be listed with a dash (-) in front of it. If you want a class to _not_ have a permission, put a dash/minus at the very beginning of the permission node. In the example above, the **Archer** class will be able to use the EffectiveArrows plugin, but won't be able to use `/ma leave` (meaning it's impossible to leave the arena without dying).
-<pre>
-classes:
-  Archer:
-    items: wood_sword, bow, arrow:128, grilled_pork
-    armor: leather_helmet, leather_chestplate, leather_leggings, leather_boots
-    <font color="blue">permissions:</font>
-    <font color="blue">- EffectiveArrows.use.*</font>
-    <font color="blue">- -mobarena.use.leave</font>
-</pre>
+
+    classes:
+      Archer:
+        items: wood_sword, bow, arrow:128, grilled_pork
+        armor: leather_helmet, leather_chestplate, leather_leggings, leather_boots
+        permissions:
+        - EffectiveArrows.use.*
+        - -mobarena.use.leave
 
 The optional `lobby-permissions`-node gives players special permissions while they are in the lobby _after they have picked a class_. This feature can be used e.g. in combination with a shop plugin and a base class that perhaps has nothing (maybe except for a few potions).
-<pre>
-classes:
-  Basic:
-    items: ''
-    armor: ''
-    <font color="blue">lobby-permissions:</font>
-    <font color="blue">- shop.buy</font>
-</pre>
+
+    classes:
+      Basic:
+        items: ''
+        armor: ''
+        lobby-permissions:
+        - shop.buy
 
 ### Pet classes
 
 For every `bone` or `raw_fish` in a class' items-list (or class chest), one wolf or ocelot pet will spawn upon arena start. In the example above, every player that picks the **Wolf Master** class will have 2 wolves spawn upon arena start. The wolves are invincible, but deal less damage than normal wolves. Ocelots help deter creepers.
-<pre>
-classes:
-  Wolf Master:
-    items: stone_sword, grilled_pork, <font color="blue">bone:2</font>
-    armor: leather_helmet, leather_chestplate, leather_leggings, leather_boots
-</pre>
+
+    classes:
+      Wolf Master:
+        items: stone_sword, grilled_pork, bone:2
+        armor: leather_helmet, leather_chestplate, leather_leggings, leather_boots
 
 ### Mounts
 
@@ -176,12 +172,11 @@ To give a class a horse mount, give it a hay block in the items-list (or place a
 Note that only normal horses can have barding.
 
 In the example above, every player that picks the **Crusader** class will have a white horse with gold barding upon arena start. The mounts are invincible.
-<pre>
-classes:
-  Crusader:
-    items: iron_sword, <font color="blue">hay_block:17</font>
-    armor: chainmail_helmet, chainmail_chestplate, chainmail_leggings, chainmail_boots
-</pre>
+
+    classes:
+      Crusader:
+        items: iron_sword, hay_block:17
+        armor: chainmail_helmet, chainmail_chestplate, chainmail_leggings, chainmail_boots
 
 ## arenas
 This section is by far the largest, and it is divided into several smaller branches. In the above example, `default` denotes the _name_ of the default arena. This name can be altered, but it must contain no spaces (use underscores instead). The arena name is significant when a server has multiple arenas and no Master Lobby (will be featured later). Let's go over the different branches:
