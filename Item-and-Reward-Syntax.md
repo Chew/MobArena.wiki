@@ -122,7 +122,7 @@ Temporary permissions can be useful if you want to allow your classes to use spe
 - If you want to grant persistent permissions to players as rewards, use [Commands](#commands) to grant the permissions via your permissions plugin instead.
 - Permissions can be used in classes and upgrade waves without the `perm:` prefix by putting them in their designated `permissions` node. Check [[Setting up the config-file]] and [[Setting up the waves]] for examples.
 
-## Potion effects
+# Potion effects
 
 Syntax: `effect:<effect>` or `effect:<effect>:<amplifier>` or `effect:<effect>:<amplifier>:<duration>`\
 Use in: Class items/armor, class effects, rewards, all waves
