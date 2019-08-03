@@ -73,12 +73,12 @@ Examples: `$1`, `$5`, `$3.14`, `$0.99`
 
 ### Command Rewards
 
-Since v0.99, MobArena supports commands as rewards. This means that you can have the server run a command that targets the recipient player. This is useful for granting persistent permissions via your permissions plugin, or integrating with rewards from other plugins, like rewarding tokens or special items with lore. The basic syntax is this:
+You can have the server run a command that targets a given player. This is useful for granting persistent permissions via your permissions plugin, or integrating with rewards from other plugins, like rewarding tokens or special items with lore. The basic syntax is this:
 
     cmd:/give <player> dirt
 
-If the player is "garbagemule", this setting will run the command "/give garbagemule dirt" when the arena session ends. Note that this syntax will display as `[MobArena] You just earned a reward: /give <player> dirt`, which isn't very pretty. If you want the reward to have a title, simply expand the `cmd` with the name in a parenthesis:
+If we use this as a reward, and if the player is "garbagemule", this setting will run the command "/give garbagemule dirt" when the arena session ends. Note that this syntax will display as `[MobArena] You just earned a reward: /give <player> dirt`, which isn't very pretty. If you want the reward to have a title, simply expand the `cmd` with the name in a parenthesis:
 
     cmd(a very nice thing):/give <player> dirt
 
-This will display as `[MobArena] You just earned a reward: a very nice thing`
+This will display as `[MobArena] You just earned a reward: a very nice thing`.
