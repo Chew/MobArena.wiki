@@ -1,84 +1,150 @@
-**On this page:**
-* [Overview](./Item-and-Reward-Syntax#an-overview)
-* [Single Items](./Item-and-Reward-Syntax#1-single-items)
-* [Multiple Items](./Item-and-Reward-Syntax#2-multiple-items)
-* [Item Sub-Types (potions, wool, dyes, etc.)](./Item-and-Reward-Syntax#3-item-sub-types-potions-wool-dyes-etc)
-* [Enchantments](./Item-and-Reward-Syntax#enchantments)
-* [Economy Money](./Item-and-Reward-Syntax#economy-money)
-* [Command Rewards](./Item-and-Reward-Syntax#command-rewards)
+# Overview
 
-### An Overview
+Internally, MobArena works with what it calls _Things_. Things can essentially be anything, but the core plugin supports the following Things:
 
-Items in MobArena follow a very specific syntax that you **must** follow, or you will experience missing items or errors. MobArena allows these three different ways of defining items:
-    
-    Single:    <id>
-    Multiple:  <id>:<amount>
-    Sub-types: <id>:<data>:<amount>
+- [Minecraft items](#items)
+- [Economy money](#economy-money)
+- [Commands](#commands)
+- [Permissions](#permissions)
+- [Potion effects](#potion-effects)
 
-Confusing? Let's break them down one by one.
+The following sections explain how each Thing works and where they are supported.
 
-### 1. Single Items
+# Items
 
-    <id>
+Syntax: `<id>` or `<id>:<amount>` or `<id>:<data>:<amount>`\
+Use in: Class items/armor, rewards, upgrade waves, supply waves, boss waves, entry fees
 
-If all you want is one of an item, you can simply refer to its ID. MobArena only officially supports string IDs, which can be found in the [Material enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). The item names are case-insensitive, but the underscores are important.
+Items are denoted by their **item IDs** as defined in the [Material enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). The item names are case-insensitive, i.e. `dirt` is the same as `DIRT`, but the underscores are significant, i.e. `cookedbeef` is NOT the same as `cooked_beef`.
 
-Note that the Material enum changes when there are new items or sometimes if items are reworked. As an example, the `SPLASH_POTION` enum value is not available in versions prior to Minecraft 1.9. Before then, splash potions were simply `POTION`s with a higher data value. In MobArena, however, `SPLASH_POTION` is the way to get splash potions in all supported server versions.
+The different syntax forms work as follows:
 
-Examples: `diamond_sword`, `stone`, `leather_chestplate`
+- Use `<id>` if you just want a single item (no data values, no enchantments, etc.)
+- Use `<id>:<amount>` if you want to give more than one of an item (no data values, no enchantments, etc.)
+- Use `<id>:<data>:<amount>` if you want to give an item with a data value, _even if you just want one_.
 
-### 2. Multiple Items
+**Data values** are necessary for certain types of items and vary quite a bit:
 
-    <id>:<amount>
+- Potions and tipped arrows use the [PotionType enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html) as data values. Prefix potion types with `strong_` to get level II potions or `long_` to get extended duration potions.
+- Wool and dyes use the [DyeColor enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html).
 
-This way, you append an `<amount>` to the item, specifying how many of the given item you want. This is useful for giving out stuff like arrows or potions that you generally want to give more than one of.
+**Enchantments** can be added to items that support them with: `<item> <ench>:<lvl>[;<ench>:<lvl>[;...]]`. The syntax is an extension of the normal item syntax, where we just add a space, and then a semicolon-separated list of pairs of [enchantment names](https://minecraft.gamepedia.com/Enchanting#Summary_of_enchantments) and a level. The enchantment names must be all lowercase and with underscores instead of spaces, e.g. `bane_of_arthropods` for Bane of Arthropods and `fire_protection` for Fire Protection (for Minecraft versions prior to 1.13, you need to use the [Enchantment constants in the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html), e.g. `protection_fire` instead of `fire_protection`). It is simpler than it sounds. Check out the examples below.
 
-Note that if you use this syntax, it is indeed the _amount_ you specify, not the item sub-type. We go over sub-types in the [next section](./Item-Syntax#3-item-sub-types-potions-wool-dyes-etc).
+### Examples
 
-Examples: `arrow:64`, `grilled_pork:4`
+| Syntax | Result |
+| ------ | ------ |
+| `dirt` | a block of dirt |
+| `dirt:5` | five blocks of dirt |
+| `wool:blue:1` | a block of blue wool |
+| `splash_potion:speed:2` | two splash potions of Speed I |
+| `potion:long_speed:1` | an extended duration potion of Speed I |
+| `potion:strong_speed:3` | three potions of Speed II |
+| `diamond_sword knockback:1` | diamond sword with Knockback I |
+| `iron_shovel:2 unbreaking:2;efficiency:3` | two iron shovels with Unbreaking II and Efficiency III |
 
-### 3. Item Sub-Types (potions, wool, dyes etc.)
+### Notes
 
-    <id>:<data>:<amount>
+- Different Minecraft versions may have different names for the same thing. For example, an iron shovel is called `iron_shovel` in Minecraft 1.13, but in versions prior to 1.13 it was called `iron_spade`.
+- Splash potions are always called `splash_potion` in MobArena, even in builds for Minecraft 1.8.
 
-This way, you append **BOTH** a `<data>` value (the sub-type) and an `<amount>`, regardless of how many of the given item you want. This syntax is used for potions, dyes, and wool.
+# Economy Money
 
-For potions, the sub-types are potion types as defined in the [PotionType enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html). MobArena does not support upgraded and extended potions at this time.
+Syntax: `$<amount>` or `money:<amount>`\
+Use in: Rewards, entry fees, class fees
 
-For wool and dyes (ink sacks), the sub-types are colors as defined in the [DyeColor enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html).
+If you have [Vault](https://github.com/milkbowl/Vault) installed alongside an economy plugin, you can use the currency from the economy plugin as entry fees, class fees, and rewards in MobArena.
 
-Examples: `wool:blue:1` (one blue wool), `ink_sack:brown:10` (ten cocoa beans), `potion:strength:1` (one strength potion), `splash_potion:instant_heal:2` (two splash potions of health)
+### Examples
 
-### Enchantments
+| Syntax | Result |
+| ------ | ------ |
+| `$5 | 5 units |
+| `$3.14 | 3.14 units |
+| `$0.01 | 0.01 units |
 
-Enchantments can be added to items by appending a space, followed by a _semi-colon separated list_ of pairs `<ench>:<level>`, where `<ench>` is the name of an enchantment ([list of enchantment names](https://minecraft.gamepedia.com/Enchanting#Summary_of_enchantments)), and `<level>` is the enchantment level:
+### Notes
 
-    <item> <ench>:<level>;<ench>:<level>;...
+- Even if you use a different currency symbol in your economy plugin, e.g. `€` or `£`, MobArena still only recognizes the dollar sign `$`.
 
-The enchantment name must be all lowercase and with underscores instead of spaces, e.g. `bane_of_arthropods` for Bane of Arthropods and `fire_protection` for Fire Protection. For Minecraft versions prior to 1.13, you need to use the Enchantment wrapper names in the [Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html), e.g. `protection_fire` instead of `fire_protection`.
+# Commands
 
-The `<item>` is any item following the normal item syntax as described above. Here is an example:
+Syntax: `cmd:/<command>` or `command:/<command>`\
+Use in: Class items/armor, rewards, upgrade waves
 
-    diamond_sword bane_of_arthropods:2;knockback:5
+You can have the server run a command that targets a given player denoted by the token `<player>`. This can be useful for granting persistent permissions via your permissions plugin, or integrating with rewards from other plugins, like rewarding tokens or special items with lore.
 
-This line gives a diamond sword with Bane of Arthropods level 2, and Knockback level 5.
+When using commands as rewards, MobArena will try to display the command in the chat like any other reward. By default, commands just show in their somewhat raw format, for example:
 
-### Economy Money
+> [MobArena] You just earned a reward: /give <player> dirt
 
-    $<amount>
+You can use the extended syntax `cmd(<name>):/<command>` for a **prettier name** for your command reward. With this syntax, you can replace `<name>` with whatever you want displayed:
 
-MobArena supports entry fees and rewards in the form of money from economy plugins. This feature _requires Vault_. The format quite simply means that you type in a dollar sign followed by a valid monetary value.
+> [MobArena] You just earned a reward: some dirt
 
-Examples: `$1`, `$5`, `$3.14`, `$0.99`
+### Examples
 
-### Command Rewards
+(assuming the player is "Bob")
 
-You can have the server run a command that targets a given player. This is useful for granting persistent permissions via your permissions plugin, or integrating with rewards from other plugins, like rewarding tokens or special items with lore. The basic syntax is this:
+| Syntax | Result |
+| ------ | ------ |
+| `cmd:/say <player> is cool` | runs `/say Bob is cool` |
+| `cmd:/op <player>` | runs `/op Bob` (please don't actually do this) |
+| `cmd(a very nice thing):/give <player> dirt` | runs `/give Bob dirt` and displays as "a very nice thing" |
 
-    cmd:/give <player> dirt
+### Notes
 
-If we use this as a reward, and if the player is "garbagemule", this setting will run the command "/give garbagemule dirt" when the arena session ends. Note that this syntax will display as `[MobArena] You just earned a reward: /give <player> dirt`, which isn't very pretty. If you want the reward to have a title, simply expand the `cmd` with the name in a parenthesis:
+- Commands and command names can't contain commas `,` because this symbol is used as a separator in item lists.
 
-    cmd(a very nice thing):/give <player> dirt
+# Permissions
 
-This will display as `[MobArena] You just earned a reward: a very nice thing`.
+Syntax: `perm:<permission>` or `perm:[-|^]<permission>`\
+Use in: Class items/armor, class permissions, rewards, upgrade waves
+
+It is possible to **temporarily** grant or revoke permissions. MobArena uses Bukkit's PermissionAttachment API, which only keeps permissions around until the player logs out (or until MobArena removes it).
+
+The syntax forms work as follows:
+
+- Use the form `perm:<permission>` to **grant** a permission
+- Use the forms `perm:-<permission>` or `perm:^<permission>` to **revoke** a permission
+
+Temporary permissions can be useful if you want to allow your classes to use spells and abilities from plugins like [Magic](https://github.com/elBukkit/MagicPlugin), [MagicSpells](https://github.com/TheComputerGeek2/MagicSpells), [mcMMO](https://github.com/mcMMO-Dev/mcMMO), etc. It is also possible to revoke the `mobarena.use.leave` permission from classes, such that as soon as players have joined an arena and selected a class, they _must_ complete it or die to leave (very sneaky and kinda evil).
+
+### Examples
+
+| Syntax | Result |
+| ------ | ------ |
+| `perm:mobarena.admin.kick` | Temporarily grants the `mobarena.admin.kick` permission |
+| `perm:-mobarena.use.leave` | Temporarily removes the `mobarena.use.leave` permission |
+
+### Notes
+
+- If you want to grant persistent permissions to players as rewards, use [Commands](#commands) to grant the permissions via your permissions plugin instead.
+- Permissions can be used in classes and upgrade waves without the `perm:` prefix by putting them in their designated `permissions` node. Check [[Setting up the config-file]] and [[Setting up the waves]] for examples.
+
+## Potion effects
+
+Syntax: `effect:<effect>` or `effect:<effect>:<amplifier>` or `effect:<effect>:<amplifier>:<duration>`\
+Use in: Class items/armor, class effects, rewards, all waves
+
+Potion effects can be used in classes and waves, as well as in rewards (although that is kind of unorthodox). As with the data value for potion [items](#items), potion effect names come from the [PotionType enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html).
+
+Unlike with potion items, potion effects are much more flexible. We use an optional `<amplifier>` to specify how "strong" the effect should be (it is zero-indexed, so 0 means level I, 1 means level II, etc.), as well as an optional `<duration>` (in seconds) to specify how long the effect should last. By default, the amplification is 0 (level I), and the duration is "infinite" ([2,147,483,647](https://en.wikipedia.org/wiki/2,147,483,647) ticks to be exact, or about 3.4 years).
+
+The syntax forms work as follows:
+
+- Use `effect:<effect>` for an "infinite duration", level I version of the potion effect
+- Use `effect:<effect>:<amplifier>` for an "infinite duration" version of the potion effect with the given amplification level
+- Use `effect:<effect>:<amplifier>:<duration>` for a potion effect with the given amplification level that lasts for the given duration (in seconds)
+
+### Examples
+
+| Syntax | Result |
+| ------ | ------ |
+| `effect:speed` | Infinite duration Speed I |
+| `effect:speed:1` | Infinite duration Speed II (yes, amplifiers are zero-indexed, so 1 means 2) |
+| `effect:speed:0:30` | Speed I that lasts 30 seconds |
+
+### Notes
+
+- Potion effects can be used in classes and all waves without the `effect:` prefix by putting them in their designated `effects` node. Check [[Setting up the config-file]] and [[Setting up the waves]] for examples.
