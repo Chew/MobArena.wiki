@@ -92,7 +92,7 @@ The `classes`-section is slightly more complicated. It is divided into _class-br
         armor: iron_helmet, iron_chestplate, iron_leggings, iron_boots
       Wolf Master:
         items: stone_sword, grilled_pork, bone:2
-        armor: 298,299,300,301
+        armor: leather_helmet, leather_chestplate, leather_leggings, leather_boots
       Crusader:
         items: iron_sword, hay_block:17
         armor: chainmail_helmet, chainmail_chestplate, chainmail_leggings, chainmail_boots
@@ -231,7 +231,7 @@ The settings-branch is quite extensive, and besides the `world`-node, it is basi
 
 ### waves
 
-Please go to [[setting up the waves]] for more information.
+Please see [[Setting up the waves]] for more information.
 
 ### rewards
 
