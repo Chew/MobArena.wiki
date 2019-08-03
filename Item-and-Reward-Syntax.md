@@ -76,7 +76,7 @@ You can have the server run a command that targets a given player denoted by the
 
 When using commands as rewards, MobArena will try to display the command in the chat like any other reward. By default, commands just show in their somewhat raw format, for example:
 
-> [MobArena] You just earned a reward: /give <player> dirt
+> [MobArena] You just earned a reward: /give \<player\> dirt
 
 You can use the extended syntax `cmd(<name>):/<command>` for a **prettier name** for your command reward. With this syntax, you can replace `<name>` with whatever you want displayed:
 
