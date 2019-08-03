@@ -15,8 +15,6 @@
 
 **Note: If you are impatient, go to the bottom of this page for an example config-file setup to see what the waves could look like. Modify them as you please, but make sure to read this page before asking any questions!**
 
-Make sure to check out [Agnate's MobArena Bosses and Waves Thread](http://forums.bukkit.org/threads/mobarena-boss-and-wave-thread.31797/) if you need inspiration for adding some cool bosses to your arenas!
-
 ## About Modules
 
 The new MobArena waves-system is extremely modular, meaning every time you plug in a new wave, you only have to provide the nodes required by the specific modules you are using. The modules can be broken into _wave branches_ and _wave types_. The structure of the waves-section in config-file is the following:
@@ -86,74 +84,105 @@ All MobArena waves must specify a _wave type_, which must be either `default`, `
 
 ### Default Waves
 
-Default waves are waves that spawn an amount of monsters picked semi-randomly from an optional list of monsters. The amount of monsters grow at a configurable (but optional) rate. If no growth or monster-list is specified, default waves will consist of 5 different monster types (zombie, skeleton, spider, creeper, wolf), all equally likely to spawn, spawned at the "old" growth rate (player count + wave number). Nodes:
+Default waves are waves that spawn an amount of monsters picked semi-randomly from an optional list of monsters. The amount of monsters grow at a configurable (but optional) rate. If no growth or monster-list is specified, default waves will consist of 5 different monster types (zombie, skeleton, spider, creeper, wolf), all equally likely to spawn, spawned at the "old" growth rate (player count + wave number).
 
 `growth: [old|slow|medium|fast|psycho]` (optional) determines how fast the monster count grows with every wave. `old` means (player count + wave number), but the other four use a mathematical function to determine the monster count, also based on player count and wave number. See [[Formulas|Formulas#wave-growth]] for more info.
 
-`monsters: <list of <monster>: <probability>>` (optional) determines [[monster types]], and their individual probabilities of spawning on each wave. Note that the probabilities are just that, probabilities. They do not specify exact amounts, but only chance of spawning. The following sample will statistically spawn twice as many zombies as skeletons:
+`monsters: <map of monster to probability>` (optional) determines [[monster types]], and their individual probabilities of spawning on each wave. Note that the probabilities are just that, probabilities. They do not specify exact amounts, but only chance of spawning. As an example, let's say we have 2 players in the arena, `growth` is set to `slow` (see [[Formulas|Formulas#wave-growth]]), and this is wave number 9, so we need to spawn (2/2)*9^0.5 = 3 mobs. With the example configuration shown below, we should statistically see 2 zombies and 1 skeleton, because zombies are twice as likely to spawn as skeletons.
 
-    monsters:
-      zombies: 10
-      skeletons: 5
+`fixed: [true|false]` (optional) the probability values in the monsters list becomes amount values instead, such that the above wave will spawn exactly 10 zombies and 5 skeletons, regardless of player count, wave number, and wave growth.
 
-`fixed: [true|false]` (optional) the probability values in the monsters list becomes amount values instead, such that the above wave will spawn exactly 10 zombies and 5 skeletons, regardless of player count and wave number.
+**Example with probabilities** (spawns zombies more often than skeletons)
+
+    default1:
+      type: default
+      monsters:
+        zombies: 10
+        skeletons: 5
+
+**Example with fixed amounts** (spawns exactly 10 zombies and 5 skeletons)
+
+    default2:
+      type: default
+      monsters:
+        zombies: 10
+        skeletons: 5
+      fixed: true
 
 ### Special Waves
 
 Special waves are waves that spawn _one type_ of monster, and always a fixed amount. Unlike with _default waves_, the (optional) monster list with probabilities determines which monster out of the entire list should spawn. The monsters-node's notation is identical to that of _default waves_.
 
-`monsters: <list of <monster>: <probability>>` (optional) determines [[monster types]], and their probabilities of spawning on each wave. The following sample will statistically spawn powered-creepers twice as often as slimes:
+`monsters: <map of monster to probability>` (required) similar to the map used in [Default Waves](#default-waves).
 
-    monsters:
-      powered-creepers: 4
-      slimes: 2
+**Example** (spawns powered creepers 75% of the time and slimes the other 25%)
+
+    special1:
+      type: special
+      monsters:
+        powered-creepers: 3
+        slimes: 1
 
 ### Swarm Waves
 
 Like _special waves_, swarm waves spawn just _one type_ of monster, but in a configurable (but optional) amount. The swarm wave monsters only have _1 health point_, meaning they will die with just one blow from anything. Their numbers are vast compared to default and special waves, however, so they may be a bit hard on some servers. Use with caution!
 
-`monster: <monster>` (required) which [[monster types]] the swarm consists of. Note that this is different from special waves, in that only one type is specified, and no probability value.
+`monster: <monster>` (required) which [[monster type|Monster Types]] the swarm consists of. Note that this is different from special waves, in that only one type is specified, and no probability value.
 
 `amount: [low|medium|high|psycho]` (optional) how many monsters should spawn. Defaults to low (which is still a lot). See [[Formulas|Formulas#swarm-amount]] for more info.
+
+**Example**
+
+    swarm1:
+      type: swarm
+      monster: slime
+      amount: medium
 
 ### Supply Waves
 
 These waves spawn one monster per player, and will drop a random item from a customized drop list (same notation as the class items). The monster list notation is identical to that of default and special waves.
 
-    drops: grilled_pork, cooked_chicken, cooked_beef, cooked_fish:2
+`monsters: <map of monster to probability>` (required) similar to the map used in [Default Waves](#default-waves).
+
+`drops: <item list>` (required) a comma-separated list of items dropped by the mobs when killed (see [[Item and Reward Syntax]]).
+
+**Example** (spawns cows and chickens that all have a chance to drop either cooked chicken or cooked beef)
+
+    supply1:
+      type: supply
+      monsters:
+        cow: 4
+        chicken: 2
+      drops: cooked_chicken, cooked_beef
 
 ### Upgrade Waves
 
 These waves don't spawn any monsters, but will give or upgrade items. The class names are optional (you don't have to give items to all classes), and it is possible to use the `all` identifier to specify items that will be given to all players regardless of class.
 
-**Legacy setup**: In the following example, all players get a healing potion, and on top of that, all Archers get 64 arrows, and all Oddjobs get 2 TNT and a Netherrack:
+`upgrades: <map of class to upgrades>` (required) a map of class names to upgrades. Upgrades can either be a simple comma-separated list of items (similar to the `drops` list in [Supply Waves](#supply-waves)), or a more complex node similar to how classes are defined in the classes section.
 
-    upgrades:
-      all: potion:instant_heal:1
-      Archer: arrow:64
-      Oddjob: tnt:2, netherrack
+**Example of simple setup** (all players get a healing potion, and on top of that, all Archers get 64 arrows, and all Oddjobs get 2 TNT and a Netherrack)
 
-**Advanced setup**: Since MobArena v0.95, the Upgrade Waves can be set up to upgrade/replace armor, as well as add/replace potion effects and add/remove permissions. The setup follows the setup of the classes-section. In the following example, the Knight class gets an enchanted diamond sword and its iron chestplate replaced with a diamond chestplate. The Archer just gets some more arrows (legacy setup) while the Wizard class gets the permission to cast the Forcepush spell from MagicSpells:
+    upgrade1:
+      type: upgrade
+      upgrades:
+        all: potion:instant_heal:1
+        Archer: arrow:64
+        Oddjob: tnt:2, netherrack
 
-    classes:
-      Knight:
-        armor: iron_helmet, iron_chestplate, iron_leggings, iron_boots
-        items: diamond_sword
+**Example of complex setup** (Archers just get some more arrows (simple setup), Knights get a new enchanted diamond sword and have their chestplate replaced with a diamond chestplate, while Wizards get the permission to cast the Forcepush spell from MagicSpells as well as a speed effect)
 
-    ...
-
-    arenas:
-      ...
-        waves:
-          ...
-            upgrades:
-              Archer: arrow:64
-              Knight:
-                armor: diamond_chestplate
-                items: diamond_sword sharpness:2
-              Wizard:
-                permissions:
-                - magicspells.cast.forcepush
+    upgrade2:
+      type: upgrade
+      upgrades:
+        Archer: arrow:64
+        Knight:
+          armor: diamond_chestplate
+          items: diamond_sword sharpness:2
+        Wizard:
+          effects: speed
+          permissions:
+          - magicspells.cast.forcepush
 
 ### Boss Waves
 
@@ -200,6 +229,17 @@ Boss waves consist of _one monster_ with a configurable (but optional) amount of
 `ability-announce: [true|false]` (optional) should boss abilities be announced to arena players? Defaults to true.
 
 `ability-interval: <seconds>` (optional) time between each ability. Defaults to 3.
+
+**Example** (spider with medium health, 3 potion effects, 4 different abilities with an interval/cooldown of 5 seconds, and drops an ender pearl when killed)
+
+    boss1:
+      type: boss
+      monster: spider
+      health: medium
+      abilities: fire-aura, disorient-target, fireballs, throw-nearby
+      effects: speed:3:20, wither, increase_damage:1
+      ability-interval: 5
+      drops: ender_pearl
 
 ## Sample config-file setup
 
