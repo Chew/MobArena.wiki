@@ -19,8 +19,8 @@ Items are denoted by their **item IDs** as defined in the [Material enum of the 
 
 The different syntax forms work as follows:
 
-- Use `<id>` if you just want a single item (no data values, no enchantments, etc.)
-- Use `<id>:<amount>` if you want to give more than one of an item (no data values, no enchantments, etc.)
+- Use `<id>` if you just want a single item (without data value)
+- Use `<id>:<amount>` if you want to give more than one of an item (without no data value)
 - Use `<id>:<data>:<amount>` if you want to give an item with a data value, _even if you just want one_.
 
 **Data values** are necessary for certain types of items and vary quite a bit:
@@ -32,6 +32,7 @@ The different syntax forms work as follows:
 
 - Use `<item> <ench>:<lvl>` if you want to add a single enchantment to an item.
 - Use `<item> <ench>:<lvl>;<ench>:<lvl>` if you want to add two enchantments to an item.
+- Use `<item> <ench>:<lvl>;<ench>:<lvl>;<ench>:<lvl>` for three enchantments, and so on...
 
 The `<item>` portion is just normal item syntax as described above, i.e. `<id>` or `<id>:<amount>`, etc. The enchantment names must be all lowercase and with underscores instead of spaces, e.g. `bane_of_arthropods` for Bane of Arthropods and `fire_protection` for Fire Protection. It is simpler than it sounds. Check out the examples below.
 
