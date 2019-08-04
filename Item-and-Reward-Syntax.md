@@ -20,7 +20,7 @@ Items are denoted by their **item IDs** as defined in the [Material enum of the 
 The different syntax forms work as follows:
 
 - Use `<id>` if you just want a single item (without data value)
-- Use `<id>:<amount>` if you want to give more than one of an item (without no data value)
+- Use `<id>:<amount>` if you want to give more than one of an item (without data value)
 - Use `<id>:<data>:<amount>` if you want to give an item with a data value, _even if you just want one_.
 
 **Data values** are necessary for certain types of items and vary quite a bit:
