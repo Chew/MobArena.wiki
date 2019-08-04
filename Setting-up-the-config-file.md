@@ -30,7 +30,6 @@ The config-file, `plugins/MobArena/config.yml`, consists of 3 sections: `global-
       prefix: '&a[MobArena] '
       pet-items:
         wolf: bone
-        ocelot: raw_fish
     classes:
       Knight:
         items: diamond_sword, potion:instant_heal:3
@@ -64,7 +63,7 @@ The `global-settings` are few, but important. Note that if `enabled: false`, no 
 * `update-notification: [true|false]` - If true, MobArena will send a message to ops when they log on if a new version of MobArena is available.
 * `allowed-commands: <com1>, <com2>, ...` - A comma-separated list of the commands that players are allowed to use while in the lobby and/or arena. This is useful if you don't want players to use teleport-commands, flying carpets, kill commands, etc. If you write the command WITH its forward-slash, the entire command and all "sub-commands" will be allowed. For instance, writing `/kill` will allow both `/kill`, `/kill Sausageman22` and `/kill Notch`. Writing the command WITHOUT its forward-slash will allow only that specific command or "sub-command". Writing `kill` will thus ONLY allow `/kill`, but not `/kill Sausageman22`.
 * `prefix: <prefix>` - The prefix MobArena uses for all of its messages. The default is the classic green `[MobArena]`, but you can change it to whatever you want. You can override the prefix for specific arenas by using the arena-specific setting with the same name.
-* `pet-items` - By default, bones are transformed to pet wolves, and raw fish are transformed to pet ocelots. This section lets you change the item types if you want.
+* `pet-items` - By default, bones are transformed to pet wolves. This section lets you add new pet types (note that only tameable entities behave as actual pets) or change the bones to something else.
 
 I recommended leaving the update notifications on, and disabling commands like `/kill` and `/tp`.
 
@@ -150,12 +149,14 @@ The optional `lobby-permissions`-node gives players special permissions while th
 
 ### Pet classes
 
-For every `bone` or `raw_fish` in a class' items-list (or class chest), one wolf or ocelot pet will spawn upon arena start. In the example above, every player that picks the **Wolf Master** class will have 2 wolves spawn upon arena start. The wolves are invincible, but deal less damage than normal wolves. Ocelots help deter creepers.
+By default, every `bone` in a class' items-list (or class chest) is transformed to a wolf pet upon arena start. In the example above, every player that picks the **Wolf Master** class will have 2 wolves spawn upon arena start. The wolves are invincible, but deal less damage than normal wolves.
 
     classes:
       Wolf Master:
         items: stone_sword, grilled_pork, bone:2
         armor: leather_helmet, leather_chestplate, leather_leggings, leather_boots
+
+You can add more pet types or change the bone to a different item in [`global-settings`](#global-settings).
 
 ### Mounts
 
