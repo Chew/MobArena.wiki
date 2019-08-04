@@ -40,13 +40,13 @@ The `<item>` portion is just normal item syntax as described above, i.e. `<id>` 
 
 | Syntax | Result |
 | ------ | ------ |
-| `dirt` | a block of dirt |
+| `dirt` | 1x block of dirt |
 | `dirt:5` | 5x block of dirt |
-| `wool:blue:1` | a block of blue wool |
+| `wool:blue:1` | 1x block of blue wool |
 | `splash_potion:speed:2` | 2x splash potions of Speed I |
-| `potion:long_speed:1` | an extended duration potion of Speed I |
+| `potion:long_speed:1` | 1x extended duration potion of Speed I |
 | `potion:strong_speed:3` | 3x potion of Speed II |
-| `diamond_sword knockback:1` | diamond sword with Knockback I |
+| `diamond_sword knockback:1` | 1x diamond sword with Knockback I |
 | `iron_shovel:2 unbreaking:2;efficiency:3` | 2x iron shovel with Unbreaking II and Efficiency III |
 
 ### Notes
@@ -66,13 +66,13 @@ If you have [Vault](https://github.com/milkbowl/Vault) installed alongside an ec
 
 | Syntax | Result |
 | ------ | ------ |
-| `$5` | 5 units |
-| `$3.14` | 3.14 units |
-| `$0.01` | 0.01 units |
+| `$5` | 5 currency units |
+| `$3.14` | 3.14 currency units |
+| `$0.01` | 0.01 currency units |
 
 ### Notes
 
-- Even if you use a different currency symbol in your economy plugin, e.g. `€` or `£`, MobArena still only recognizes the dollar sign `$`.
+- Even if you use a different currency symbol in your economy plugin, e.g. `€` or `£`, you still have to use the dollar sign `$` in your MobArena config-file.
 
 # Commands
 
