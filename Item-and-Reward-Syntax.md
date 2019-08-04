@@ -12,8 +12,8 @@ The following sections explain how each Thing works and where they are supported
 
 # Items
 
-Syntax: `<id>` or `<id>:<amount>` or `<id>:<data>:<amount>`\
-Use in: Class items/armor, rewards, upgrade waves, supply waves, boss waves, entry fees
+- Syntax: `<id>` or `<id>:<amount>` or `<id>:<data>:<amount>`
+- Use in: Class items/armor, rewards, upgrade waves, supply waves, boss waves, entry fees
 
 Items are denoted by their **item IDs** as defined in the [Material enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). The item names are case-insensitive, i.e. `dirt` is the same as `DIRT`, but the underscores are significant, i.e. `cookedbeef` is NOT the same as `cooked_beef`.
 
@@ -28,30 +28,36 @@ The different syntax forms work as follows:
 - Potions and tipped arrows use the [PotionType enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html) as data values. Prefix potion types with `strong_` to get level II potions or `long_` to get extended duration potions.
 - Wool and dyes use the [DyeColor enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html).
 
-**Enchantments** can be added to items that support them with: `<item> <ench>:<lvl>[;<ench>:<lvl>[;...]]`. The syntax is an extension of the normal item syntax, where we just add a space, and then a semicolon-separated list of pairs of [enchantment names](https://minecraft.gamepedia.com/Enchanting#Summary_of_enchantments) and a level. The enchantment names must be all lowercase and with underscores instead of spaces, e.g. `bane_of_arthropods` for Bane of Arthropods and `fire_protection` for Fire Protection (for Minecraft versions prior to 1.13, you need to use the [Enchantment constants in the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html), e.g. `protection_fire` instead of `fire_protection`). It is simpler than it sounds. Check out the examples below.
+**Enchantments** can be added to items that support them. The syntax is an extension of the normal item syntax, where we add a space, and then a semicolon-separated list of pairs of [enchantment names](https://minecraft.gamepedia.com/Enchanting#Summary_of_enchantments) and a level:
+
+- Use `<item> <ench>:<lvl>` if you want to add a single enchantment to an item.
+- Use `<item> <ench>:<lvl>;<ench>:<lvl>` if you want to add two enchantments to an item.
+
+The `<item>` portion is just normal item syntax as described above, i.e. `<id>` or `<id>:<amount>`, etc. The enchantment names must be all lowercase and with underscores instead of spaces, e.g. `bane_of_arthropods` for Bane of Arthropods and `fire_protection` for Fire Protection. It is simpler than it sounds. Check out the examples below.
 
 ### Examples
 
 | Syntax | Result |
 | ------ | ------ |
 | `dirt` | a block of dirt |
-| `dirt:5` | five blocks of dirt |
+| `dirt:5` | 5x block of dirt |
 | `wool:blue:1` | a block of blue wool |
-| `splash_potion:speed:2` | two splash potions of Speed I |
+| `splash_potion:speed:2` | 2x splash potions of Speed I |
 | `potion:long_speed:1` | an extended duration potion of Speed I |
-| `potion:strong_speed:3` | three potions of Speed II |
+| `potion:strong_speed:3` | 3x potion of Speed II |
 | `diamond_sword knockback:1` | diamond sword with Knockback I |
-| `iron_shovel:2 unbreaking:2;efficiency:3` | two iron shovels with Unbreaking II and Efficiency III |
+| `iron_shovel:2 unbreaking:2;efficiency:3` | 2x iron shovel with Unbreaking II and Efficiency III |
 
 ### Notes
 
 - Different Minecraft versions may have different names for the same thing. For example, an iron shovel is called `iron_shovel` in Minecraft 1.13, but in versions prior to 1.13 it was called `iron_spade`.
+- In Minecraft versions prior to 1.13, enchantment names come from the [Enchantment constants in the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html), e.g. `protection_fire` instead of `fire_protection`.
 - Splash potions are always called `splash_potion` in MobArena, even in builds for Minecraft 1.8.
 
 # Economy Money
 
-Syntax: `$<amount>` or `money:<amount>`\
-Use in: Rewards, entry fees, class fees
+- Syntax: `$<amount>` or `money:<amount>`
+- Use in: Rewards, entry fees, class fees
 
 If you have [Vault](https://github.com/milkbowl/Vault) installed alongside an economy plugin, you can use the currency from the economy plugin as entry fees, class fees, and rewards in MobArena.
 
@@ -69,8 +75,8 @@ If you have [Vault](https://github.com/milkbowl/Vault) installed alongside an ec
 
 # Commands
 
-Syntax: `cmd:/<command>` or `command:/<command>`\
-Use in: Class items/armor, rewards, upgrade waves
+- Syntax: `cmd:/<command>` or `command:/<command>`
+- Use in: Class items/armor, rewards, upgrade waves
 
 You can have the server run a command that targets a given player denoted by the token `<player>`. This can be useful for granting persistent permissions via your permissions plugin, or integrating with rewards from other plugins, like rewarding tokens or special items with lore.
 
@@ -98,8 +104,8 @@ You can use the extended syntax `cmd(<name>):/<command>` for a **prettier name**
 
 # Permissions
 
-Syntax: `perm:<permission>` or `perm:[-|^]<permission>`\
-Use in: Class items/armor, class permissions, rewards, upgrade waves
+- Syntax: `perm:<permission>` or `perm:[-|^]<permission>`
+- Use in: Class items/armor, class permissions, rewards, upgrade waves
 
 It is possible to **temporarily** grant or revoke permissions. MobArena uses Bukkit's PermissionAttachment API, which only keeps permissions around until the player logs out (or until MobArena removes it).
 
@@ -125,8 +131,8 @@ Temporary permissions can be useful if you want to allow your classes to use spe
 
 # Potion Effects
 
-Syntax: `effect:<effect>` or `effect:<effect>:<amplifier>` or `effect:<effect>:<amplifier>:<duration>`\
-Use in: Class items/armor, class effects, rewards, all waves
+- Syntax: `effect:<effect>` or `effect:<effect>:<amplifier>` or `effect:<effect>:<amplifier>:<duration>`
+- Use in: Class items/armor, class effects, rewards, all waves
 
 Potion effects can be used in classes and waves, as well as in rewards (although that is kind of unorthodox). As with the data value for potion [items](#items), potion effect names come from the [PotionType enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html).
 
