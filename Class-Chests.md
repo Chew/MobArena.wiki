@@ -1,5 +1,7 @@
 # Overview
 
+![Dyed Armor](img/4.png)
+
 If some of your favorite items aren't supported by MobArena's internal [[item parser|Item and Reward Syntax]], or if you just want to be able to configure your class items from in-game, the **class chests** may be what you're looking for!
 
 - [Before You Begin](#before-you-begin)
@@ -10,8 +12,6 @@ If some of your favorite items aren't supported by MobArena's internal [[item pa
 The idea behind class chests is to just throw the items you want a class to have in a chest. When a player hits the class sign, the **contents of the chests are copied to the player inventory**.
 
 Class chests can either be [co-located with the lobby](#co-located-class-chests) or [globally linked](#globally-linked-class-chests) anywhere you'd like.
-
-![Dyed Armor](img/4.png)
 
 # Before You Begin
 
