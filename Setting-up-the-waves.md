@@ -170,7 +170,7 @@ These waves don't spawn any monsters, but will give or upgrade items. The class 
         Archer: arrow:64
         Oddjob: tnt:2, netherrack
 
-**Example of complex setup** (Archers just get some more arrows (simple setup), Knights get a new enchanted diamond sword and have their chestplate replaced with a diamond chestplate, while Wizards get the permission to cast the Forcepush spell from MagicSpells as well as a speed effect)
+**Example of complex setup** (Archers just get some more arrows (simple setup), Knights get a new enchanted diamond sword and have their chestplate replaced with a diamond chestplate, while Wizards get the permission to cast the Forcepush spell from MagicSpells)
 
     upgrade2:
       type: upgrade
@@ -180,7 +180,6 @@ These waves don't spawn any monsters, but will give or upgrade items. The class 
           armor: diamond_chestplate
           items: diamond_sword sharpness:2
         Wizard:
-          effects: speed
           permissions:
           - magicspells.cast.forcepush
 
