@@ -133,7 +133,7 @@ Temporary permissions can be useful if you want to allow your classes to use spe
 # Potion Effects
 
 - Syntax: `effect:<effect>` or `effect:<effect>:<amplifier>` or `effect:<effect>:<amplifier>:<duration>`
-- Use in: Class items/armor, class effects, rewards, all waves
+- Use in: Class items/armor, class effects, rewards, all waves (except upgrade waves)
 
 Potion effects can be used in classes and waves, as well as in rewards (although that is kind of unorthodox). As with the data value for potion [items](#items), potion effect names come from the [PotionType enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html).
 
