@@ -53,6 +53,7 @@ The `<item>` portion is just normal item syntax as described above, i.e. `<id>` 
 
 - Different Minecraft versions may have different names for the same thing. For example, an iron shovel is called `iron_shovel` in Minecraft 1.13, but in versions prior to 1.13 it was called `iron_spade`.
 - In Minecraft versions prior to 1.13, enchantment names come from the [Enchantment constants in the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html), e.g. `protection_fire` instead of `fire_protection`.
+- In Minecraft 1.8, potion data values are [numeric IDs](https://minecraftitemids.com/types/potion).
 - Splash potions are always called `splash_potion` in MobArena, even in builds for Minecraft 1.8.
 
 # Economy Money
