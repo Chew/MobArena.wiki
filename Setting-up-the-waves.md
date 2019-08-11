@@ -157,7 +157,7 @@ These waves spawn one monster per player, and will drop a random item from a cus
 
 ### Upgrade Waves
 
-These waves don't spawn any monsters, but will give or upgrade items. The class names are optional (you don't have to give items to all classes), and it is possible to use the `all` identifier to specify items that will be given to all players regardless of class.
+These waves don't spawn any monsters, but will give or upgrade items (see [[Item and Reward Syntax]]). The class names are optional (you don't have to give items to all classes), and it is possible to use the `all` identifier to specify items that will be given to all players regardless of class.
 
 `upgrades: <map of class to upgrades>` (required) a map of class names to upgrades. Upgrades can either be a simple comma-separated list of items (similar to the `drops` list in [Supply Waves](#supply-waves)), or a more complex node similar to how classes are defined in the classes section.
 
