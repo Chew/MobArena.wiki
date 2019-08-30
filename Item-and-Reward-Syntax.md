@@ -8,7 +8,7 @@ Internally, MobArena works with what it calls _Things_. Things can essentially b
 - [Permissions](#permissions)
 - [Potion effects](#potion-effects)
 
-The following sections explain how each Thing works and where they are supported.
+The following sections explain how each Thing works and where they are supported. For class items that are not supported by the item syntax, check out [[Class Chests]].
 
 # Items
 
