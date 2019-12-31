@@ -137,7 +137,7 @@ Temporary permissions can be useful if you want to allow your classes to use spe
 - Syntax: `effect:<effect>` or `effect:<effect>:<amplifier>` or `effect:<effect>:<amplifier>:<duration>`
 - Use in: Class items/armor, class effects, rewards, all waves
 
-Potion effects can be used in classes and waves, as well as in rewards (although that is kind of unorthodox). As with the data value for potion [items](#items), potion effect names come from the [PotionType enum of the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionType.html).
+Potion effects can be used in classes and waves, as well as in rewards (although that is kind of unorthodox). Unlike the data value for potion [items](#items), potion effect names come from the [PotionEffectType constants in the Bukkit API](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html), _not_ from the PotionType enum.
 
 Unlike with potion items, potion effects are much more flexible. We use an optional `<amplifier>` to specify how "strong" the effect should be (it is zero-indexed, so 0 means level I, 1 means level II, etc.), as well as an optional `<duration>` (in seconds) to specify how long the effect should last. By default, the amplification is 0 (level I), and the duration is "infinite" ([2,147,483,647](https://en.wikipedia.org/wiki/2,147,483,647) ticks to be exact, or about 3.4 years).
 
@@ -154,6 +154,7 @@ The syntax forms work as follows:
 | `effect:speed` | Infinite duration Speed I |
 | `effect:speed:1` | Infinite duration Speed II (amplifiers are zero-indexed) |
 | `effect:speed:0:30` | Speed I that lasts 30 seconds |
+| `effect:increase_damage` | Infinite duration Strength I |
 
 ### Notes
 
