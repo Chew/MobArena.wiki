@@ -36,6 +36,8 @@ The different syntax forms work as follows:
 
 The `<item>` portion is just normal item syntax as described above, i.e. `<id>` or `<id>:<amount>`, etc. The enchantment names must be all lowercase and with underscores instead of spaces, e.g. `bane_of_arthropods` for Bane of Arthropods and `fire_protection` for Fire Protection. It is simpler than it sounds. Check out the examples below.
 
+By adding enchantments to an **enchanted book** item, the enchantments are stored in the book rather than the book itself getting enchanted.
+
 ### Examples
 
 | Syntax | Result |
@@ -47,7 +49,8 @@ The `<item>` portion is just normal item syntax as described above, i.e. `<id>` 
 | `potion:long_speed:1` | 1x extended duration potion of Speed I |
 | `potion:strong_speed:3` | 3x potion of Speed II |
 | `diamond_sword knockback:1` | 1x diamond sword with Knockback I |
-| `iron_shovel:2 unbreaking:2;efficiency:3` | 2x iron shovel with Unbreaking II and Efficiency III |
+| `bow infinity:1;power:5` | 1x bow with Infinity and Power V |
+| `enchanted_book flame:2` | 1x enchanted book with Flame II in it |
 
 ### Notes
 
