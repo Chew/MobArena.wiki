@@ -184,6 +184,8 @@ These waves don't spawn any monsters, but will give or upgrade items (see [[Item
           permissions:
           - magicspells.cast.forcepush
 
+Note that items received from upgrade waves are not made unbreakable regardless of the unbreakable flags in class configurations.
+
 ### Boss Waves
 
 Boss waves consist of _one monster_ with a configurable (but optional) amount of health, and a configurable (but optional) list of special abilities. The health of a boss monster is significantly higher than that of normal monsters, and thus take much longer to kill. The special abilities help increase the difficulty (and fun!) of a boss wave.
